@@ -9,9 +9,9 @@ CREATE TABLE IF NOT EXISTS integrantes (
 );
 
 INSERT INTO integrantes (nombre, codigo, rol) VALUES
-    ('Andrés David Perea Ríos', '2559770', 'Persona 1 - Base e infraestructura'),
-    ('Integrante 2', NULL, 'Persona 2 - Datos y desarrollo'),
-    ('Integrante 3', NULL, 'Persona 3 - App de monitoreo');
+    ('Andrés David Perea Ríos', '2559770', 'Base e infraestructura'),
+    ('Santiago Romero Restrepo', '2559949', 'Servicios de datos y desarrollo'),
+    ('Jhon Kennedy Isaza Velez', '2559887', 'App de monitoreo');
 
 -- Usuario adicional de solo lectura (ejemplo de gestión de usuarios y permisos)
 CREATE ROLE lector WITH LOGIN PASSWORD 'lector_pass';
