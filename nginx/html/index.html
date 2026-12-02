@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entorno Docker | Univalle Tuluá</title>
+<style>
+  :root { --bg:#f5f6f8; --card:#fff; --text:#1d2330; --muted:#5c6577; --accent:#c8102e; --border:#e2e5ea; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#12151c; --card:#1b202b; --text:#e8ebf1; --muted:#9aa3b5; --accent:#ff4d62; --border:#2b3242; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+  header { padding:48px 20px 28px; text-align:center; border-bottom:4px solid var(--accent); background:var(--card); }
+  header h1 { margin:0 0 6px; font-size:1.9rem; }
+  header p { margin:2px 0; color:var(--muted); }
+  main { max-width:960px; margin:0 auto; padding:32px 20px 60px; }
+  h2 { margin:36px 0 14px; font-size:1.25rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px; }
+  .card h3 { margin:0 0 4px; font-size:1.05rem; }
+  .card .rol { color:var(--accent); font-weight:600; font-size:.9rem; margin-bottom:8px; }
+  .card p { margin:2px 0; color:var(--muted); font-size:.92rem; }
+  a.svc { display:block; text-decoration:none; color:inherit; }
+  a.svc:hover .card { border-color:var(--accent); }
+  footer { text-align:center; color:var(--muted); padding:20px; font-size:.85rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Entorno de desarrollo con contenedores</h1>
+  <p>Universidad del Valle · Sede Tuluá · Ingeniería de Sistemas</p>
+  <p>Docker · Docker Compose · WSL2</p>
+</header>
+<main>
+  <h2>Integrantes del grupo</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Andrés David Perea Ríos</h3>
+      <div class="rol">Persona 1 · Base e infraestructura</div>
+      <p>Código: 2559770</p>
+      <p>Docker, Compose, Nginx, PostgreSQL, GitHub</p>
+    </div>
+    <div class="card">
+      <h3>[Nombre integrante 2]</h3>
+      <div class="rol">Persona 2 · Datos y desarrollo</div>
+      <p>Código: [código]</p>
+      <p>API Node.js, pgAdmin 4, Jupyter Lab</p>
+    </div>
+    <div class="card">
+      <h3>[Nombre integrante 3]</h3>
+      <div class="rol">Persona 3 · App de monitoreo</div>
+      <p>Código: [código]</p>
+      <p>Python, psutil, frontend</p>
+    </div>
+  </div>
+
+  <h2>Servicios del entorno</h2>
+  <div class="grid">
+    <a class="svc" href="/api/"><div class="card"><h3>API Node.js</h3><p>/api/ · Express + PostgreSQL</p></div></a>
+    <a class="svc" href="/monitor/"><div class="card"><h3>Monitor del sistema</h3><p>/monitor/ · CPU, RAM, disco</p></div></a>
+    <a class="svc" href="http://localhost:5050"><div class="card"><h3>pgAdmin 4</h3><p>Puerto 5050</p></div></a>
+    <a class="svc" href="http://localhost:8888"><div class="card"><h3>Jupyter Lab</h3><p>Puerto 8888</p></div></a>
+  </div>
+</main>
+<footer>Servido por Nginx dentro de un contenedor Docker</footer>
+</body>
+</html>

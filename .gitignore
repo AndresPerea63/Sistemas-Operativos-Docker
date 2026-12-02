@@ -1,0 +1,12 @@
+# Secretos
+.env
+
+# Node / Python / Jupyter
+node_modules/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
