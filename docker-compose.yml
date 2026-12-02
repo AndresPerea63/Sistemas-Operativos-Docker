@@ -33,33 +33,50 @@ services:
       - red_entorno
     restart: unless-stopped
 
-  # ---------------------------------------------------------------
-  # PERSONA 2 (descomentar y completar):
-  #
-  # api:                      # Node.js + Express  -> nginx lo busca en api:3000
-  #   build: ./api
-  #   container_name: api
-  #   env_file: .env
-  #   depends_on:
-  #     postgres:
-  #       condition: service_healthy
-  #   networks: [red_entorno]
-  #
-  # pgadmin:                  # pgAdmin 4 -> http://localhost:5050
-  #   image: dpage/pgadmin4
-  #   container_name: pgadmin
-  #   environment:
-  #     PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL}
-  #     PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD}
-  #   ports: ["5050:80"]
-  #   networks: [red_entorno]
-  #
-  # jupyter:                  # Jupyter Lab -> http://localhost:8888
-  #   build: ./jupyter
-  #   container_name: jupyter
-  #   ports: ["8888:8888"]
-  #   volumes: ["./jupyter/notebooks:/home/jovyan/work"]
-  #   networks: [red_entorno]
+  api:
+    build: ./api
+    container_name: api
+    env_file: .env
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - red_entorno
+    restart: unless-stopped
+
+  pgadmin:
+    image: dpage/pgadmin4
+    container_name: pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD}
+    ports:
+      - "5050:80"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - red_entorno
+    restart: unless-stopped
+
+  jupyter:
+    build: ./jupyter
+    container_name: jupyter
+    env_file: .env
+    environment:
+      JUPYTER_TOKEN: ${JUPYTER_TOKEN}
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./jupyter/notebooks:/home/jovyan/work
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - red_entorno
+    restart: unless-stopped
   #
   # PERSONA 3 (descomentar y completar):
   #
@@ -75,3 +92,4 @@ networks:
 
 volumes:
   pgdata:
+  pgadmin_data:
