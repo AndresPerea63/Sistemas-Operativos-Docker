@@ -378,19 +378,17 @@ Contenido de la plantilla:
 ```dotenv
 # PostgreSQL
 POSTGRES_USER=admin
-POSTGRES_PASSWORD=sql_ejemplo_contraseña
+POSTGRES_PASSWORD=sistemas_operativos1
 POSTGRES_DB=entorno_db
 
-# pgAdmin
-PGADMIN_EMAIL=admin@entorno.com
-PGADMIN_PASSWORD=pg_ejemplo_contraseña
 
-# Jupyter
-JUPYTER_TOKEN=ejemplo_token
+PGADMIN_EMAIL=admin@entorno.com
+PGADMIN_PASSWORD=sistemas_operativos2
+JUPYTER_TOKEN=sistemas_operativos3
 ```
 
-## Cabe aclarar que no se utiliza el carácter «ñ», ya que puede generar problemas de compatibilidad por ser un carácter no ASCII 
-
+> Los valores de ejemplo no llevan la letra «ñ» ni otros caracteres fuera del ASCII, porque pueden causar problemas de compatibilidad. Conviene hacer lo mismo con las contraseñas propias.
+>
 > Estos valores son solo de ejemplo para el laboratorio. **Cambia todas las contraseñas** en tu `.env` si el entorno va a ser accesible desde otra máquina.
 
 Qué variable usa cada servicio:
@@ -915,9 +913,11 @@ local     sistemas-operativos-docker_pgdata
 
 ### 6.3 Servidor de aplicaciones Node.js (API con Express)
 
-**Qué se hace.** Una API REST con Express, con endpoints de prueba que devuelven JSON y se conectan a PostgreSQL.
+**Qué se hace.** Se crea una API sencilla con Express. Responde en JSON y consulta la base de datos PostgreSQL.
 
-**Por qué.** Muestra el patrón típico de tres capas: navegador, servidor de aplicaciones y base de datos.
+**Por qué.** Así se ve cómo trabajan juntas las tres piezas del entorno: el navegador hace la petición, la API la atiende y PostgreSQL guarda los datos.
+
+La API está en la carpeta `api/` y tiene cuatro archivos: `package.json` (las librerías `express` y `pg`), `index.js` (el servidor), `Dockerfile` y `.dockerignore`. Los dos últimos se explican en la sección 5.2.
 
 El archivo `api/index.js`:
 
@@ -961,22 +961,22 @@ app.get('/integrantes', async (req, res) => {
 app.listen(puerto, () => console.log(`API escuchando en el puerto ${puerto}`));
 ```
 
-Puntos clave:
+Cosas que conviene notar:
 
-- El host de la base es **`postgres`**, el nombre del servicio, no `localhost`.
-- Las credenciales vienen de variables de entorno (`env_file: .env`), no están escritas en el código.
-- `Pool` mantiene un conjunto de conexiones reutilizables en vez de abrir una por petición.
-- `/salud` es un *health endpoint*: permite saber rápidamente si la API y la base responden.
+- Para llegar a la base de datos se usa `postgres` como host. Es el nombre del servicio en el compose, no `localhost`.
+- El usuario, la contraseña y el nombre de la base salen del `.env`, no están escritos en el código.
+- `Pool` guarda varias conexiones abiertas y las reutiliza, en lugar de abrir una nueva en cada petición.
+- La ruta `/salud` sirve para comprobar rápido que la API y la base de datos responden.
 
-| Endpoint | Qué hace |
+| Ruta | Qué hace |
 |---|---|
-| `GET /` | Prueba básica en JSON. |
-| `GET /salud` | Comprueba que la API se conecta a PostgreSQL. |
+| `GET /` | Devuelve un mensaje de bienvenida en JSON. |
+| `GET /salud` | Comprueba que la API logra conectarse a PostgreSQL. |
 | `GET /integrantes` | Devuelve las filas de la tabla `integrantes`. |
 
-**Resultado esperado.** Las tres rutas responden JSON a través de nginx.
+**Resultado esperado.** Las tres rutas responden en JSON a través de Nginx.
 
-**Verificación** (desde Ubuntu o desde el navegador de Windows):
+**Verificación.** Se puede hacer desde Ubuntu o desde el navegador de Windows:
 
 ```bash
 curl http://localhost/api/
@@ -985,6 +985,8 @@ curl http://localhost/api/
 ```json
 {"mensaje":"La API está funcionando","hora":"2026-12-02T21:30:00.000Z"}
 ```
+
+La hora cambia en cada petición.
 
 ```bash
 curl http://localhost/api/salud
@@ -1002,11 +1004,11 @@ curl http://localhost/api/integrantes
 [{"id":1,"nombre":"Andrés David Perea Ríos","codigo":"2559770","rol":"Base e infraestructura"},{"id":2,"nombre":"Santiago Romero Restrepo","codigo":"2559949","rol":"Servicios de datos y desarrollo"},{"id":3,"nombre":"Jhon Kennedy Isaza Velez","codigo":"2559887","rol":"App de monitoreo"}]
 ```
 
-> **Prueba real.** Si `/salud` devuelve `sin conexión`, la API arrancó pero no logró hablar con PostgreSQL: revisa las credenciales del `.env` y `docker logs api`. Si acabas de ejecutar `docker compose up` y aparece un `502`, es normal durante los primeros segundos. También puedes abrir http://localhost/api/integrantes directamente en el navegador.
+> **Lo que pasó al probarla.** Si justo después de `docker compose up` sale un `502`, es normal: la API todavía está arrancando. Basta con esperar unos segundos y repetir. Si `/salud` responde `sin conexión`, la API arrancó pero no pudo hablar con PostgreSQL, así que se revisan las credenciales del `.env` y `docker logs api`. También se puede abrir http://localhost/api/integrantes directamente en el navegador.
 
 ![Respuesta JSON de la API con los integrantes](capturas/api-integrantes.png)
 
-Para ver los registros de la aplicación:
+Para ver los registros de la API:
 
 ```bash
 docker logs api
@@ -1020,37 +1022,37 @@ API escuchando en el puerto 3000
 
 | Error | Causa | Solución |
 |---|---|---|
-| `{"api":"ok","base_de_datos":"sin conexión"}` | Credenciales distintas o la base aún no está lista. | Revisa el `.env` y `docker compose logs postgres`. |
-| `getaddrinfo ENOTFOUND postgres` en los logs | La API no está en la misma red, o el servicio se llama distinto. | Verifica `networks` y el nombre del servicio. |
-| `502 Bad Gateway` *(ocurrió durante la construcción)* | La API aún está arrancando, o el contenedor `api` se detuvo. | Espera unos 10 segundos. Si persiste, `docker compose logs api`; corrige el error y `docker compose up -d --build api`. |
-| Modifiqué `index.js` y no cambia | La imagen se construyó con el código viejo. | `docker compose up -d --build api`. |
+| `{"api":"ok","base_de_datos":"sin conexión"}` | Las credenciales no coinciden o la base todavía no está lista. | Revisa el `.env` y `docker compose logs postgres`. |
+| `getaddrinfo ENOTFOUND postgres` en los logs | La API no está en la misma red o el servicio se llama distinto. | Verifica `networks` y el nombre del servicio. |
+| `502 Bad Gateway` *(ocurrió durante la construcción)* | La API aún está arrancando o el contenedor `api` se detuvo. | Espera unos 10 segundos. Si sigue, mira `docker compose logs api`, corrige el error y ejecuta `docker compose up -d --build api`. |
+| Cambié `index.js` y no se nota | La imagen se construyó con el código anterior. | `docker compose up -d --build api`. |
 
 ### 6.4 pgAdmin 4
 
-**Qué se hace.** Se accede a la interfaz web de administración de PostgreSQL y se registra el servidor.
+**Qué se hace.** Se entra a la página de administración de PostgreSQL y se registra el servidor de la base de datos.
 
-**Por qué.** Permite explorar la base de datos, ejecutar consultas y administrar usuarios de forma gráfica.
+**Por qué.** Con pgAdmin se pueden ver las tablas, hacer consultas y manejar usuarios sin escribir todo por comandos.
 
-**Configuración de acceso.** Las credenciales de ingreso son `PGADMIN_EMAIL` y `PGADMIN_PASSWORD` del `.env`.
+**Acceso.** El correo y la contraseña son `PGADMIN_EMAIL` y `PGADMIN_PASSWORD` del `.env`.
 
 1. Abre http://localhost:5050
-2. Ingresa el correo y la contraseña definidos en el `.env`.
+2. Escribe el correo y la contraseña del `.env`.
 
-> pgAdmin exige un correo con dominio válido. Usar dominios especiales como `.local` puede hacer que el contenedor falle al iniciar. Por eso el ejemplo usa `entorno.com` y no algo como `admin@local`.
+> pgAdmin pide un correo con un dominio válido. Con dominios como `.local` el contenedor puede fallar al iniciar, por eso el ejemplo usa `entorno.com` y no algo como `admin@local`.
 
-**Resultado esperado.** Carga el panel de pgAdmin con el árbol de servidores vacío a la izquierda. La primera vez el contenedor tarda unos segundos en arrancar; si la página no abre, `docker logs pgadmin` muestra el error.
+**Resultado esperado.** Se abre el panel de pgAdmin con el árbol de servidores vacío a la izquierda. La primera vez el contenedor se demora unos segundos en arrancar. Si la página no abre, `docker logs pgadmin` muestra el error.
 
-**Persistencia.** El volumen `pgadmin_data` guarda la configuración de pgAdmin (servidores registrados, preferencias), así que no tendrás que volver a registrar el servidor cada vez que apagues el contenedor. Igual que con PostgreSQL, la contraseña inicial solo se aplica cuando ese volumen está vacío.
+**Persistencia.** El volumen `pgadmin_data` guarda la configuración (por ejemplo, los servidores registrados). Así no hay que registrar el servidor cada vez que se apaga el contenedor. Igual que en PostgreSQL, la contraseña inicial solo se aplica cuando ese volumen está vacío.
 
 **Registro del servidor PostgreSQL:**
 
 1. Clic derecho en **Servers** → **Register** → **Server…**
-2. Pestaña **General**: *Name* = `postgres-entorno` (cualquier nombre descriptivo).
-3. Pestaña **Connection**:
+2. En la pestaña **General**, *Name* = `postgres-entorno` (puede ser cualquier nombre).
+3. En la pestaña **Connection**:
 
 | Campo | Valor | Motivo |
 |---|---|---|
-| Host name/address | **`postgres`** | Nombre del servicio en la red de Docker. |
+| Host name/address | **`postgres`** | Es el nombre del servicio en la red de Docker. |
 | Port | `5432` | Puerto interno de PostgreSQL. |
 | Maintenance database | valor de `POSTGRES_DB` | Base a la que se conecta al inicio. |
 | Username | valor de `POSTGRES_USER` | Usuario principal. |
@@ -1058,14 +1060,14 @@ API escuchando en el puerto 3000
 
 4. Marca **Save password** y pulsa **Save**.
 
-> **No uses `localhost` como host.** pgAdmin corre dentro de su propio contenedor, y allí `localhost` es el propio pgAdmin, no PostgreSQL. Debes usar `postgres`.
+> **No uses `localhost` como host.** pgAdmin corre en su propio contenedor, y para él `localhost` es el mismo pgAdmin, no PostgreSQL. Hay que usar `postgres`.
 
 **Validación de la conexión:**
 
 1. Despliega **Servers → postgres-entorno → Databases → (tu base) → Schemas → public → Tables**.
 2. Debe aparecer la tabla `integrantes`.
-3. Clic derecho → **View/Edit Data → All Rows**: se ven los tres integrantes.
-4. Opcional: abre **Tools → Query Tool** y ejecuta `SELECT * FROM integrantes;`.
+3. Clic derecho → **View/Edit Data → All Rows**. Se ven los tres integrantes.
+4. Opcional: en **Tools → Query Tool** ejecuta `SELECT * FROM integrantes;`.
 
 ![pgAdmin mostrando la tabla integrantes](capturas/pgadmin-tabla.png)
 
@@ -1074,31 +1076,31 @@ API escuchando en el puerto 3000
 | Error | Causa | Solución |
 |---|---|---|
 | `Connection refused` / `could not connect to server` | Se usó `localhost` como host. | Cambia el host a `postgres`. |
-| `password authentication failed` | Contraseña distinta a la del volumen existente. | Usa la contraseña con la que se creó el volumen (ver 6.2). |
-| El contenedor `pgadmin` se reinicia | Correo inválido en `PGADMIN_EMAIL`. | Usa un correo con dominio válido y `docker compose up -d`. |
-| La página tarda en cargar | Primer arranque de pgAdmin. | Espera un minuto y revisa `docker logs pgadmin`. |
+| `password authentication failed` | La contraseña no es la del volumen que ya existe. | Usa la contraseña con la que se creó el volumen (ver 6.2). |
+| El contenedor `pgadmin` se reinicia solo | El correo de `PGADMIN_EMAIL` no es válido. | Usa un correo con dominio válido y ejecuta `docker compose up -d`. |
+| La página tarda en cargar | Es el primer arranque de pgAdmin. | Espera un minuto y revisa `docker logs pgadmin`. |
 
 ### 6.5 Jupyter Lab
 
-**Qué se hace.** Un contenedor con Jupyter Lab y librerías para análisis de datos, conectado a PostgreSQL.
+**Qué se hace.** Se levanta un contenedor con Jupyter Lab y las librerías para trabajar con datos, conectado a PostgreSQL.
 
-**Por qué.** Permite explorar y analizar los datos de la base con Python, en un entorno interactivo y sin instalar nada en Windows.
+**Por qué.** Permite consultar y analizar los datos de la base con Python desde el navegador, sin instalar nada en Windows.
 
-**Configuración del contenedor.** Ya está descrita en las secciones 5.2 y 5.3. Resumen:
+**Configuración del contenedor.** Está explicada en las secciones 5.2 y 5.3. En resumen:
 
-- Imagen propia basada en `quay.io/jupyter/base-notebook`, con `pandas`, `sqlalchemy`, `psycopg2-binary` y `matplotlib`.
-- `JUPYTER_TOKEN` protege el acceso.
-- `./jupyter/notebooks` se monta en `/home/jovyan/work`, así que los notebooks se guardan en tu equipo.
+- La imagen sale de `quay.io/jupyter/base-notebook` y le agregamos `pandas`, `sqlalchemy`, `psycopg2-binary` y `matplotlib`.
+- `JUPYTER_TOKEN` es la contraseña de acceso.
+- La carpeta `./jupyter/notebooks` está conectada con `/home/jovyan/work`, así que los notebooks quedan guardados en el proyecto.
 
 **Acceso desde el navegador:**
 
 1. Abre http://localhost:8888
 2. Escribe el token (`JUPYTER_TOKEN` del `.env`) cuando lo pida.
-3. Entra a la carpeta **work**: allí están los notebooks.
+3. Entra a la carpeta **work**, que es donde están los notebooks.
 
-También puedes abrir directamente `http://localhost:8888/?token=TU_TOKEN`.
+También se puede entrar directo con `http://localhost:8888/?token=TU_TOKEN`.
 
-**Ejecución de notebooks.** El notebook `jupyter/notebooks/consulta_integrantes.ipynb` contiene:
+**Ejecución de un notebook.** El archivo `jupyter/notebooks/consulta_integrantes.ipynb` tiene este código:
 
 ```python
 import os
@@ -1113,18 +1115,18 @@ motor = create_engine(f"postgresql+psycopg2://{usuario}:{clave}@postgres:5432/{b
 pd.read_sql("SELECT * FROM integrantes", motor)
 ```
 
-Explicación: lee las credenciales de las variables de entorno, crea una conexión a `postgres:5432` (de nuevo, por nombre de servicio) y carga el resultado de la consulta en una tabla de `pandas`.
+Lo que hace: toma las credenciales de las variables de entorno, se conecta a `postgres:5432` (otra vez por el nombre del servicio) y muestra el resultado de la consulta como una tabla de `pandas`.
 
 Para crearlo y ejecutarlo:
 
-1. Dentro de la carpeta `work`, crea un notebook nuevo con kernel **Python 3**.
-2. Pega el código anterior en una celda.
-3. Ejecuta la celda con `Shift + Enter` (o **Run → Run All Cells**).
-4. Guarda con `Ctrl + S` como `consulta_integrantes.ipynb`. El archivo debe aparecer en `jupyter/notebooks/` de tu proyecto.
+1. Dentro de la carpeta `work`, crea un notebook nuevo con el kernel **Python 3**.
+2. Pega el código en una celda.
+3. Ejecútala con `Shift + Enter` (o **Run → Run All Cells**).
+4. Guarda con `Ctrl + S` como `consulta_integrantes.ipynb`. Debe aparecer en `jupyter/notebooks/` del proyecto.
 
-La URL de conexión usa `postgresql+psycopg2://` a propósito: es el driver que instala el Dockerfile (`psycopg2-binary`).
+La URL de conexión lleva `postgresql+psycopg2://` a propósito, porque `psycopg2-binary` es el driver que instala el Dockerfile.
 
-**Resultado esperado.** Una tabla con los tres integrantes debajo de la celda.
+**Resultado esperado.** Debajo de la celda aparece una tabla con los tres integrantes.
 
 ![Notebook de Jupyter consultando PostgreSQL](capturas/jupyter-notebook.png)
 
@@ -1139,12 +1141,12 @@ docker exec jupyter pip list | grep -i -E "pandas|sqlalchemy|psycopg2"
 
 | Error | Causa | Solución |
 |---|---|---|
-| Pide token y no lo acepta | Token distinto al del `.env` actual, o el navegador conserva una sesión anterior. | Revisa el `.env` y reinicia: `docker compose up -d jupyter`. Prueba en una ventana privada o borra las cookies de `localhost`. |
+| Pide el token y no lo acepta | El token no es el del `.env` actual o el navegador guarda una sesión anterior. | Revisa el `.env` y ejecuta `docker compose up -d jupyter`. Prueba en una ventana privada o borra las cookies de `localhost`. |
 | `KeyError: 'POSTGRES_USER'` | El contenedor no recibió las variables. | Verifica que el servicio tenga `env_file: .env`. |
 | `could not translate host name "postgres"` | Jupyter no está en la red del proyecto. | Revisa `networks` del servicio `jupyter`. |
-| `ModuleNotFoundError: No module named 'psycopg'` *(ocurrió durante la construcción)* | La URL de conexión apunta al driver `psycopg` (versión 3), pero la imagen instala `psycopg2-binary`. | Escribe el driver en la URL: `postgresql+psycopg2://...` |
-| `ModuleNotFoundError` con otra librería | La imagen se construyó sin ella. | Añádela al Dockerfile y `docker compose up -d --build jupyter`. |
-| Jupyter no puede guardar en `work` | La carpeta `jupyter/notebooks` pertenece a otro usuario (Jupyter corre con el usuario 1000). | `sudo chown -R 1000:1000 jupyter/notebooks` |
+| `ModuleNotFoundError: No module named 'psycopg'` *(ocurrió durante la construcción)* | La URL apuntaba al driver `psycopg` (versión 3), pero la imagen instala `psycopg2-binary`. | Escribe el driver en la URL: `postgresql+psycopg2://...` |
+| `ModuleNotFoundError` con otra librería | La imagen se construyó sin ella. | Agrégala al Dockerfile y ejecuta `docker compose up -d --build jupyter`. |
+| Jupyter no puede guardar en `work` | La carpeta `jupyter/notebooks` es de otro usuario (Jupyter corre con el usuario 1000). | `sudo chown -R 1000:1000 jupyter/notebooks` |
 
 ---
 

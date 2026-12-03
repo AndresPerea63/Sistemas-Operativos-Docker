@@ -202,3 +202,90 @@ Están en `docs/capturas/`:
 - `docker volume ls`
 - La página de Nginx en el navegador
 - La prueba de persistencia de PostgreSQL
+
+---
+
+## Parte 2: Servicios de datos y desarrollo (Santiago)
+
+Mi parte fue agregar al entorno la API en Node.js, pgAdmin 4 y Jupyter Lab. Los tres se conectan a PostgreSQL por la red `red_entorno`.
+
+### 1. Servicios y accesos
+
+| Servicio | Contenedor | Acceso |
+|---|---|---|
+| API Node.js (Express) | `api` | http://localhost/api/ |
+| pgAdmin 4 | `pgadmin` | http://localhost:5050 |
+| Jupyter Lab | `jupyter` | http://localhost:8888 |
+
+La API no publica su puerto. Nginx recibe las peticiones que empiezan por `/api/` y las reenvía al contenedor `api` (puerto 3000).
+
+### 2. Variables que agregué al .env
+
+Además de las de PostgreSQL, el `.env` necesita estas tres. En `.env.example` están los valores de ejemplo:
+
+```
+PGADMIN_EMAIL=admin@entorno.com
+PGADMIN_PASSWORD=sistemas_operativos2
+JUPYTER_TOKEN=sistemas_operativos3
+```
+
+### 3. API Node.js
+
+Está en la carpeta `api/` y tiene tres rutas:
+
+| Ruta | Qué devuelve |
+|---|---|
+| `/api/` | Mensaje de bienvenida en JSON |
+| `/api/salud` | Estado de la API y de la conexión con PostgreSQL |
+| `/api/integrantes` | Los integrantes guardados en la base de datos |
+
+Para probarla:
+
+```bash
+curl http://localhost/api/
+curl http://localhost/api/salud
+curl http://localhost/api/integrantes
+```
+
+Si justo después de levantar el entorno aparece un 502, es porque la API todavía está arrancando. Se esperan unos segundos y se repite.
+
+![API integrantes](docs/capturas/api-integrantes.png)
+
+### 4. pgAdmin 4
+
+Se entra en http://localhost:5050 con `PGADMIN_EMAIL` y `PGADMIN_PASSWORD`. Para ver la base de datos hay que registrar el servidor:
+
+1. Clic derecho en **Servers** y luego **Register → Server**.
+2. En **General**, nombre: `postgres`.
+3. En **Connection**: host `postgres`, puerto `5432`, y el usuario, la contraseña y la base de datos del `.env`.
+
+El host es `postgres` y no `localhost` porque pgAdmin corre en otro contenedor.
+
+Después se abre Databases → entorno_db → Schemas → public → Tables → integrantes → View/Edit Data.
+
+![pgAdmin](docs/capturas/pgadmin-tabla.png)
+
+### 5. Jupyter Lab
+
+Se entra en http://localhost:8888 y se escribe el valor de `JUPYTER_TOKEN`. La carpeta `work` está conectada con `jupyter/notebooks/`, así que lo que se guarde ahí queda en el repositorio.
+
+El notebook `consulta_integrantes.ipynb` se conecta a PostgreSQL con las variables de entorno del contenedor y muestra la tabla `integrantes`.
+
+![Jupyter](docs/capturas/jupyter-notebook.png)
+
+### 6. Si se cambian las contraseñas
+
+PostgreSQL y pgAdmin solo leen su contraseña la primera vez que se crean sus volúmenes. Si se cambia el `.env` después, hay que empezar de cero (esto borra los datos guardados):
+
+```bash
+docker compose down -v
+docker compose up -d --build
+```
+
+### 7. Errores que me pasaron
+
+- **502 Bad Gateway en `/api/`:** la API todavía estaba arrancando. Esperé unos segundos y funcionó.
+- **Las contraseñas nuevas no entraban:** había cambiado el `.env` con los volúmenes ya creados. Se solucionó con `docker compose down -v` y levantando de nuevo.
+- **`No module named 'psycopg'` en Jupyter:** SQLAlchemy buscaba otro driver. Se arregló escribiendo `postgresql+psycopg2://` en la URL de conexión.
+
+La explicación completa de cada servicio está en `docs/GUIA.md`, secciones 6.3, 6.4 y 6.5.
