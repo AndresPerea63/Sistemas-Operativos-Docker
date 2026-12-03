@@ -194,10 +194,10 @@ Durante el despliegue y puesta en marcha del entorno en WSL2 (Ubuntu) con Docker
 
 ### 10. Capturas de mi parte
 
-![Versiones, redes y volúmenes](docs/capturas/versiones-redes-volumenes.png)
-![Página de Nginx](docs/capturas/nginx-integrantes.png)
-![Persistencia de PostgreSQL](docs/capturas/postgres-persistencia.png)
-![Repositorio en GitHub](docs/capturas/github-repo.png)
+![Versiones, redes y volúmenes](docs/capturas/versiones-redes-volumenes.png.png)
+![Página de Nginx](docs/capturas/nginx-integrantes.png.png)
+![Persistencia de PostgreSQL](docs/capturas/postgres-persistencia.png.png)
+![Repositorio en GitHub](docs/capturas/github-repo.png.png)
 
 ---
 
