@@ -77,14 +77,14 @@ services:
     networks:
       - red_entorno
     restart: unless-stopped
-  #
-  # PERSONA 3 (descomentar y completar):
-  #
-  # monitor:                  # Flask/FastAPI + psutil -> nginx lo busca en monitor:8000
-  #   build: ./monitor
-  #   container_name: monitor
-  #   networks: [red_entorno]
-  # ---------------------------------------------------------------
+
+  monitor:
+    build: ./monitor
+    container_name: monitor
+    pid: "host"
+    networks:
+      - red_entorno
+    restart: unless-stopped
 
 networks:
   red_entorno:

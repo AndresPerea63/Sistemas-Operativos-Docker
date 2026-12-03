@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monitor de recursos</title>
+<style>
+  :root {
+    --bg: #f4f5f7; --card: #ffffff; --texto: #1f2933; --suave: #6b7785;
+    --borde: #e1e5ea; --ok: #2e9e5b; --aviso: #e0a100; --alto: #d93b3b; --acento: #c8102e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171c; --card: #1d2229; --texto: #e8ecf1; --suave: #98a2b0;
+      --borde: #2c333c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         background: var(--bg); color: var(--texto); }
+  header { padding: 20px 24px; border-bottom: 3px solid var(--acento); background: var(--card); }
+  header h1 { margin: 0; font-size: 1.3rem; }
+  header p { margin: 4px 0 0; color: var(--suave); font-size: .9rem; }
+  main { max-width: 1100px; margin: 0 auto; padding: 20px 16px 40px; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+  .card { background: var(--card); border: 1px solid var(--borde); border-radius: 12px; padding: 16px; }
+  .card h2 { margin: 0 0 8px; font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; color: var(--suave); }
+  .valor { font-size: 2rem; font-weight: 700; }
+  .detalle { color: var(--suave); font-size: .85rem; margin-top: 4px; }
+  .barra { height: 10px; border-radius: 6px; background: var(--borde); overflow: hidden; margin-top: 10px; }
+  .barra > div { height: 100%; width: 0; background: var(--ok); transition: width .5s, background .5s; }
+  canvas { width: 100%; height: 60px; margin-top: 10px; display: block; }
+  .ancho { grid-column: 1 / -1; }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  th, td { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--borde); }
+  th { color: var(--suave); font-weight: 600; font-size: .8rem; }
+  .nucleos { display: grid; grid-template-columns: repeat(auto-fill, minmax(70px, 1fr)); gap: 8px; margin-top: 8px; }
+  .nucleo { font-size: .75rem; color: var(--suave); }
+  .nucleo .barra { height: 6px; margin-top: 3px; }
+  #estado { font-size: .8rem; color: var(--suave); }
+  #estado.error { color: var(--alto); }
+  footer { text-align: center; color: var(--suave); font-size: .8rem; padding: 0 16px 24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Monitor de recursos del sistema</h1>
+  <p id="sistema">Cargando…</p>
+</header>
+<main>
+  <div class="grid">
+    <div class="card">
+      <h2>CPU</h2>
+      <div class="valor" id="cpu-valor">–</div>
+      <div class="detalle" id="cpu-detalle"></div>
+      <div class="barra"><div id="cpu-barra"></div></div>
+      <canvas id="cpu-hist"></canvas>
+    </div>
+    <div class="card">
+      <h2>Memoria RAM</h2>
+      <div class="valor" id="ram-valor">–</div>
+      <div class="detalle" id="ram-detalle"></div>
+      <div class="barra"><div id="ram-barra"></div></div>
+      <canvas id="ram-hist"></canvas>
+    </div>
+    <div class="card">
+      <h2>Disco (/)</h2>
+      <div class="valor" id="disco-valor">–</div>
+      <div class="detalle" id="disco-detalle"></div>
+      <div class="barra"><div id="disco-barra"></div></div>
+    </div>
+    <div class="card">
+      <h2>Red</h2>
+      <div class="detalle">Bajada</div>
+      <div class="valor" id="red-bajada">–</div>
+      <div class="detalle" style="margin-top:10px">Subida</div>
+      <div class="valor" id="red-subida">–</div>
+    </div>
+    <div class="card ancho">
+      <h2>Núcleos de CPU</h2>
+      <div class="nucleos" id="nucleos"></div>
+    </div>
+    <div class="card ancho">
+      <h2>Procesos con mayor consumo</h2>
+      <table>
+        <thead><tr><th>PID</th><th>Proceso</th><th>CPU %</th><th>RAM %</th></tr></thead>
+        <tbody id="procesos"></tbody>
+      </table>
+    </div>
+  </div>
+  <p id="estado">Conectando…</p>
+</main>
+<footer>Dentro del contenedor se miden los recursos de la máquina virtual de Linux (WSL2) o del anfitrión, no de todo Windows.</footer>
+
+<script>
+const INTERVALO_MS = 2000;
+const MAX_PUNTOS = 40;
+const hist = { cpu: [], ram: [] };
+
+const $ = (id) => document.getElementById(id);
+
+function bytes(n) {
+  const u = ["B", "KB", "MB", "GB", "TB"];
+  let i = 0;
+  while (n >= 1024 && i < u.length - 1) { n /= 1024; i++; }
+  return n.toFixed(i === 0 ? 0 : 1) + " " + u[i];
+}
+function tiempo(s) {
+  const d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60);
+  return (d ? d + " d " : "") + h + " h " + m + " min";
+}
+function color(p) { return p >= 85 ? "var(--alto)" : p >= 60 ? "var(--aviso)" : "var(--ok)"; }
+function barra(id, p) {
+  const el = $(id);
+  el.style.width = Math.min(p, 100) + "%";
+  el.style.background = color(p);
+}
+function dibujar(canvasId, datos) {
+  const c = $(canvasId), dpr = window.devicePixelRatio || 1;
+  c.width = c.clientWidth * dpr; c.height = c.clientHeight * dpr;
+  const g = c.getContext("2d"), w = c.width, h = c.height;
+  g.clearRect(0, 0, w, h);
+  if (datos.length < 2) return;
+  g.strokeStyle = getComputedStyle(document.documentElement).getPropertyValue("--acento") || "#c8102e";
+  g.lineWidth = 2 * dpr;
+  g.beginPath();
+  datos.forEach((v, i) => {
+    const x = (i / (MAX_PUNTOS - 1)) * w, y = h - (v / 100) * (h - 4) - 2;
+    i ? g.lineTo(x, y) : g.moveTo(x, y);
+  });
+  g.stroke();
+}
+function empujar(lista, v) { lista.push(v); if (lista.length > MAX_PUNTOS) lista.shift(); }
+
+function pintar(d) {
+  $("sistema").textContent = `${d.sistema.host} · ${d.sistema.so} · ${d.sistema.nucleos} núcleos · encendido hace ${tiempo(d.sistema.uptime_s)}`;
+
+  $("cpu-valor").textContent = d.cpu.total + " %";
+  $("cpu-detalle").textContent = "Carga (1/5/15 min): " + d.cpu.carga.join(" / ");
+  barra("cpu-barra", d.cpu.total);
+  empujar(hist.cpu, d.cpu.total); dibujar("cpu-hist", hist.cpu);
+
+  $("ram-valor").textContent = d.ram.porcentaje + " %";
+  $("ram-detalle").textContent = `${bytes(d.ram.usada)} de ${bytes(d.ram.total)} · Swap ${d.swap.porcentaje} %`;
+  barra("ram-barra", d.ram.porcentaje);
+  empujar(hist.ram, d.ram.porcentaje); dibujar("ram-hist", hist.ram);
+
+  $("disco-valor").textContent = d.disco.porcentaje + " %";
+  $("disco-detalle").textContent = `${bytes(d.disco.usado)} de ${bytes(d.disco.total)}`;
+  barra("disco-barra", d.disco.porcentaje);
+
+  $("red-bajada").textContent = bytes(d.red.bajada_bps) + "/s";
+  $("red-subida").textContent = bytes(d.red.subida_bps) + "/s";
+
+  $("nucleos").innerHTML = d.cpu.por_nucleo.map((p, i) =>
+    `<div class="nucleo">N${i} · ${p}%<div class="barra"><div style="width:${p}%;background:${color(p)}"></div></div></div>`
+  ).join("");
+
+  $("procesos").innerHTML = d.procesos.map(p =>
+    `<tr><td>${p.pid}</td><td>${p.nombre}</td><td>${p.cpu}</td><td>${p.ram}</td></tr>`
+  ).join("");
+
+  $("estado").className = "";
+  $("estado").textContent = "Actualizado " + new Date().toLocaleTimeString() + " · cada " + INTERVALO_MS / 1000 + " s";
+}
+
+async function actualizar() {
+  try {
+    // Ruta RELATIVA (sin "/" inicial): nginx sirve esta app bajo /monitor/
+    const r = await fetch("stats", { cache: "no-store" });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    pintar(await r.json());
+  } catch (e) {
+    $("estado").className = "error";
+    $("estado").textContent = "No se pudo obtener datos: " + e.message;
+  }
+}
+actualizar();
+setInterval(actualizar, INTERVALO_MS);
+</script>
+</body>
+</html>
