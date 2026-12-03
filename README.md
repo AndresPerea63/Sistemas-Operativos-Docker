@@ -194,14 +194,10 @@ Durante el despliegue y puesta en marcha del entorno en WSL2 (Ubuntu) con Docker
 
 ### 10. Capturas de mi parte
 
-Están en `docs/capturas/`:
-
-- Versiones de docker, compose y git
-- `docker ps`
-- `docker network ls`
-- `docker volume ls`
-- La página de Nginx en el navegador
-- La prueba de persistencia de PostgreSQL
+![Versiones, redes y volúmenes](docs/capturas/versiones-redes-volumenes.png)
+![Página de Nginx](docs/capturas/nginx-integrantes.png)
+![Persistencia de PostgreSQL](docs/capturas/postgres-persistencia.png)
+![Repositorio en GitHub](docs/capturas/github-repo.png)
 
 ---
 
