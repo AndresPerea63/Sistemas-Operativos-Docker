@@ -1,3 +1,11 @@
+## Integrantes 
+```text
+ id |          nombre          | codigo  |               rol
+----+--------------------------+---------+----------------------------------
+  1 | Andrés David Perea Ríos  | 2559770 | Base e infraestructura
+  2 | Santiago Romero Restrepo | 2559949 | Servicios de datos y desarrollo
+  3 | Jhon Kennedy Isaza Velez | 2559887 | App de monitoreo
+```
 ## Parte 1: Base e infraestructura (Andrés)
 
 Mi parte fue dejar listo todo lo básico para que mis compañeros pudieran montar sus servicios encima: instalar las herramientas, armar la estructura del proyecto, el `docker-compose.yml`, la red, el Nginx con la página de integrantes, PostgreSQL con su volumen y el repositorio en GitHub.
