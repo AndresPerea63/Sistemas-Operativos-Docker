@@ -1,7 +1,12 @@
-SELECT state, count(*) FROM pg_stat_activity WHERE backend_type = 'client backend' GROUP BY state;
+SELECT state, count(*)
+FROM pg_stat_activity
+WHERE backend_type = 'client backend' AND pid <> pg_backend_pid()
+GROUP BY state;
 
 SELECT application_name, state, count(*)
-FROM pg_stat_activity WHERE application_name LIKE 'stress-%'
+FROM pg_stat_activity
+WHERE application_name LIKE 'stress-%' 
+  AND backend_type = 'client backend'
 GROUP BY application_name, state ORDER BY application_name, state;
 
 SELECT pid, application_name, now() - query_start AS duration, state, wait_event_type, wait_event, left(query, 80) AS query
