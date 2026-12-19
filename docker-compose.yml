@@ -64,6 +64,7 @@ services:
   jupyter:
     build: ./jupyter
     container_name: jupyter
+    shm_size: "2gb"  # DataLoader con workers pasa tensores por /dev/shm (64 MB por defecto no alcanza)
     env_file: .env
     environment:
       JUPYTER_TOKEN: ${JUPYTER_TOKEN}
