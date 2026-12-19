@@ -300,7 +300,7 @@ Mi parte fue convertir el motor de estrés de `stress-engine/` en una aplicació
 
 ### 1. Qué es la app
 
-Es el generador de carga del mini-proyecto. Desde el navegador se pueden iniciar y detener de forma individual el **HTTP Flood**, el **Query Flood**, el **Insert Flood** y el **Lock Contention**, configurando conexiones, duración y tamaño de lote. La descripción detallada de cada mecanismo está en la sección de mecanismos (Persona A).
+Es el generador de carga del mini-proyecto. Desde el navegador se pueden iniciar y detener de forma individual el **HTTP Flood**, el **Query Flood**, el **Insert Flood** y el **Lock Contention**, configurando conexiones, duración y tamaño de lote. La descripción detallada de cada mecanismo está en la sección de mecanismos (Parte 5).
 
 ```
 Navegador ──► stress-app (Next.js :3000) ──┬─► postgres:5432   (motor de estrés, pg_stat_activity, pg_locks)
@@ -339,7 +339,7 @@ stress-engine/
 │       ├── stress/reset        POST    reiniciar datos
 │       ├── sistema             GET     CPU% y RAM% (proxy al /stats del monitor)
 │       └── ping                GET     objetivo opcional del HTTP Flood sobre Next.js
-├── lib/stress/                 (motor de estrés, Persona A)
+├── lib/stress/                 (motor de estrés, Parte 5)
 └── scripts/run-stress.ts       (el mismo motor desde la terminal)
 ```
 
@@ -395,3 +395,141 @@ diff docker-compose.yml.bak docker-compose.yml
 - **CPU% y RAM% en "–":** el monitor no está arriba. Revisar con `docker logs monitor`.
 - **`port is already allocated` en el 3000:** definir `STRESS_APP_PORT=3001` en `.env` y repetir `docker compose up -d`.
 - **El HTTP Flood no genera carga visible:** probar con el objetivo `http://127.0.0.1:3000/api/ping`, que consume CPU en el propio Next.js, o aumentar las peticiones paralelas por conexión.
+
+
+
+
+
+
+## Parte 5: Motor de estrés y mecanismos (Santiago)
+
+Mi parte fue el motor que genera la carga: las tablas de prueba en PostgreSQL, los cuatro mecanismos de estrés (HTTP Flood, Query Flood, Insert Flood y Lock Contention), sus parámetros y las consultas de diagnóstico para ver qué pasa dentro de la base de datos mientras corre la carga. La instalación y el dashboard están en la Parte 4 y el monitor en la Parte 3; aquí explico **qué hace cada mecanismo y cómo se observa**.
+
+El motor está en `stress-engine/lib/stress/`. No depende de Next.js: el dashboard lo importa, y también se puede ejecutar solo desde la terminal.
+
+### 1. Tablas de prueba
+
+La app las crea al arrancar (`instrumentation.ts` llama a `ensureSchema()`). Usa `CREATE TABLE IF NOT EXISTS` y solo llena una tabla si está vacía, así que reiniciar la app no duplica datos.
+
+| Tabla | Filas | Para qué sirve |
+|---|---|---|
+| `stress_clientes` | 100 000 | Tabla grande para los JOIN del Query Flood |
+| `stress_pedidos` | 1 000 000 | Tabla grande para los JOIN del Query Flood |
+| `stress_inserts` | empieza vacía | Destino del Insert Flood |
+| `stress_locks` | 10 | Pocas filas "calientes" para el Lock Contention |
+
+`stress_pedidos.cliente_id` no tiene índice a propósito: así cada JOIN recorre la tabla completa y consume CPU, que es lo que se quiere medir.
+
+### 2. Los cuatro mecanismos
+
+Cada conexión de base de datos se identifica con `application_name = stress-<mecanismo>`, así se distingue en `pg_stat_activity`.
+
+| Mecanismo | Qué hace | Proceso afectado | Recurso que satura | Métrica observable |
+|---|---|---|---|---|
+| **HTTP Flood** | Peticiones GET concurrentes a una URL | `node` (API Express o Next.js) | CPU y event loop de Node, red | CPU% de `node` en htop y `docker stats` |
+| **Query Flood** | JOIN + `GROUP BY` + `ORDER BY` sobre las tablas grandes, en bucle | `postgres` | CPU y memoria | CPU% de `postgres`, filas `active` con consultas largas |
+| **Insert Flood** | `INSERT` por lotes en `stress_inserts`, cada uno en su propia transacción | `postgres` (escritura) | Disco, por el WAL | `wal_bytes` creciendo, I/O wait en `iostat`, disco en `docker stats` |
+| **Lock Contention** | Todas las conexiones piden `FOR UPDATE` sobre las mismas filas | Sesiones de `postgres` | Ninguno de CPU o disco: espera y latencia | `wait_event_type = Lock` en `pg_stat_activity`, filas con `granted = false` en `pg_locks` |
+
+**HTTP Flood.** Cada conexión envía `lote` peticiones en paralelo y repite el ciclo hasta que termina la duración. Tiene dos destinos útiles: la API Express (`http://api:3000/integrantes`), que además consulta PostgreSQL, y la ruta `http://127.0.0.1:3000/api/ping` del propio Next.js, que calcula hashes SHA-256 en el hilo principal y por eso satura el event loop de Next.js. No abre conexiones a la base de datos.
+
+**Query Flood.** Cada conexión ejecuta sin parar esta consulta, con un umbral `monto > X` aleatorio entre 0 y 50 para que no sea siempre la misma:
+
+```sql
+SELECT c.ciudad, count(*), sum(p.monto), avg(p.monto)
+FROM stress_clientes c JOIN stress_pedidos p ON p.cliente_id = c.id
+WHERE p.monto > $1 GROUP BY c.ciudad ORDER BY 3 DESC;
+```
+
+PostgreSQL puede repartir cada consulta entre varios *parallel workers*, así que el uso de CPU de `postgres` es mayor que el número de conexiones.
+
+**Insert Flood.** Cada conexión inserta `lote` filas por sentencia con `generate_series`, con un texto de 64 caracteres por fila. Cada `INSERT` es una transacción: al hacer `COMMIT`, PostgreSQL escribe en el WAL (registro de transacciones) y lo fuerza a disco antes de confirmar. Muchas conexiones haciendo esto a la vez estresan la escritura.
+
+**Lock Contention.** Cada conexión abre una transacción, pide `SELECT ... FOR UPDATE` sobre las filas `1..lote` de `stress_locks`, mantiene el lock `retencionMs` milisegundos, hace `UPDATE` y `COMMIT`. Solo una transacción puede tener el lock; las demás esperan. Las filas se piden siempre en orden ascendente, así que no hay deadlocks. La latencia que se mide incluye el tiempo de espera del lock.
+
+### 3. Parámetros
+
+Todos los mecanismos reciben `conexiones`, `duracion` y `lote`. Si falta alguno se usa el valor por defecto; si se sale del rango, el motor lo ajusta al límite.
+
+| Parámetro | Qué es | Rango |
+|---|---|---|
+| `conexiones` | Conexiones concurrentes | 1 a 80 |
+| `duracion` | Segundos de carga; se detiene sola al terminar | 1 a 600 |
+| `lote` | Depende del mecanismo (ver abajo) | 1 a 10 000 |
+
+| Mecanismo | `lote` significa | Parámetro extra | Defecto (conexiones / duración / lote) |
+|---|---|---|---|
+| `http-flood` | Peticiones paralelas por conexión en cada ciclo | `url` | 20 / 30 / 1 |
+| `query-flood` | No se usa | Ninguno | 10 / 30 / 1 |
+| `insert-flood` | Filas por cada `INSERT` | Ninguno | 10 / 30 / 500 |
+| `lock-contention` | Filas bloqueadas por transacción (máximo 10) | `retencionMs`: tiempo que se retiene el lock, de 0 a 30 000 ms | 10 / 30 / 1, retención 500 |
+
+El tope de 80 conexiones deja margen frente a `max_connections` de PostgreSQL (100 por defecto), para que pgAdmin, la API y las consultas de diagnóstico no se queden sin conexión. Solo corre una ejecución por mecanismo a la vez, y al detenerla se cierran sus conexiones en PostgreSQL.
+
+### 4. Cómo usarlo
+
+**Desde el dashboard** (`http://localhost:3000`): cada tarjeta tiene los campos de la tabla anterior y los botones **Iniciar** y **Detener**. **Iniciar los 4** lanza el escenario simultáneo.
+
+**Desde la terminal**, sin el dashboard (el puerto 5432 está publicado, así que desde el anfitrión funciona con `localhost`):
+
+```bash
+cd stress-engine
+npm install
+set -a; source ../.env; set +a      # el script no lee el .env por su cuenta
+
+npx tsx scripts/run-stress.ts query-flood --conexiones 4 --duracion 30
+npx tsx scripts/run-stress.ts insert-flood --conexiones 5 --lote 1000 --duracion 20
+npx tsx scripts/run-stress.ts lock-contention --conexiones 8 --lote 2 --retencion 500 --duracion 30
+npx tsx scripts/run-stress.ts http-flood --url http://localhost/api/integrantes --conexiones 10
+npx tsx scripts/run-stress.ts todos --duracion 30      # los cuatro a la vez
+npx tsx scripts/run-stress.ts reset                    # vacía stress_inserts y reinicia los locks
+```
+
+Mientras corre, la terminal muestra una tabla con las operaciones, las operaciones por segundo, la latencia media y p95 y los errores de cada mecanismo. Con `Ctrl+C` se detiene todo.
+
+### 5. Diagnóstico en PostgreSQL
+
+Con la carga activa, en otra terminal y desde la raíz del repo:
+
+```bash
+docker exec -i postgres psql -U admin -d entorno_db < postgres/diagnostico.sql
+```
+
+| Consulta | Qué muestra |
+|---|---|
+| Conexiones por estado | Cuántas conexiones hay `active`, `idle`, etc. (sin contar la propia sesión de diagnóstico) |
+| Conexiones `stress-%` | Cuántas abrió cada mecanismo |
+| Consultas no inactivas | Qué se está ejecutando y desde hace cuánto |
+| Sesiones esperando un lock | Quién espera y quién lo bloquea (`pg_blocking_pids`) |
+| `pg_locks` no concedidos | Locks pedidos que todavía no se otorgan |
+| Transacciones que bloquean | Quién tiene el lock y desde hace cuánto |
+| `pg_stat_wal` | Registros y bytes escritos en el WAL |
+| Tablas `stress_%` | Filas y tamaño de cada tabla de prueba |
+
+Qué se espera ver:
+
+- **Query Flood:** conexiones `active` y consultas largas en la tercera consulta.
+- **Insert Flood:** `wal_bytes` creciendo rápido y `stress_inserts` aumentando de tamaño.
+- **Lock Contention:** una sesión que tiene el lock y las demás con `wait_event_type = Lock`, y filas con `granted = false` en `pg_locks`.
+- **HTTP Flood:** casi nada dentro de PostgreSQL; el efecto se ve en el CPU de `node`.
+
+### 6. Ejemplo de lo observado
+
+Mediciones de una ejecución en mi equipo, con el diagnóstico tomado mientras corría la carga:
+
+| Mecanismo | Configuración | Resultado |
+|---|---|---|
+| Query Flood | 4 conexiones, 60 s | 86 consultas (1.4 por segundo), latencia media 2741 ms y p95 3809 ms, 0 errores |
+| Insert Flood | 5 conexiones, lote 1000, 20 s | 1590 `INSERT` (79.5 por segundo), latencia media 62.7 ms y p95 105 ms, 0 errores |
+
+Dos cosas que se vieron en el diagnóstico:
+
+- En el Query Flood, la tercera consulta mostró **11 filas** con solo 4 conexiones. Las 7 restantes son *parallel workers* de PostgreSQL, que ejecutan la misma consulta con el mismo `application_name`.
+- En el Insert Flood, `wal_bytes` pasó de unos 179 MB (tras crear las tablas) a 356 MB a mitad de la prueba, y `stress_inserts` ya tenía 878 000 filas. Dos de las cinco conexiones esperaban en `LWLock / BufferContent`: es contención por una página de memoria compartida de la tabla, no un lock de fila, por eso no aparece en `pg_locks`.
+
+### 7. Cosas a tener en cuenta
+
+- **Los *parallel workers* heredan el `application_name`.** Por eso la consulta de conexiones `stress-%` filtra `backend_type = 'client backend'`; sin ese filtro el Query Flood parece tener más conexiones de las que abrió.
+- **El generador de carga corre en la misma máquina que el servidor.** Parte de la CPU y la RAM que se miden es del propio generador, no solo del sistema bajo prueba.
+- **El Query Flood es pesado.** Con 1 millón de pedidos, cada JOIN tarda varios segundos. Si el equipo se queda muy lento, hay que bajar `STRESS_ROWS_PEDIDOS` antes de crear las tablas, o usar menos conexiones. Ese valor solo se aplica cuando las tablas se crean; para cambiarlo después hay que borrar `stress_clientes` y `stress_pedidos` y reiniciar la app.
+- **El Insert Flood ocupa disco** (la tabla y el WAL). Conviene ejecutar `reset` después de cada prueba.
