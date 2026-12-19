@@ -11,7 +11,8 @@ ACCION="${1:?cpus | mem | renice | reset}"; V="${2:-}"
 case "$ACCION" in
   cpus)   docker update --cpus "${V:-1.0}" "$C" ;;
   mem)    docker update --memory "${V:-3g}" --memory-swap "${V:-3g}" "$C" ;;
-  reset)  docker update --cpus 0 --memory 0 --memory-swap -1 "$C" ;;
+  # --cpus 0 NO quita el límite en Docker; se deja el total de núcleos, que equivale a sin límite
+  reset)  docker update --cpus "$(nproc)" --memory 0 --memory-swap -1 "$C" ;;
   renice)
     for pid in $(docker top "$C" -eo pid,comm | awk '$2 ~ /python/ {print $1}'); do
       sudo renice -n "${V:-10}" -p "$pid"
