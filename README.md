@@ -348,6 +348,36 @@ Mediciones completas en [`docs/informe_resultados.md`](docs/informe_resultados.m
 
 Cambios al notebook del profesor: `IMG_RESIZE = 2500`, `NUM_WORKERS` como parámetro, `multiprocessing_context='fork'` (Python 3.14 usa `forkserver` y los workers no pueden importar las clases del notebook) y `AdaptiveAvgPool2d((16, 16))` en lugar de `(32, 32)`: con `(32, 32)` el modelo tiene 1.090 M de parámetros (~17 GB con gradientes y Adam), mientras que el enunciado habla de ~262 M; con `(16, 16)` son 285 M. En el compose, `jupyter` lleva `shm_size: "2gb"`.
 
+### 6. Capturas de monitoreo
+
+Capturas tomadas a mano en WSL durante cada escenario (htop, vmstat, iostat y docker stats). Los datos crudos de cada uno están en `evidencias/<escenario>/`.
+
+**Reposo.** El sistema sin carga: CPU libre (~97 %), load average 0,19 y los contenedores casi en 0 %.
+
+![Reposo: htop](docs/capturas/reposo_htop.png)
+![Reposo: docker stats](docs/capturas/reposo_dockerstats.png)
+![Reposo: vmstat](docs/capturas/reposo_vmstat.png)
+![Reposo: iostat](docs/capturas/reposo_iostat.png)
+
+**Web (Query Flood).** `postgres` llega a 1.204 % de CPU, los 12 núcleos están al 100 % y el load average pasa de 25. Es la carga de consultas pesadas sobre PostgreSQL.
+
+![Web: htop](docs/capturas/web_htop.png)
+![Web: docker stats](docs/capturas/web_dockerstats.png)
+![Web: vmstat](docs/capturas/web_vmstat.png)
+![Web: iostat](docs/capturas/web_iostat.png)
+
+**Simultáneo (HTTP Flood + notebook).** `next-server` (la app de estrés) y los procesos `python` del entrenamiento compiten por CPU: `jupyter` pasa de 500 % y `stress-app` llega al 100 %. La captura de `docker stats` se tomó un instante después, cuando el HTTP Flood ya había terminado.
+
+![Simultáneo: htop](docs/capturas/simultaneo_htop.png)
+![Simultáneo: docker stats](docs/capturas/simultaneo_dockerstats.png)
+![Simultáneo: vmstat](docs/capturas/simultaneo_vmstat.png)
+![Simultáneo: iostat](docs/capturas/simultaneo_iostat.png)
+
+**Recuperación.** Tras detener las cargas el load average baja a 0,92 y la CPU vuelve a quedar libre.
+
+![Recuperación: htop](docs/capturas/recuperacion_htop.png)
+![Recuperación: docker stats](docs/capturas/recuperacion_dockerstats.png)
+
 ## Parte 4: App Next.js de estrés, dashboard y despliegue (Persona B)
 
 Mi parte fue convertir el motor de estrés de `stress-engine/` en una aplicación web **Next.js 14 (App Router + TypeScript)**, con un dashboard para controlar los cuatro mecanismos y ver métricas en vivo, y desplegarla como un servicio nuevo en el `docker-compose.yml` sin tocar los demás.
