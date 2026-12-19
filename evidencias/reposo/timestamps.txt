@@ -1,0 +1,2 @@
+[02:56:06] Inicio 'reposo' (60s)
+[02:57:12] Fin 'reposo'. Archivos en evidencias/reposo

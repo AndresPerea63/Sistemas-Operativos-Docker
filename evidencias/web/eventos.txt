@@ -1,0 +1,5 @@
+01:36:31 INICIO http-flood {"conexiones":50,"duracion":50}
+01:37:31 INICIO query-flood {"conexiones":20,"duracion":50}
+01:38:32 INICIO insert-flood {"conexiones":20,"duracion":50,"lote":1000}
+01:39:32 INICIO lock-contention {"conexiones":20,"duracion":50,"retencionMs":1000}
+01:41:23 FIN web

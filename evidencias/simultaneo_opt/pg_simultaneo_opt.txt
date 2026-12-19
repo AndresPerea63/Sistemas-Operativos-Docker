@@ -1,0 +1,772 @@
+== 02:26:48
+ state  | count 
+--------+-------
+        |     5
+ active |     1
+(2 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:26:53
+ state  | count 
+--------+-------
+        |     5
+ active |     4
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:26:58
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:27:04
+ state  | count 
+--------+-------
+        |     5
+ active |    27
+ idle   |     9
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:27:09
+ state  | count 
+--------+-------
+        |     5
+ active |    29
+ idle   |     9
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:27:15
+ state  | count 
+--------+-------
+        |     5
+ active |    27
+ idle   |    11
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:27:20
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:27:26
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:27:31
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:27:37
+ state  | count 
+--------+-------
+        |     5
+ active |    26
+ idle   |    11
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:27:42
+ state  | count 
+--------+-------
+        |     5
+ active |    24
+ idle   |    12
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:27:48
+ state  | count 
+--------+-------
+        |     5
+ active |    26
+ idle   |    11
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:27:54
+ state  | count 
+--------+-------
+        |     5
+ active |    27
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:27:59
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:28:05
+ state  | count 
+--------+-------
+        |     5
+ active |    29
+ idle   |     9
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:28:11
+ state  | count 
+--------+-------
+        |     5
+ active |    25
+ idle   |    11
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:28:16
+ state  | count 
+--------+-------
+        |     5
+ active |    29
+ idle   |     9
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:28:22
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:28:27
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:28:33
+ state  | count 
+--------+-------
+        |     5
+ active |    26
+ idle   |    11
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:28:39
+ state  | count 
+--------+-------
+        |     5
+ active |    25
+ idle   |    12
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:28:45
+ state  | count 
+--------+-------
+        |     5
+ active |    25
+ idle   |    11
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:28:51
+ state  | count 
+--------+-------
+        |     5
+ active |    24
+ idle   |    12
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:28:56
+ state  | count 
+--------+-------
+        |     5
+ active |    26
+ idle   |    12
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:29:02
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:29:08
+ state  | count 
+--------+-------
+        |     5
+ active |    26
+ idle   |    11
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:29:14
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:29:19
+ state  | count 
+--------+-------
+        |     5
+ active |    27
+ idle   |    11
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:29:25
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:29:30
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:29:36
+ state  | count 
+--------+-------
+        |     5
+ active |    25
+ idle   |    13
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:29:42
+ state  | count 
+--------+-------
+        |     5
+ active |    27
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:29:47
+ state  | count 
+--------+-------
+        |     5
+ active |    27
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:29:53
+ state  | count 
+--------+-------
+        |     5
+ active |    27
+ idle   |    11
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:29:58
+ state  | count 
+--------+-------
+        |     5
+ active |    27
+ idle   |    11
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:30:04
+ state  | count 
+--------+-------
+        |     5
+ active |    26
+ idle   |    11
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:30:10
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:30:16
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:30:22
+ state  | count 
+--------+-------
+        |     5
+ active |    25
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:30:27
+ state  | count 
+--------+-------
+        |     5
+ active |    21
+ idle   |    13
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:30:32
+ state  | count 
+--------+-------
+        |     5
+ active |    26
+ idle   |    11
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:30:38
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:30:44
+ state  | count 
+--------+-------
+        |     5
+ active |    29
+ idle   |     9
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:30:50
+ state  | count 
+--------+-------
+        |     5
+ active |    24
+ idle   |    12
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:30:56
+ state  | count 
+--------+-------
+        |     5
+ active |    26
+ idle   |    11
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:31:02
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:31:07
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:31:13
+ state  | count 
+--------+-------
+        |     5
+ active |    26
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:31:19
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:31:24
+ state  | count 
+--------+-------
+        |     5
+ active |    28
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:31:30
+ state  | count 
+--------+-------
+        |     5
+ active |    24
+ idle   |    11
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:31:36
+ state  | count 
+--------+-------
+        |     5
+ active |     1
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:31:41
+ state  | count 
+--------+-------
+        |     5
+ active |     1
+ idle   |    10
+(3 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:31:46
+ state  | count 
+--------+-------
+        |     5
+ active |     1
+(2 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:31:51
+ state  | count 
+--------+-------
+        |     5
+ active |     1
+(2 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:31:57
+ state  | count 
+--------+-------
+        |     5
+ active |     1
+(2 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:32:02
+ state  | count 
+--------+-------
+        |     5
+ active |     1
+(2 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:32:07
+ state  | count 
+--------+-------
+        |     5
+ active |     1
+(2 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:32:12
+ state  | count 
+--------+-------
+        |     5
+ active |     1
+(2 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+
+== 02:32:18
+ state  | count 
+--------+-------
+        |     5
+ active |     1
+(2 rows)
+
+ locks_esperando 
+-----------------
+               0
+(1 row)
+

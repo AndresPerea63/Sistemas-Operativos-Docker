@@ -1,0 +1,6 @@
+postgres
+NanoCpus=4000000000 Memory=0
+02:38:41 INICIO http-flood {"conexiones":50,"duracion":280}
+02:38:41 INICIO query-flood {"conexiones":20,"duracion":280}
+02:38:52 INICIO notebook
+02:44:47 FIN simultaneo_opt_pg

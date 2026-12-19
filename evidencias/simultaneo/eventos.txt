@@ -1,0 +1,4 @@
+02:19:44 INICIO http-flood {"conexiones":50,"duracion":280}
+02:19:44 INICIO query-flood {"conexiones":20,"duracion":280}
+02:19:56 INICIO notebook
+02:25:17 FIN simultaneo

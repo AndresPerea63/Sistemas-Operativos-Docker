@@ -1,0 +1,2 @@
+[02:33:56] Inicio 'recuperacion' (120s)
+[02:36:09] Fin 'recuperacion'. Archivos en evidencias/recuperacion

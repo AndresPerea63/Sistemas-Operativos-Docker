@@ -1,0 +1,48 @@
+02:20:01 /opt/conda/lib/python3.14/site-packages/IPython/core/interactiveshell.py:2748: UserWarning: You executed the system command !pip which may not work as expected. Try the IPython magic %pip instead.
+02:20:01   warnings.warn(
+02:20:02 Looking in indexes: https://download.pytorch.org/whl/cpu
+02:20:02 Requirement already satisfied: torch in /opt/conda/lib/python3.14/site-packages (2.16.0+cpu)
+02:20:02 Requirement already satisfied: torchvision in /opt/conda/lib/python3.14/site-packages (0.29.2+cpu)
+02:20:02 Requirement already satisfied: torchaudio in /opt/conda/lib/python3.14/site-packages (2.11.1+cpu)
+02:20:02 Requirement already satisfied: filelock in /opt/conda/lib/python3.14/site-packages (from torch) (4.6.1)
+02:20:02 Requirement already satisfied: typing-extensions>=4.15.0 in /opt/conda/lib/python3.14/site-packages (from torch) (4.16.0)
+02:20:02 Requirement already satisfied: setuptools>=77.0.3 in /opt/conda/lib/python3.14/site-packages (from torch) (84.2.1)
+02:20:02 Requirement already satisfied: sympy>=1.13.3 in /opt/conda/lib/python3.14/site-packages (from torch) (1.14.0)
+02:20:02 Requirement already satisfied: networkx>=2.5.1 in /opt/conda/lib/python3.14/site-packages (from torch) (3.7)
+02:20:02 Requirement already satisfied: jinja2 in /opt/conda/lib/python3.14/site-packages (from torch) (3.1.6)
+02:20:02 Requirement already satisfied: fsspec>=0.8.5 in /opt/conda/lib/python3.14/site-packages (from torch) (2026.9.0)
+02:20:02 Requirement already satisfied: numpy in /opt/conda/lib/python3.14/site-packages (from torchvision) (2.5.5)
+02:20:02 Requirement already satisfied: pillow!=8.3.*,>=5.3.0 in /opt/conda/lib/python3.14/site-packages (from torchvision) (13.0.0)
+02:20:02 Requirement already satisfied: mpmath<1.4,>=1.1.0 in /opt/conda/lib/python3.14/site-packages (from sympy>=1.13.3->torch) (1.3.0)
+02:20:02 Requirement already satisfied: MarkupSafe>=2.0 in /opt/conda/lib/python3.14/site-packages (from jinja2->torch) (3.0.4)
+02:20:06 ==================================================
+02:20:06 🔍 CONFIGURACIÓN DEL SISTEMA
+02:20:06 ==================================================
+02:20:06 CPU Físicos: 6
+02:20:06 CPU Lógicos    : 12
+02:20:06 RAM Total      : 12.54 GB
+02:20:06 RAM Disponible : 10.44 GB
+02:20:06 PyTorch Threads: 6
+02:20:06 Contenedor     : SI
+02:20:06 ==================================================
+02:20:06 ⚠️  Generando 50 imágenes de 2500x2500
+02:20:06 📊 Memoria estimada por imagen: 0.07 GB
+02:20:09 🧠 Parámetros del modelo: 285,632,650
+02:20:09 📊 Memoria estimada del modelo: 1.14 GB
+02:20:12 🚀 INICIANDO ENTRENAMIENTO DE ESTRÉS
+02:20:12 📌 Abre otra terminal y ejecuta: docker stats jupyter
+02:20:12 ============================================================
+02:20:12 
+02:20:12 📈 Epoch 1/3
+02:20:53 [2K
+02:20:53 [2K
+02:20:53 Batch 0: Loss=2.2991
+02:20:53 💾 RAM Proceso: 5.06 GB
+02:20:53 💿 RAM Sistema: 66.6%
+02:20:53 ⚙️ CPU Sistema: 99.4%
+02:23:00 [2K
+02:23:00 [2K
+02:23:00 Batch 2: Loss=9.3090
+02:23:00 💾 RAM Proceso: 5.07 GB
+02:23:00 💿 RAM Sistema: 66.6%
+02:23:00 ⚙️ CPU Sistema: 99.7%

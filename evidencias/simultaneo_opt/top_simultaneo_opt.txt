@@ -1,0 +1,2400 @@
+== 02:26:48
+top - 02:26:48 up  1:08,  1 user,  load average: 3.37, 13.12, 10.81
+Tasks:  88 total,   1 running,  87 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.8 us, 10.9 sy,  0.0 ni, 78.3 id,  0.0 wa,  0.0 hi,  5.1 si,  0.0 st 
+MiB Mem :  11962.8 total,   8901.7 free,   1302.5 used,   2041.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10660.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    317 root      20   0 3509144 121508  72332 S  90.9   1.0   0:40.56 dockerd
+    221 root      20   0 2492684  59388  36828 S  63.6   0.5   0:36.75 contain+
+    697 root      20   0 1268816  12780   7768 S  18.2   0.1   0:03.52 contain+
+    752 root      20   0 1268304  11788   7704 S   9.1   0.1   0:01.62 contain+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.74 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:26:50
+top - 02:26:50 up  1:08,  1 user,  load average: 3.10, 12.90, 10.75
+Tasks:  88 total,   1 running,  87 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  3.9 sy,  0.0 ni, 93.0 id,  0.0 wa,  0.0 hi,  3.1 si,  0.0 st 
+MiB Mem :  11962.8 total,   8876.0 free,   1328.2 used,   2041.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10634.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    221 root      20   0 2492684  62308  36828 S  81.8   0.5   0:36.86 contain+
+    317 root      20   0 3509144 121508  72332 S  63.6   1.0   0:40.65 dockerd
+  21958 andres    20   0 2036688  33988  23512 S   9.1   0.3   0:00.05 docker
+  21959 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.74 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:26:52
+top - 02:26:52 up  1:08,  1 user,  load average: 3.10, 12.90, 10.75
+Tasks:  88 total,   1 running,  87 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8865.9 free,   1338.3 used,   2041.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10624.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.74 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.53 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.13 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.59 systemd+
+    146 root      20   0    2888   2080   1948 S   0.0   0.0   0:00.07 chronyd+
+== 02:26:54
+top - 02:26:54 up  1:08,  1 user,  load average: 3.42, 12.80, 10.73
+Tasks: 125 total,  33 running,  92 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.1 us,  7.2 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   8612.8 free,   1591.3 used,   2048.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10371.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    810 root      20   0   10.7g  80860  48456 R 100.0   0.7   2:20.86 node
+    799 root      20   0   10.7g 124000  49340 R  91.7   1.0   4:04.26 next-se+
+  22094 999       20   0  226136  71220  61936 R  83.3   0.6   0:00.37 postgres
+  22096 999       20   0  226136  68068  58784 R  83.3   0.6   0:00.34 postgres
+  22097 999       20   0  226104  74232  64948 R  83.3   0.6   0:00.37 postgres
+  22083 999       20   0  226104  70648  61372 R  41.7   0.6   0:00.35 postgres
+  22084 999       20   0  226080  83896  74620 R  41.7   0.7   0:00.36 postgres
+  22088 999       20   0  226104  79228  69948 R  41.7   0.6   0:00.46 postgres
+== 02:26:57
+top - 02:26:57 up  1:08,  1 user,  load average: 3.42, 12.80, 10.73
+Tasks: 125 total,  36 running,  89 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 87.6 us, 10.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st 
+MiB Mem :  11962.8 total,   8551.3 free,   1652.8 used,   2048.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10310.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.7g 130200  49340 R  81.8   1.1   4:06.29 next-se+
+    810 root      20   0   10.7g  96396  48456 R  81.8   0.8   2:22.23 node
+  22099 999       20   0  226108  94440  85156 R  81.8   0.8   0:00.72 postgres
+  22089 999       20   0  226156  96944  87612 R  72.7   0.8   0:01.09 postgres
+  22090 999       20   0  226156  96948  87616 R  72.7   0.8   0:01.52 postgres
+  22092 999       20   0  226160  96948  87612 R  72.7   0.8   0:01.09 postgres
+  22085 999       20   0  226208  92284  82876 R  45.5   0.8   0:00.77 postgres
+  22086 999       20   0  226188  96944  87616 R  36.4   0.8   0:01.07 postgres
+== 02:26:59
+top - 02:26:59 up  1:08,  1 user,  load average: 6.27, 13.24, 10.88
+Tasks: 125 total,  30 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 91.8 us,  7.5 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   8473.1 free,   1731.1 used,   2048.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10231.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 160996  49340 R 100.0   1.3   4:08.29 next-se+
+  22094 999       20   0  226192  96876  87536 R  90.9   0.8   0:02.16 postgres
+  22090 999       20   0  226188  96952  87616 R  72.7   0.8   0:02.39 postgres
+  22098 999       20   0  226176  96940  87556 R  72.7   0.8   0:01.86 postgres
+  22095 999       20   0  226128  96948  87612 R  54.5   0.8   0:01.54 postgres
+  22099 999       20   0  226160  96924  87588 R  54.5   0.8   0:01.62 postgres
+  22083 999       20   0  226140  97008  87612 R  45.5   0.8   0:01.99 postgres
+  22086 999       20   0  226204  96992  87616 R  45.5   0.8   0:01.81 postgres
+== 02:27:01
+top - 02:27:01 up  1:08,  1 user,  load average: 6.27, 13.24, 10.88
+Tasks: 125 total,  29 running,  96 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 91.5 us,  6.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   8470.0 free,   1734.1 used,   2048.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10228.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 186604  49340 R 100.0   1.5   4:10.25 next-se+
+  22091 999       20   0  226160  96960  87612 R  90.9   0.8   0:03.20 postgres
+  22081 999       20   0  226176  97036  87628 R  81.8   0.8   0:02.99 postgres
+    810 root      20   0   10.7g  98820  48456 S  72.7   0.8   2:24.41 node
+  22088 999       20   0  226188  96956  87612 R  54.5   0.8   0:03.10 postgres
+  22089 999       20   0  226208  97008  87612 R  54.5   0.8   0:02.39 postgres
+  22092 999       20   0  222092  93108  87572 S  45.5   0.8   0:03.27 postgres
+  22094 999       20   0  226140  96936  87536 R  45.5   0.8   0:03.08 postgres
+== 02:27:03
+top - 02:27:03 up  1:08,  1 user,  load average: 6.27, 13.24, 10.88
+Tasks: 129 total,  32 running,  97 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.6 us,  5.2 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   8475.7 free,   1728.4 used,   2048.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10234.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22088 999       20   0  226224  96956  87612 R 100.0   0.8   0:04.08 postgres
+  22091 999       20   0  226208  97004  87612 R  81.8   0.8   0:04.12 postgres
+    799 root      20   0   10.8g 187844  49340 R  72.7   1.5   4:12.15 next-se+
+  22084 999       20   0  226108  96992  87612 R  72.7   0.8   0:03.08 postgres
+  22090 999       20   0  226208  97000  87616 R  63.6   0.8   0:04.21 postgres
+  22100 999       20   0  226096  96960  87612 R  54.5   0.8   0:03.06 postgres
+  22101 999       20   0  226176  96996  87612 R  45.5   0.8   0:03.85 postgres
+    810 root      20   0   10.7g  98888  48456 S  36.4   0.8   2:25.62 node
+== 02:27:05
+top - 02:27:06 up  1:08,  1 user,  load average: 8.97, 13.68, 11.04
+Tasks: 130 total,  31 running,  99 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 89.9 us,  8.6 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   8405.7 free,   1798.4 used,   2048.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10164.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 192172  49340 R 100.0   1.6   4:14.01 next-se+
+  22477 999       20   0  225204  77264  68372 R  72.7   0.6   0:00.34 postgres
+  22097 999       20   0  226240  97004  87604 R  63.6   0.8   0:04.44 postgres
+    810 root      20   0   10.7g  99412  48456 R  54.5   0.8   2:26.67 node
+  22474 999       20   0  225204  89364  80472 R  54.5   0.7   0:00.48 postgres
+  22090 999       20   0  226208  97000  87616 R  45.5   0.8   0:05.35 postgres
+  22100 999       20   0  226176  97012  87612 R  45.5   0.8   0:03.97 postgres
+  22422 andres    20   0   90496  71460  20832 R  45.5   0.6   0:01.84 jupyter+
+== 02:27:08
+top - 02:27:08 up  1:08,  1 user,  load average: 8.97, 13.68, 11.04
+Tasks: 130 total,  31 running,  99 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 95.4 us,  3.8 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8372.7 free,   1831.4 used,   2048.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10131.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22089 999       20   0  226208  96992  87612 R 100.0   0.8   0:04.61 postgres
+  22084 999       20   0  226108  96992  87612 R  90.0   0.8   0:04.86 postgres
+  22087 999       20   0  226144  97032  87612 R  80.0   0.8   0:04.27 postgres
+    799 root      20   0   10.8g 198684  49340 R  70.0   1.6   4:15.93 next-se+
+  22088 999       20   0  226188  96956  87612 R  70.0   0.8   0:05.94 postgres
+    810 root      20   0   10.7g  99444  48456 R  60.0   0.8   2:27.74 node
+  22086 999       20   0  226204  96992  87616 R  50.0   0.8   0:04.85 postgres
+  22092 999       20   0  226176  96996  87612 R  50.0   0.8   0:05.60 postgres
+== 02:27:10
+top - 02:27:10 up  1:08,  1 user,  load average: 10.33, 13.89, 11.12
+Tasks: 130 total,  34 running,  96 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.6 us,  6.8 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8349.7 free,   1854.4 used,   2048.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10108.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22096 999       20   0  226144  96968  87584 R  91.7   0.8   0:06.70 postgres
+  22534 andres    20   0  591388  62104  27288 R  83.3   0.5   0:00.52 ipython
+  22613 999       20   0  225204  87632  78740 R  75.0   0.7   0:00.51 postgres
+    799 root      20   0   10.8g 198716  49340 R  66.7   1.6   4:17.78 next-se+
+  22101 999       20   0  226176  96996  87612 R  58.3   0.8   0:05.65 postgres
+  22626 999       20   0  225204  61600  52708 R  50.0   0.5   0:00.20 postgres
+    810 root      20   0   10.7g  99628  48456 R  33.3   0.8   2:28.75 node
+  22085 999       20   0  226208  97032  87612 R  33.3   0.8   0:05.63 postgres
+== 02:27:12
+top - 02:27:13 up  1:08,  1 user,  load average: 10.33, 13.89, 11.12
+Tasks: 130 total,  32 running,  98 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 91.6 us,  7.7 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   8255.3 free,   1948.7 used,   2048.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10014.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22100 999       20   0  226176  96996  87612 R  83.3   0.8   0:07.03 postgres
+    799 root      20   0   10.8g 198680  49340 R  75.0   1.6   4:19.88 next-se+
+  22101 999       20   0  226176  96996  87612 R  75.0   0.8   0:06.62 postgres
+  22534 andres    20   0 1227904 244028  85032 R  75.0   2.0   0:02.66 ipython
+  22700 999       20   0  225204  67732  58840 R  58.3   0.6   0:00.24 postgres
+    810 root      20   0   10.7g  99492  48456 R  50.0   0.8   2:29.88 node
+  22691 999       20   0  225204  71352  62460 R  50.0   0.6   0:00.25 postgres
+    221 root      20   0 2492684  66360  36828 S  41.7   0.5   0:37.80 contain+
+== 02:27:15
+top - 02:27:15 up  1:08,  1 user,  load average: 11.99, 14.17, 11.23
+Tasks: 130 total,  40 running,  90 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 85.2 us, 13.3 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   8027.2 free,   2176.8 used,   2048.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   9785.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 2338236 523096  93928 R 100.0   4.3   0:04.48 ipython
+    799 root      20   0   10.8g 199848  49340 R  90.9   1.6   4:21.79 next-se+
+  22095 999       20   0  226176  96996  87612 R  90.9   0.8   0:06.38 postgres
+    810 root      20   0   10.7g  99360  48456 S  72.7   0.8   2:31.10 node
+  22088 999       20   0  226240  96996  87612 R  72.7   0.8   0:07.89 postgres
+  22800 999       20   0  225204  41208  32316 R  63.6   0.3   0:00.09 postgres
+  22081 999       20   0  226176  97040  87628 R  54.5   0.8   0:07.51 postgres
+  22775 999       20   0  225204  73296  64404 R  54.5   0.6   0:00.27 postgres
+== 02:27:17
+top - 02:27:17 up  1:09,  1 user,  load average: 11.99, 14.17, 11.23
+Tasks: 132 total,  31 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.2 us,  7.0 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   7335.9 free,   2868.1 used,   2048.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   9094.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 199984  49340 R  72.7   1.6   4:23.75 next-se+
+  22081 999       20   0  226176  97040  87628 R  72.7   0.8   0:08.41 postgres
+  22085 999       20   0  226208  97032  87612 R  72.7   0.8   0:07.87 postgres
+  22091 999       20   0  226208  96996  87612 R  72.7   0.8   0:08.20 postgres
+  22088 999       20   0  226240  96996  87612 R  63.6   0.8   0:09.14 postgres
+  22534 andres    20   0 2338236   1.2g  93928 R  63.6   9.9   0:06.36 ipython
+  22882 999       20   0  225204  62744  53852 R  54.5   0.5   0:00.21 postgres
+  22087 999       20   0  226144  97032  87612 R  45.5   0.8   0:07.46 postgres
+== 02:27:19
+top - 02:27:19 up  1:09,  1 user,  load average: 13.67, 14.48, 11.35
+Tasks: 130 total,  30 running, 100 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.2 us,  7.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   7079.2 free,   3124.8 used,   2048.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   8837.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 2478752   1.4g  96136 R 110.0  12.2   0:08.49 ipython
+  22921 999       20   0  225204  70228  61336 R 100.0   0.6   0:00.23 postgres
+  22085 999       20   0  226240  97032  87612 R  90.0   0.8   0:09.06 postgres
+  22926 999       20   0  225204  44868  35976 R  90.0   0.4   0:00.11 postgres
+    799 root      20   0   10.8g 201084  49340 R  50.0   1.6   4:25.72 next-se+
+  22089 999       20   0  226208  96992  87612 R  50.0   0.8   0:07.95 postgres
+  22093 999       20   0  226176  96992  87612 R  50.0   0.8   0:08.93 postgres
+  22927 999       20   0  225204  40100  31208 R  50.0   0.3   0:00.07 postgres
+== 02:27:21
+top - 02:27:21 up  1:09,  1 user,  load average: 13.67, 14.48, 11.35
+Tasks: 132 total,  33 running,  99 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 93.5 us,  5.8 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   6694.1 free,   3510.0 used,   2192.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   8452.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 201264  49340 R  81.8   1.6   4:27.61 next-se+
+  22093 999       20   0  226240  96992  87612 R  81.8   0.8   0:09.94 postgres
+  22098 999       20   0  226208  96940  87556 R  81.8   0.8   0:10.38 postgres
+    810 root      20   0   10.7g 100244  48456 R  45.5   0.8   2:34.52 node
+  22085 999       20   0  226208  97032  87612 R  45.5   0.8   0:09.92 postgres
+  22092 999       20   0  226176  96996  87612 R  45.5   0.8   0:10.27 postgres
+  22101 999       20   0  226176  96996  87612 R  45.5   0.8   0:09.76 postgres
+  22088 999       20   0  226240  96996  87612 R  36.4   0.8   0:10.37 postgres
+== 02:27:23
+top - 02:27:24 up  1:09,  1 user,  load average: 14.82, 14.71, 11.44
+Tasks: 132 total,  33 running,  99 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.6 us,  5.2 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   5831.0 free,   4372.9 used,   2192.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   7589.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 199620  49340 R  66.7   1.6   4:29.50 next-se+
+  22094 999       20   0  226240  96920  87536 R  66.7   0.8   0:10.19 postgres
+  22534 andres    20   0 3772000   1.9g 180056 R  66.7  16.3   0:10.29 ipython
+  23069 999       20   0  225204  84244  75352 R  66.7   0.7   0:00.42 postgres
+    810 root      20   0   10.7g  99656  48456 R  58.3   0.8   2:35.41 node
+  22099 999       20   0  226240  96972  87588 R  50.0   0.8   0:10.22 postgres
+  23071 999       20   0  225204  89168  80276 R  50.0   0.7   0:00.49 postgres
+  22083 999       20   0  226204  97008  87612 R  41.7   0.8   0:09.83 postgres
+== 02:27:26
+top - 02:27:26 up  1:09,  1 user,  load average: 14.82, 14.71, 11.44
+Tasks: 133 total,  32 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 82.0 us, 15.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  2.3 si,  0.0 st 
+MiB Mem :  11962.8 total,   5840.0 free,   4363.9 used,   2335.1 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   7598.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 199700  49340 R  81.8   1.6   4:31.38 next-se+
+  22090 999       20   0  226208  97004  87616 S  72.7   0.8   0:11.12 postgres
+  23117 999       20   0  225204  89680  80788 R  72.7   0.7   0:00.62 postgres
+  22086 999       20   0  226236  96992  87616 R  63.6   0.8   0:09.76 postgres
+  22097 999       20   0  226240  96988  87604 R  63.6   0.8   0:11.80 postgres
+  22534 andres    20   0 3772512   2.2g 180120 R  63.6  18.8   0:11.45 ipython
+  22083 999       20   0  226204  97008  87612 R  54.5   0.8   0:10.89 postgres
+  22091 999       20   0  226208  97000  87612 R  54.5   0.8   0:11.38 postgres
+== 02:27:28
+top - 02:27:28 up  1:09,  1 user,  load average: 14.82, 14.71, 11.44
+Tasks: 134 total,  31 running, 103 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 87.3 us, 11.3 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   5808.7 free,   4395.1 used,   2335.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   7567.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22087 999       20   0  226144  97032  87612 R 100.0   0.8   0:11.65 postgres
+    799 root      20   0   10.8g 199844  49340 R  83.3   1.6   4:33.26 next-se+
+  22534 andres    20   0 3773028   2.2g 180120 R  75.0  18.9   0:13.11 ipython
+  22083 999       20   0  226140  97008  87612 R  66.7   0.8   0:11.96 postgres
+  22093 999       20   0  226176  96992  87612 R  58.3   0.8   0:12.11 postgres
+  22099 999       20   0  222108  93120  87548 S  41.7   0.8   0:12.15 postgres
+  22935 andres    20   0 2565468   1.4g  21576 R  41.7  12.3   0:02.23 pt_data+
+  23183 999       20   0  225204  50368  41476 R  41.7   0.4   0:00.12 postgres
+== 02:27:30
+top - 02:27:30 up  1:09,  1 user,  load average: 15.95, 14.94, 11.53
+Tasks: 130 total,  26 running, 104 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 95.5 us,  3.8 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   5565.6 free,   4638.1 used,   2407.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   7324.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 3774680   2.2g 180120 R 136.4  19.1   0:14.89 ipython
+    799 root      20   0   10.8g 200236  49340 R  90.9   1.6   4:35.14 next-se+
+  22098 999       20   0  226208  96940  87556 R  72.7   0.8   0:13.35 postgres
+  22095 999       20   0  226240  96996  87612 R  63.6   0.8   0:11.47 postgres
+  22084 999       20   0  222076  93112  87572 S  54.5   0.8   0:13.88 postgres
+  22091 999       20   0  226208  96996  87612 R  54.5   0.8   0:13.25 postgres
+    810 root      20   0   10.7g 100084  48456 S  45.5   0.8   2:38.73 node
+  22089 999       20   0  226208  96992  87612 R  45.5   0.8   0:11.69 postgres
+== 02:27:33
+top - 02:27:33 up  1:09,  1 user,  load average: 15.95, 14.94, 11.53
+Tasks: 132 total,  40 running,  92 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 90.8 us,  9.2 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   4867.3 free,   5336.4 used,   2407.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   6626.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22084 999       20   0  226140  96992  87612 R  81.8   0.8   0:14.78 postgres
+  22534 andres    20   0 4790828   3.1g 186584 R  81.8  26.7   0:17.05 ipython
+  22083 999       20   0  226204  97008  87612 R  72.7   0.8   0:13.32 postgres
+    799 root      20   0   10.8g 197444  49340 R  54.5   1.6   4:37.17 next-se+
+    810 root      20   0   10.7g  99740  48456 R  45.5   0.8   2:39.84 node
+  22094 999       20   0  226176  96920  87536 R  45.5   0.8   0:12.64 postgres
+  23321 999       20   0  225204  54936  46044 R  45.5   0.4   0:00.11 postgres
+  23322 999       20   0  225204  63824  54932 R  45.5   0.5   0:00.14 postgres
+== 02:27:35
+top - 02:27:35 up  1:09,  1 user,  load average: 17.24, 15.23, 11.64
+Tasks: 132 total,  38 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 85.3 us, 14.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   4387.2 free,   5816.5 used,   2407.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   6146.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 5677720   3.6g 188744 S 100.0  30.8   0:18.98 ipython
+    799 root      20   0   10.8g 197692  49340 R  90.9   1.6   4:39.15 next-se+
+  22099 999       20   0  226176  96972  87588 R  72.7   0.8   0:15.17 postgres
+    810 root      20   0   10.7g  99836  48456 R  63.6   0.8   2:41.04 node
+    317 root      20   0 3509144 121548  72332 S  54.5   1.0   0:42.88 dockerd
+  22088 999       20   0  226204  96992  87612 R  54.5   0.8   0:14.30 postgres
+  22091 999       20   0  226176  96996  87612 R  45.5   0.8   0:14.47 postgres
+  22094 999       20   0  226240  96920  87536 R  45.5   0.8   0:13.36 postgres
+== 02:27:37
+top - 02:27:37 up  1:09,  1 user,  load average: 17.24, 15.23, 11.64
+Tasks: 133 total,  35 running,  98 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.2 us,  5.5 sy,  0.0 ni,  1.6 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   4231.6 free,   5972.1 used,   2407.1 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   5990.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 196228  49340 R  81.8   1.6   4:41.05 next-se+
+  22534 andres    20   0 5284564   3.7g 189180 R  81.8  31.7   0:21.24 ipython
+  23469 999       20   0  225204  43152  34260 R  81.8   0.4   0:00.09 postgres
+  22081 999       20   0  226176  97040  87628 R  45.5   0.8   0:14.45 postgres
+  22092 999       20   0  226208  96996  87612 R  45.5   0.8   0:14.97 postgres
+  22095 999       20   0  226176  96996  87612 R  45.5   0.8   0:13.72 postgres
+    810 root      20   0   10.7g 100268  48456 R  36.4   0.8   2:42.08 node
+  22083 999       20   0  226108  97008  87612 R  36.4   0.8   0:15.30 postgres
+== 02:27:39
+top - 02:27:40 up  1:09,  1 user,  load average: 18.02, 15.42, 11.72
+Tasks: 132 total,  33 running,  99 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 90.2 us,  9.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   4429.9 free,   5773.8 used,   2407.1 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   6189.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 6460208   3.5g 189436 R 118.2  30.3   0:23.33 ipython
+  23504 999       20   0  225204  87508  78616 R 100.0   0.7   0:00.51 postgres
+  23522 999       20   0  225204  48528  39636 R  81.8   0.4   0:00.13 postgres
+    799 root      20   0   10.8g 196452  49340 R  72.7   1.6   4:42.83 next-se+
+  22085 999       20   0  226240  97032  87612 R  63.6   0.8   0:15.94 postgres
+  22095 999       20   0  226240  96996  87612 R  63.6   0.8   0:14.75 postgres
+  22099 999       20   0  226240  96972  87588 R  54.5   0.8   0:16.96 postgres
+  22087 999       20   0  226144  97032  87612 R  45.5   0.8   0:15.38 postgres
+== 02:27:42
+top - 02:27:42 up  1:09,  1 user,  load average: 18.02, 15.42, 11.72
+Tasks: 132 total,  30 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 89.9 us,  8.5 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   3898.2 free,   6305.5 used,   2406.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   5657.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 5870628   4.1g 189436 R 110.0  35.5   0:25.55 ipython
+    799 root      20   0   10.8g 196788  49340 R  90.0   1.6   4:44.65 next-se+
+  22089 999       20   0  226208  96992  87612 R  80.0   0.8   0:15.61 postgres
+  22087 999       20   0  226144  97032  87612 R  70.0   0.8   0:16.66 postgres
+  22097 999       20   0  226176  96988  87604 R  70.0   0.8   0:18.14 postgres
+  22084 999       20   0  226108  96992  87612 R  60.0   0.8   0:17.15 postgres
+    810 root      20   0   10.7g  99880  48456 R  50.0   0.8   2:44.15 node
+  23552 999       20   0  225204  64664  55772 R  50.0   0.5   0:00.18 postgres
+== 02:27:44
+top - 02:27:44 up  1:09,  1 user,  load average: 19.38, 15.75, 11.85
+Tasks: 131 total,  29 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 93.3 us,  5.2 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   3870.6 free,   6333.0 used,   2407.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   5629.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 5677280   4.1g 189436 R 109.1  34.9   0:27.41 ipython
+    799 root      20   0   10.8g 199596  49340 R  90.9   1.6   4:46.57 next-se+
+  23671 999       20   0  225204  73300  64408 R  81.8   0.6   0:00.35 postgres
+    810 root      20   0   10.7g  99500  48456 S  72.7   0.8   2:45.16 node
+  22087 999       20   0  226144  97032  87612 R  72.7   0.8   0:17.66 postgres
+  22096 999       20   0  226144  96968  87584 R  54.5   0.8   0:17.02 postgres
+  22084 999       20   0  226172  96992  87612 R  45.5   0.8   0:17.81 postgres
+  22086 999       20   0  226236  96996  87616 R  45.5   0.8   0:15.87 postgres
+== 02:27:46
+top - 02:27:46 up  1:09,  1 user,  load average: 19.38, 15.75, 11.85
+Tasks: 132 total,  30 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 94.1 us,  4.4 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   4623.4 free,   5580.3 used,   2407.2 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   6382.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 199628  49340 R  81.8   1.6   4:48.40 next-se+
+  22094 999       20   0  226176  96920  87536 R  81.8   0.8   0:17.04 postgres
+  22534 andres    20   0 4897044   3.3g 189436 R  81.8  28.5   0:29.65 ipython
+  22093 999       20   0  226240  96996  87612 R  72.7   0.8   0:18.30 postgres
+  22090 999       20   0  226208  97000  87616 R  63.6   0.8   0:17.60 postgres
+  22091 999       20   0  226208  97000  87612 R  54.5   0.8   0:18.68 postgres
+  22097 999       20   0  226176  96988  87604 R  54.5   0.8   0:19.67 postgres
+  22101 999       20   0  226176  96996  87612 R  54.5   0.8   0:17.40 postgres
+== 02:27:48
+top - 02:27:48 up  1:09,  1 user,  load average: 19.38, 15.75, 11.85
+Tasks: 133 total,  31 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 86.0 us, 14.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   4049.0 free,   6154.7 used,   2407.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   5808.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22097 999       20   0  226240  96988  87604 R 100.0   0.8   0:20.52 postgres
+  22101 999       20   0  226240  96996  87612 R 100.0   0.8   0:18.56 postgres
+  22534 andres    20   0 6214600   4.0g 189628 R 100.0  34.0   0:31.51 ipython
+    799 root      20   0   10.8g 199788  49340 R  80.0   1.6   4:50.31 next-se+
+  22085 999       20   0  226240  97032  87612 R  70.0   0.8   0:18.75 postgres
+    810 root      20   0   10.7g 100192  48456 R  60.0   0.8   2:47.48 node
+  22086 999       20   0  226236  96992  87616 R  60.0   0.8   0:17.19 postgres
+  22095 999       20   0  226240  96996  87612 R  60.0   0.8   0:18.30 postgres
+== 02:27:51
+top - 02:27:51 up  1:09,  1 user,  load average: 20.31, 16.00, 11.95
+Tasks: 134 total,  33 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 93.8 us,  5.5 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   3252.6 free,   6951.0 used,   2407.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   5011.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 200324  49340 R  90.9   1.6   4:52.20 next-se+
+  22534 andres    20   0 6347984   4.7g 191364 R  90.9  40.4   0:33.81 ipython
+  22089 999       20   0  226208  96992  87612 R  63.6   0.8   0:18.63 postgres
+  22098 999       20   0  226208  96940  87556 R  63.6   0.8   0:20.45 postgres
+  22092 999       20   0  226208  97000  87612 R  54.5   0.8   0:19.85 postgres
+  23821 999       20   0  225204  72468  63576 R  54.5   0.6   0:00.26 postgres
+    810 root      20   0   10.7g 100776  48456 R  45.5   0.8   2:48.51 node
+  22084 999       20   0  226236  96992  87612 R  45.5   0.8   0:20.52 postgres
+== 02:27:53
+top - 02:27:53 up  1:09,  1 user,  load average: 20.31, 16.00, 11.95
+Tasks: 131 total,  28 running, 103 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 88.9 us,  9.6 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   2657.4 free,   7546.2 used,   2407.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4416.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7396564   5.4g 191364 R 127.3  46.1   0:35.81 ipython
+    799 root      20   0   10.8g 200556  49340 R  90.9   1.6   4:54.02 next-se+
+  22095 999       20   0  226240  96996  87612 R  81.8   0.8   0:19.97 postgres
+  22089 999       20   0  226208  96992  87612 R  63.6   0.8   0:19.60 postgres
+  22083 999       20   0  226108  97008  87612 R  54.5   0.8   0:19.92 postgres
+  22090 999       20   0  226208  97000  87616 R  54.5   0.8   0:19.75 postgres
+  22100 999       20   0  226208  97004  87612 R  54.5   0.8   0:21.34 postgres
+    810 root      20   0   10.7g  99788  48456 R  45.5   0.8   2:49.61 node
+== 02:27:55
+top - 02:27:55 up  1:09,  1 user,  load average: 21.57, 16.33, 12.08
+Tasks: 134 total,  32 running, 101 sleeping,   0 stopped,   1 zombie
+%Cpu(s): 85.8 us, 12.7 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   1583.6 free,   8620.0 used,   2407.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3342.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22099 999       20   0  226240  96976  87588 R  90.9   0.8   0:22.07 postgres
+  22101 999       20   0  226240  96996  87612 R  90.9   0.8   0:21.24 postgres
+  23963 999       20   0  225204  80984  72092 R  90.9   0.7   0:00.35 postgres
+    799 root      20   0   10.8g 200624  49340 R  81.8   1.6   4:55.88 next-se+
+  22534 andres    20   0 8445144   6.5g 191364 R  81.8  55.4   0:38.06 ipython
+  22092 999       20   0  226208  97004  87612 R  63.6   0.8   0:21.28 postgres
+  22088 999       20   0  226240  96996  87612 R  54.5   0.8   0:20.88 postgres
+  22091 999       20   0  226208  96996  87612 R  54.5   0.8   0:21.91 postgres
+== 02:27:57
+top - 02:27:58 up  1:09,  1 user,  load average: 21.57, 16.33, 12.08
+Tasks: 132 total,  34 running,  98 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 77.8 us, 20.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st 
+MiB Mem :  11962.8 total,   2096.1 free,   8107.6 used,   2407.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3855.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7396564   5.7g 191364 R  91.7  48.9   0:40.05 ipython
+  22099 999       20   0  226176  96972  87588 R  83.3   0.8   0:22.77 postgres
+    799 root      20   0   10.8g 194224  49340 R  75.0   1.6   4:57.98 next-se+
+  24006 999       20   0  225204  87828  78936 R  75.0   0.7   0:00.73 postgres
+  22084 999       20   0  226236  96992  87612 R  50.0   0.8   0:22.75 postgres
+  22091 999       20   0  226176  96996  87612 R  50.0   0.8   0:22.52 postgres
+  22097 999       20   0  226176  96988  87604 R  50.0   0.8   0:23.34 postgres
+  24020 andres    20   0 1740396  31104  21240 S  50.0   0.3   0:00.07 docker
+== 02:28:00
+top - 02:28:00 up  1:09,  1 user,  load average: 22.32, 16.58, 12.18
+Tasks: 134 total,  30 running, 104 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 86.8 us, 12.4 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1608.3 free,   8595.3 used,   2407.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3367.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 194096  49340 R  90.9   1.6   4:59.82 next-se+
+  22086 999       20   0  226236  96992  87616 R  90.9   0.8   0:21.33 postgres
+  22534 andres    20   0 7396564   5.7g 191364 R  90.9  48.9   0:42.25 ipython
+  24086 999       20   0  225204  62808  53916 R  81.8   0.5   0:00.19 postgres
+  24087 999       20   0  225204  68304  59412 R  81.8   0.6   0:00.21 postgres
+  22081 999       20   0  226176  97040  87628 R  72.7   0.8   0:20.90 postgres
+    810 root      20   0   10.7g  99848  48456 R  63.6   0.8   2:53.02 node
+  22084 999       20   0  226108  96992  87612 R  54.5   0.8   0:23.42 postgres
+== 02:28:02
+top - 02:28:02 up  1:09,  1 user,  load average: 22.32, 16.58, 12.18
+Tasks: 132 total,  32 running, 100 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 94.6 us,  4.7 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2258.0 free,   7945.6 used,   2407.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4017.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22090 999       20   0  226208  97000  87616 R  90.9   0.8   0:23.51 postgres
+  22534 andres    20   0 6347984   4.7g 191364 R  90.9  40.4   0:44.25 ipython
+  24146 999       20   0  225204  80280  71388 R  81.8   0.7   0:00.29 postgres
+    799 root      20   0   10.8g 193968  49340 R  72.7   1.6   5:01.66 next-se+
+  22081 999       20   0  226176  97040  87628 R  63.6   0.8   0:22.18 postgres
+  22085 999       20   0  226208  97032  87612 R  54.5   0.8   0:23.85 postgres
+  22095 999       20   0  226056  96964  87572 S  54.5   0.8   0:22.58 postgres
+  22089 999       20   0  226208  96992  87612 R  45.5   0.8   0:21.94 postgres
+== 02:28:04
+top - 02:28:04 up  1:09,  1 user,  load average: 23.34, 16.88, 12.31
+Tasks: 132 total,  31 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 91.5 us,  7.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2808.3 free,   7395.3 used,   2335.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4567.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 197096  49340 R 100.0   1.6   5:03.54 next-se+
+  24217 999       20   0  225204  66388  57496 R 100.0   0.5   0:00.23 postgres
+  22083 999       20   0  226108  97008  87612 R  90.0   0.8   0:23.37 postgres
+  22085 999       20   0  226240  97032  87612 R  90.0   0.8   0:24.94 postgres
+  22090 999       20   0  226208  97000  87616 R  70.0   0.8   0:24.38 postgres
+  22093 999       20   0  226176  96992  87612 R  70.0   0.8   0:24.65 postgres
+  22094 999       20   0  226176  96920  87536 R  70.0   0.8   0:22.32 postgres
+  22534 andres    20   0 5941872   4.1g 191360 R  70.0  35.1   0:45.98 ipython
+== 02:28:06
+top - 02:28:06 up  1:09,  1 user,  load average: 23.34, 16.88, 12.31
+Tasks: 132 total,  32 running, 100 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 93.8 us,  5.4 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2334.6 free,   7869.0 used,   2406.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4093.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 6137188   4.5g 191360 R  81.8  38.8   0:47.66 ipython
+  24303 999       20   0  225204  74580  65688 R  81.8   0.6   0:00.26 postgres
+    799 root      20   0   10.8g 197312  49340 R  72.7   1.6   5:05.34 next-se+
+  22092 999       20   0  226176  96996  87612 R  63.6   0.8   0:25.18 postgres
+  22083 999       20   0  226140  97008  87612 R  54.5   0.8   0:24.39 postgres
+    810 root      20   0   10.7g 100372  48456 R  45.5   0.8   2:56.20 node
+  22088 999       20   0  226240  96992  87612 R  45.5   0.8   0:25.25 postgres
+  22089 999       20   0  226208  96992  87612 R  45.5   0.8   0:23.38 postgres
+== 02:28:09
+top - 02:28:09 up  1:09,  1 user,  load average: 23.47, 17.02, 12.37
+Tasks: 134 total,  34 running, 100 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 91.5 us,  7.7 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2479.2 free,   7724.5 used,   2407.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4238.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 5844532   4.3g 191360 R  90.9  36.9   0:49.88 ipython
+    799 root      20   0   10.8g 197036  49340 R  81.8   1.6   5:07.24 next-se+
+  22099 999       20   0  226176  96972  87588 R  81.8   0.8   0:26.34 postgres
+  22101 999       20   0  226240  96996  87612 R  81.8   0.8   0:25.44 postgres
+  22093 999       20   0  226176  96992  87612 R  63.6   0.8   0:25.91 postgres
+  22096 999       20   0  226208  96968  87584 R  63.6   0.8   0:25.56 postgres
+  22098 999       20   0  226176  96940  87556 R  63.6   0.8   0:26.06 postgres
+    810 root      20   0   10.7g 100408  48456 R  45.5   0.8   2:57.15 node
+== 02:28:11
+top - 02:28:11 up  1:09,  1 user,  load average: 23.47, 17.02, 12.37
+Tasks: 133 total,  33 running, 100 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 83.1 us, 14.7 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   1767.4 free,   8436.2 used,   2407.2 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3526.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 6958652   5.3g 191492 R 100.0  45.0   0:51.56 ipython
+  24385 999       20   0  225204  83416  74524 R 100.0   0.7   0:00.34 postgres
+  22092 999       20   0  226208  97004  87612 R  90.9   0.8   0:27.10 postgres
+  24383 999       20   0  225204  86932  78040 R  90.9   0.7   0:00.43 postgres
+    799 root      20   0   10.8g 198472  49340 R  72.7   1.6   5:09.17 next-se+
+  22083 999       20   0  226204  97008  87612 R  54.5   0.8   0:26.02 postgres
+  22085 999       20   0  226240  97032  87612 R  54.5   0.8   0:27.33 postgres
+    810 root      20   0   10.7g 100580  48456 R  45.5   0.8   2:58.37 node
+== 02:28:13
+top - 02:28:13 up  1:09,  1 user,  load average: 23.47, 17.02, 12.37
+Tasks: 133 total,  36 running,  97 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.2 us,  6.2 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1270.1 free,   8933.5 used,   2406.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3029.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22091 999       20   0  226176  96996  87612 R 100.0   0.8   0:28.25 postgres
+  22099 999       20   0  226176  96972  87588 R  90.0   0.8   0:28.29 postgres
+    799 root      20   0   10.8g 198544  49340 R  80.0   1.6   5:10.98 next-se+
+  22534 andres    20   0 7153968   5.6g 191492 R  60.0  47.5   0:53.76 ipython
+  22084 999       20   0  226140  96992  87612 R  50.0   0.8   0:28.03 postgres
+  22087 999       20   0  226144  97032  87612 R  50.0   0.8   0:27.20 postgres
+  22096 999       20   0  226208  96968  87584 R  50.0   0.8   0:27.16 postgres
+  22101 999       20   0  226240  96996  87612 R  50.0   0.8   0:27.25 postgres
+== 02:28:15
+top - 02:28:16 up  1:10,  1 user,  load average: 23.83, 17.20, 12.46
+Tasks: 131 total,  26 running, 105 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.2 us,  6.5 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  1.3 si,  0.0 st 
+MiB Mem :  11962.8 total,   1139.1 free,   9064.5 used,   2407.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2898.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7448420   5.8g 191492 R 108.3  49.9   0:55.75 ipython
+    799 root      20   0   10.8g 200468  49340 R 100.0   1.6   5:12.92 next-se+
+  22101 999       20   0  226240  96996  87612 R  83.3   0.8   0:28.61 postgres
+    810 root      20   0   10.7g 101304  48456 S  75.0   0.8   3:00.48 node
+  22086 999       20   0  226236  96996  87616 R  75.0   0.8   0:27.32 postgres
+  22094 999       20   0  226176  96920  87536 R  66.7   0.8   0:26.35 postgres
+  24540 999       20   0  225204  65892  57000 R  58.3   0.5   0:00.26 postgres
+  22087 999       20   0  226144  97032  87612 R  41.7   0.8   0:28.35 postgres
+== 02:28:18
+top - 02:28:18 up  1:10,  1 user,  load average: 23.83, 17.20, 12.46
+Tasks: 134 total,  33 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 88.9 us,  9.6 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   1472.2 free,   8731.4 used,   2407.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3231.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7057160   5.5g 191492 R  75.0  46.8   0:57.88 ipython
+  24625 999       20   0  225204  68500  59608 R  75.0   0.6   0:00.25 postgres
+    799 root      20   0   10.8g 200812  49340 R  58.3   1.6   5:14.80 next-se+
+    810 root      20   0   10.7g  99968  48456 R  58.3   0.8   3:01.71 node
+  22085 999       20   0  226240  97032  87612 R  58.3   0.8   0:29.02 postgres
+  24627 999       20   0  225204  50976  42084 R  58.3   0.4   0:00.12 postgres
+  22092 999       20   0  226176  96996  87612 R  50.0   0.8   0:30.08 postgres
+  22089 999       20   0  226208  96992  87612 R  41.7   0.8   0:28.14 postgres
+== 02:28:20
+top - 02:28:20 up  1:10,  1 user,  load average: 24.49, 17.45, 12.56
+Tasks: 132 total,  30 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 82.0 us, 13.5 sy,  0.0 ni,  1.5 id,  0.0 wa,  0.0 hi,  3.0 si,  0.0 st 
+MiB Mem :  11962.8 total,    953.5 free,   9250.0 used,   2407.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2712.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 201052  49340 R 100.0   1.6   5:16.68 next-se+
+  22534 andres    20   0 7643100   6.0g 191492 S  72.7  51.5   0:59.84 ipython
+  22090 999       20   0  226208  97000  87616 R  63.6   0.8   0:30.26 postgres
+  22092 999       20   0  226176  96996  87612 R  54.5   0.8   0:30.83 postgres
+  22098 999       20   0  226208  96948  87556 R  54.5   0.8   0:29.81 postgres
+    221 root      20   0 2492684  69700  36892 S  45.5   0.6   0:40.93 contain+
+    317 root      20   0 3509144 121584  72332 S  45.5   1.0   0:45.20 dockerd
+  22100 999       20   0  226208  97000  87612 S  45.5   0.8   0:29.21 postgres
+== 02:28:22
+top - 02:28:22 up  1:10,  1 user,  load average: 24.49, 17.45, 12.56
+Tasks: 133 total,  34 running,  99 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 85.7 us, 11.4 sy,  0.0 ni,  1.4 id,  0.0 wa,  0.0 hi,  1.4 si,  0.0 st 
+MiB Mem :  11962.8 total,    594.3 free,   9609.2 used,   2407.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2353.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 200556  49340 R  90.9   1.6   5:18.68 next-se+
+    810 root      20   0   10.7g 100392  48456 R  81.8   0.8   3:03.89 node
+  22084 999       20   0  226236  96992  87612 R  81.8   0.8   0:30.86 postgres
+  22090 999       20   0  226208  97000  87616 R  72.7   0.8   0:31.00 postgres
+  22096 999       20   0  226208  96976  87584 R  72.7   0.8   0:29.49 postgres
+  22534 andres    20   0 8033728   6.4g 191492 S  63.6  54.7   1:01.99 ipython
+  22091 999       20   0  226208  96996  87612 R  54.5   0.8   0:32.01 postgres
+  22101 999       20   0  226240  96996  87612 R  54.5   0.8   0:30.77 postgres
+== 02:28:24
+top - 02:28:25 up  1:10,  1 user,  load average: 25.17, 17.71, 12.67
+Tasks: 134 total,  31 running, 103 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 94.6 us,  4.7 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,    740.4 free,   9463.1 used,   2407.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2499.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7838704   6.2g 191492 R  90.9  53.1   1:04.00 ipython
+    799 root      20   0   10.8g 200372  49340 R  81.8   1.6   5:20.52 next-se+
+  22084 999       20   0  226108  96992  87612 R  72.7   0.8   0:31.69 postgres
+  22101 999       20   0  226240  97004  87612 R  72.7   0.8   0:31.71 postgres
+  24771 999       20   0  225204  86356  77464 R  72.7   0.7   0:00.47 postgres
+  22081 999       20   0  226176  97040  87628 R  63.6   0.8   0:29.24 postgres
+    810 root      20   0   10.7g 100064  48456 R  54.5   0.8   3:05.00 node
+  22094 999       20   0  226240  96920  87536 R  54.5   0.8   0:29.43 postgres
+== 02:28:27
+top - 02:28:27 up  1:10,  1 user,  load average: 25.17, 17.71, 12.67
+Tasks: 132 total,  29 running, 103 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 95.3 us,  3.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2140.4 free,   8063.2 used,   2407.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3899.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  24856 999       20   0  225204  63124  54232 R  90.0   0.5   0:00.25 postgres
+    799 root      20   0   10.8g 200484  49340 R  80.0   1.6   5:22.34 next-se+
+  22092 999       20   0  226208  96996  87612 R  80.0   0.8   0:33.42 postgres
+  22098 999       20   0  226176  96940  87556 R  80.0   0.8   0:32.63 postgres
+  22534 andres    20   0 6276188   4.7g 191492 R  80.0  40.4   1:06.05 ipython
+  22096 999       20   0  226144  96968  87584 R  70.0   0.8   0:31.49 postgres
+  22097 999       20   0  220208  91296  87564 S  70.0   0.7   0:32.19 postgres
+  22099 999       20   0  226176  96972  87588 R  70.0   0.8   0:33.25 postgres
+== 02:28:29
+top - 02:28:29 up  1:10,  1 user,  load average: 25.96, 17.99, 12.79
+Tasks: 132 total,  31 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 93.8 us,  3.8 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   2105.6 free,   8097.9 used,   2407.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3864.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 6277040   4.7g 191492 R  90.9  40.4   1:08.13 ipython
+  22081 999       20   0  226176  97040  87628 R  72.7   0.8   0:31.37 postgres
+  22083 999       20   0  226140  97008  87612 R  72.7   0.8   0:31.58 postgres
+  22087 999       20   0  226144  97032  87612 R  72.7   0.8   0:32.62 postgres
+    799 root      20   0   10.8g 193224  49340 R  63.6   1.6   5:24.24 next-se+
+  22095 999       20   0  226240  97000  87612 R  63.6   0.8   0:32.30 postgres
+  22085 999       20   0  222076  93148  87572 S  54.5   0.8   0:32.73 postgres
+  22097 999       20   0  226240  96992  87604 R  54.5   0.8   0:33.16 postgres
+== 02:28:31
+top - 02:28:31 up  1:10,  1 user,  load average: 25.96, 17.99, 12.79
+Tasks: 132 total,  32 running, 100 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 96.3 us,  3.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   2105.0 free,   8098.6 used,   2407.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3864.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  24991 999       20   0  225204  56784  47892 R  90.9   0.5   0:00.16 postgres
+  22534 andres    20   0 6277040   4.7g 191492 R  81.8  40.4   1:10.25 ipython
+    799 root      20   0   10.8g 193300  49340 R  72.7   1.6   5:26.02 next-se+
+  22093 999       20   0  226176  96992  87612 R  72.7   0.8   0:32.38 postgres
+  22095 999       20   0  226176  96996  87612 R  72.7   0.8   0:33.30 postgres
+  22101 999       20   0  226240  96996  87612 R  72.7   0.8   0:33.64 postgres
+  22100 999       20   0  226176  96996  87612 R  54.5   0.8   0:32.76 postgres
+    810 root      20   0   10.7g 100228  48456 R  45.5   0.8   3:08.26 node
+== 02:28:33
+top - 02:28:34 up  1:10,  1 user,  load average: 25.96, 17.99, 12.79
+Tasks: 134 total,  34 running, 100 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 88.9 us,  9.5 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st 
+MiB Mem :  11962.8 total,   2131.0 free,   8072.6 used,   2407.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3890.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 6277040   4.7g 191492 R 154.5  40.4   1:12.45 ipython
+    799 root      20   0   10.8g 194868  49340 R  90.9   1.6   5:27.97 next-se+
+  22087 999       20   0  226144  97032  87612 R  63.6   0.8   0:34.02 postgres
+    810 root      20   0   10.7g 100060  48456 R  54.5   0.8   3:09.32 node
+  25013 999       20   0  225204  72848  63956 R  54.5   0.6   0:00.48 postgres
+  22090 999       20   0  226208  97000  87616 R  45.5   0.8   0:34.74 postgres
+  22092 999       20   0  226176  96996  87612 R  45.5   0.8   0:35.65 postgres
+  22101 999       20   0  226176  96996  87612 R  45.5   0.8   0:34.43 postgres
+== 02:28:36
+top - 02:28:36 up  1:10,  1 user,  load average: 26.68, 18.28, 12.91
+Tasks: 133 total,  34 running,  99 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 86.9 us, 11.5 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1675.1 free,   8528.4 used,   2407.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3434.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22092 999       20   0  226176  96996  87612 R  81.8   0.8   0:36.31 postgres
+  22094 999       20   0  226176  96920  87536 R  72.7   0.8   0:32.90 postgres
+    799 root      20   0   10.8g 195260  49340 R  63.6   1.6   5:29.84 next-se+
+  22091 999       20   0  226176  96996  87612 R  63.6   0.8   0:36.85 postgres
+  22534 andres    20   0 7325620   5.3g 191492 R  63.6  45.6   1:14.45 ipython
+  22097 999       20   0  226176  96988  87604 R  54.5   0.8   0:35.69 postgres
+  22099 999       20   0  226176  96972  87588 R  54.5   0.8   0:35.71 postgres
+  25123 999       20   0  225204  54992  46100 R  54.5   0.4   0:00.16 postgres
+== 02:28:38
+top - 02:28:38 up  1:10,  1 user,  load average: 26.68, 18.28, 12.91
+Tasks: 132 total,  31 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 87.5 us, 11.0 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   1145.4 free,   9058.1 used,   2407.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2904.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22101 999       20   0  226176  96996  87612 R  90.9   0.8   0:36.05 postgres
+  22534 andres    20   0 8374200   5.9g 191492 R  90.9  50.5   1:16.47 ipython
+    799 root      20   0   10.8g 195336  49340 R  72.7   1.6   5:31.80 next-se+
+  22092 999       20   0  226176  96996  87612 R  72.7   0.8   0:37.32 postgres
+  22093 999       20   0  226176  96992  87612 R  72.7   0.8   0:35.01 postgres
+  22097 999       20   0  226176  96988  87604 R  54.5   0.8   0:36.64 postgres
+    810 root      20   0   10.7g 100924  48456 R  45.5   0.8   3:11.72 node
+  22094 999       20   0  226240  96920  87536 R  45.5   0.8   0:33.75 postgres
+== 02:28:40
+top - 02:28:40 up  1:10,  1 user,  load average: 27.19, 18.52, 13.02
+Tasks: 133 total,  35 running,  98 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 81.7 us, 16.9 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,    471.2 free,   9732.4 used,   2407.2 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2230.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 8374200   6.6g 191492 R  91.7  56.4   1:18.65 ipython
+    799 root      20   0   10.8g 195220  49340 R  83.3   1.6   5:33.75 next-se+
+  22101 999       20   0  226240  96996  87612 R  58.3   0.8   0:36.97 postgres
+  25199 999       20   0  225204  91536  82644 R  58.3   0.7   0:00.60 postgres
+    810 root      20   0   10.7g 100728  48456 R  50.0   0.8   3:12.71 node
+  22087 999       20   0  226144  97032  87612 R  50.0   0.8   0:36.09 postgres
+  25245 999       20   0  225204  26836  17944 R  50.0   0.2   0:00.06 postgres
+  22100 999       20   0  226176  96996  87612 R  41.7   0.8   0:35.84 postgres
+== 02:28:42
+top - 02:28:43 up  1:10,  1 user,  load average: 27.19, 18.52, 13.02
+Tasks: 130 total,  30 running, 100 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 88.9 us,  9.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   1189.8 free,   9013.7 used,   2407.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2949.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7325620   5.7g 191492 R  90.9  48.9   1:20.63 ipython
+    799 root      20   0   10.8g 196232  49340 R  81.8   1.6   5:35.75 next-se+
+  25269 999       20   0  225204  54420  45528 R  81.8   0.4   0:00.23 postgres
+  22088 999       20   0  226240  96996  87612 R  63.6   0.8   0:35.50 postgres
+  22092 999       20   0  226176  96996  87612 R  54.5   0.8   0:39.02 postgres
+  22095 999       20   0  226176  96996  87612 R  54.5   0.8   0:36.70 postgres
+  22085 999       20   0  226208  97032  87612 R  45.5   0.8   0:37.27 postgres
+  22097 999       20   0  226176  96988  87604 R  45.5   0.8   0:38.00 postgres
+== 02:28:45
+top - 02:28:45 up  1:10,  1 user,  load average: 27.97, 18.83, 13.15
+Tasks: 134 total,  35 running,  99 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 89.6 us, 10.4 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1129.5 free,   9073.9 used,   2407.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2888.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22097 999       20   0  226240  96992  87604 R  83.3   0.8   0:38.85 postgres
+  22100 999       20   0  226176  96996  87612 R  83.3   0.8   0:37.64 postgres
+    799 root      20   0   10.8g 196368  49340 R  75.0   1.6   5:37.62 next-se+
+  22534 andres    20   0 7325620   5.7g 191492 R  75.0  48.9   1:22.84 ipython
+  22088 999       20   0  226204  96992  87612 R  58.3   0.8   0:36.57 postgres
+  25304 999       20   0  225204  62160  53268 R  58.3   0.5   0:00.27 postgres
+  22096 999       20   0  226144  96968  87584 R  50.0   0.8   0:37.04 postgres
+  22099 999       20   0  226176  96972  87588 R  50.0   0.8   0:38.27 postgres
+== 02:28:47
+top - 02:28:47 up  1:10,  1 user,  load average: 27.97, 18.83, 13.15
+Tasks: 132 total,  30 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 94.4 us,  4.0 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1134.5 free,   9068.9 used,   2407.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2893.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7325620   5.7g 191492 R 136.4  48.9   1:25.03 ipython
+    799 root      20   0   10.8g 196532  49340 R  90.9   1.6   5:39.46 next-se+
+  22101 999       20   0  226176  96996  87612 R  81.8   0.8   0:39.24 postgres
+  22095 999       20   0  226240  96996  87612 R  72.7   0.8   0:38.27 postgres
+  22087 999       20   0  226144  97032  87612 R  45.5   0.8   0:38.32 postgres
+  22099 999       20   0  226240  96972  87588 R  45.5   0.8   0:39.02 postgres
+  25419 999       20   0  225204  62164  53272 R  45.5   0.5   0:00.27 postgres
+  22085 999       20   0  226144  97032  87612 R  36.4   0.8   0:38.74 postgres
+== 02:28:49
+top - 02:28:49 up  1:10,  1 user,  load average: 29.26, 19.25, 13.32
+Tasks: 134 total,  37 running,  97 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 91.0 us,  6.0 sy,  0.0 ni,  1.5 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   1122.7 free,   9080.7 used,   2407.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2882.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 190336  49340 R  81.8   1.6   5:41.40 next-se+
+  22086 999       20   0  226236  96996  87616 R  81.8   0.8   0:38.57 postgres
+  22534 andres    20   0 7325620   5.7g 191492 R  81.8  48.9   1:27.19 ipython
+  25451 999       20   0  225204  83092  74200 R  72.7   0.7   0:00.40 postgres
+    810 root      20   0   10.7g 100444  48456 R  63.6   0.8   3:17.44 node
+  22083 999       20   0  226204  97008  87612 R  63.6   0.8   0:36.96 postgres
+  22090 999       20   0  226208  97000  87616 R  45.5   0.8   0:39.29 postgres
+  22098 999       20   0  226176  96940  87556 R  45.5   0.8   0:39.85 postgres
+== 02:28:51
+top - 02:28:52 up  1:10,  1 user,  load average: 29.26, 19.25, 13.32
+Tasks: 131 total,  35 running,  96 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 94.9 us,  5.1 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1183.6 free,   9019.9 used,   2407.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2942.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7325620   5.7g 191492 R 108.3  48.9   1:29.26 ipython
+  22089 999       20   0  226208  96992  87612 R  66.7   0.8   0:38.97 postgres
+    799 root      20   0   10.8g 190564  49340 R  58.3   1.6   5:43.21 next-se+
+  22085 999       20   0  226208  97032  87612 R  58.3   0.8   0:40.21 postgres
+  25541 999       20   0       0      0      0 R  58.3   0.0   0:00.44 postgres
+  25548 999       20   0  225204  65044  56152 R  58.3   0.5   0:00.21 postgres
+    810 root      20   0   10.7g 101304  48456 R  41.7   0.8   3:18.52 node
+  22090 999       20   0  226208  97000  87616 R  41.7   0.8   0:40.41 postgres
+== 02:28:54
+top - 02:28:54 up  1:10,  1 user,  load average: 30.36, 19.64, 13.48
+Tasks: 134 total,  38 running,  96 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 93.8 us,  4.6 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1205.6 free,   8997.9 used,   2407.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2964.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7325620   5.7g 191492 R  81.8  48.9   1:31.49 ipython
+    799 root      20   0   10.8g 191068  49340 R  72.7   1.6   5:45.06 next-se+
+  22083 999       20   0  226140  97008  87612 R  63.6   0.8   0:38.57 postgres
+  22091 999       20   0  226176  96996  87612 R  63.6   0.8   0:44.65 postgres
+  22096 999       20   0  226208  96968  87584 R  63.6   0.8   0:39.88 postgres
+    810 root      20   0   10.7g 101340  48456 R  54.5   0.8   3:19.63 node
+  22088 999       20   0  226240  96996  87612 R  54.5   0.8   0:39.41 postgres
+  22087 999       20   0  226144  97032  87612 R  45.5   0.8   0:41.79 postgres
+== 02:28:56
+top - 02:28:56 up  1:10,  1 user,  load average: 30.36, 19.64, 13.48
+Tasks: 134 total,  37 running,  97 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.9 us,  5.0 sy,  0.0 ni,  1.4 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   1260.0 free,   8943.4 used,   2408.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3019.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 191196  49340 R 100.0   1.6   5:46.84 next-se+
+  22534 andres    20   0 7325620   5.7g 191492 R 100.0  48.9   1:33.52 ipython
+  22085 999       20   0  226144  97032  87612 R  91.7   0.8   0:41.80 postgres
+  22092 999       20   0  226176  96996  87612 R  75.0   0.8   0:44.11 postgres
+    810 root      20   0   10.7g 101120  48456 R  66.7   0.8   3:20.70 node
+  22093 999       20   0  226240  97000  87612 R  50.0   0.8   0:40.87 postgres
+  22100 999       20   0  226176  96996  87612 R  50.0   0.8   0:41.57 postgres
+  22095 999       20   0  226240  96996  87612 R  41.7   0.8   0:41.21 postgres
+== 02:28:58
+top - 02:28:58 up  1:10,  1 user,  load average: 30.36, 19.64, 13.48
+Tasks: 134 total,  30 running, 104 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 94.8 us,  4.5 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1276.3 free,   8927.2 used,   2407.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3035.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 191040  49340 R 100.0   1.6   5:48.86 next-se+
+  22092 999       20   0  226176  96996  87612 R  90.0   0.8   0:44.93 postgres
+  22093 999       20   0  226240  97000  87612 R  80.0   0.8   0:41.84 postgres
+  22534 andres    20   0 7325620   5.7g 191492 R  80.0  48.9   1:35.70 ipython
+  22087 999       20   0  226144  97032  87612 R  70.0   0.8   0:43.63 postgres
+  22081 999       20   0  226176  97040  87628 R  60.0   0.8   0:41.89 postgres
+  22084 999       20   0  226140  96992  87612 R  60.0   0.8   0:41.88 postgres
+  22098 999       20   0  226208  96940  87556 R  60.0   0.8   0:43.14 postgres
+== 02:29:00
+top - 02:29:01 up  1:10,  1 user,  load average: 30.89, 19.93, 13.60
+Tasks: 132 total,  31 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 93.7 us,  5.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   2260.2 free,   7943.2 used,   2407.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4019.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 6277040   4.7g 191492 R 108.3  40.4   1:37.59 ipython
+  22097 999       20   0  226240  96988  87604 R  83.3   0.8   0:44.26 postgres
+    799 root      20   0   10.8g 193020  49340 R  75.0   1.6   5:50.73 next-se+
+  22092 999       20   0  226176  96996  87612 R  75.0   0.8   0:46.08 postgres
+  22081 999       20   0  226176  97040  87628 R  50.0   0.8   0:42.78 postgres
+  22085 999       20   0  226240  97032  87612 R  50.0   0.8   0:43.09 postgres
+  22098 999       20   0  226208  96940  87556 R  50.0   0.8   0:44.29 postgres
+  25761 999       20   0  225204  87728  78836 R  41.7   0.7   0:00.53 postgres
+== 02:29:03
+top - 02:29:03 up  1:10,  1 user,  load average: 30.89, 19.93, 13.60
+Tasks: 132 total,  30 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.6 us,  6.7 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   2158.5 free,   8045.0 used,   2407.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3917.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 193120  49340 R  72.7   1.6   5:52.59 next-se+
+  22534 andres    20   0 6277040   4.7g 191492 R  72.7  40.4   1:39.72 ipython
+  22088 999       20   0  226240  96992  87612 R  54.5   0.8   0:42.21 postgres
+  22090 999       20   0  226208  97000  87616 R  54.5   0.8   0:44.64 postgres
+  22093 999       20   0  226176  96992  87612 R  54.5   0.8   0:43.44 postgres
+  22098 999       20   0  226176  96940  87556 R  54.5   0.8   0:45.15 postgres
+  22096 999       20   0  226144  96968  87584 R  45.5   0.8   0:43.13 postgres
+  22100 999       20   0  226208  96996  87612 R  45.5   0.8   0:44.43 postgres
+== 02:29:05
+top - 02:29:05 up  1:10,  1 user,  load average: 31.38, 20.21, 13.73
+Tasks: 132 total,  35 running,  97 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 89.6 us,  9.7 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   3293.7 free,   6909.7 used,   2335.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   5053.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 5622188   3.7g 165704 R 100.0  32.1   1:41.27 ipython
+  22087 999       20   0  226144  97032  87612 R  90.9   0.8   0:45.75 postgres
+  22099 999       20   0  226176  96972  87588 R  72.7   0.8   0:45.08 postgres
+    799 root      20   0   10.8g 194928  49340 R  63.6   1.6   5:54.53 next-se+
+  22101 999       20   0  226240  97004  87612 R  54.5   0.8   0:45.10 postgres
+  25899 999       20   0  225204  62672  53780 R  54.5   0.5   0:00.24 postgres
+  22085 999       20   0  226144  97032  87612 R  45.5   0.8   0:44.27 postgres
+  25902 999       20   0  225204  82388  73496 R  45.5   0.7   0:00.39 postgres
+== 02:29:07
+top - 02:29:07 up  1:10,  1 user,  load average: 31.38, 20.21, 13.73
+Tasks: 133 total,  31 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 85.0 us, 13.6 sy,  0.0 ni,  1.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2547.3 free,   7656.1 used,   2407.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4306.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 194944  49340 R 100.0   1.6   5:56.33 next-se+
+  22083 999       20   0  226204  97008  87612 R  75.0   0.8   0:43.83 postgres
+  22090 999       20   0  226208  97000  87616 R  66.7   0.8   0:46.14 postgres
+  22094 999       20   0  226240  96924  87536 R  66.7   0.8   0:43.62 postgres
+  22534 andres    20   0 5622188   4.0g 191488 R  66.7  34.4   1:42.82 ipython
+    810 root      20   0   10.7g 101208  48456 R  50.0   0.8   3:26.34 node
+  25947 999       20   0  225204  89044  80152 R  50.0   0.7   0:00.44 postgres
+  25985 999       20   0  225204  42064  33172 R  50.0   0.3   0:00.09 postgres
+== 02:29:09
+top - 02:29:10 up  1:10,  1 user,  load average: 31.75, 20.47, 13.85
+Tasks: 132 total,  36 running,  96 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 88.3 us, 10.2 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2498.7 free,   7704.8 used,   2407.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4258.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22088 999       20   0  226240  96996  87612 R 100.0   0.8   0:44.03 postgres
+  22098 999       20   0  226208  96940  87556 R 100.0   0.8   0:47.85 postgres
+    799 root      20   0   10.8g 195124  49340 R  90.9   1.6   5:58.08 next-se+
+  26049 999       20   0  225204  68824  59932 R  90.9   0.6   0:00.18 postgres
+  22534 andres    20   0 6208132   4.5g 191488 R  81.8  38.9   1:44.88 ipython
+    810 root      20   0   10.7g 101152  48456 R  45.5   0.8   3:27.44 node
+  22084 999       20   0  226140  96992  87612 R  45.5   0.8   0:45.98 postgres
+  22085 999       20   0  226208  97032  87612 R  45.5   0.8   0:45.25 postgres
+== 02:29:12
+top - 02:29:12 up  1:10,  1 user,  load average: 31.75, 20.47, 13.85
+Tasks: 132 total,  31 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 95.4 us,  3.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2505.0 free,   7698.5 used,   2408.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4264.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 197840  49340 R  72.7   1.6   6:00.05 next-se+
+  22083 999       20   0  226108  97008  87612 R  72.7   0.8   0:45.59 postgres
+  22099 999       20   0  226176  96972  87588 R  72.7   0.8   0:47.19 postgres
+  22534 andres    20   0 6110792   4.5g 191488 R  72.7  38.3   1:47.00 ipython
+    810 root      20   0   10.7g 101452  48456 R  63.6   0.8   3:28.57 node
+  26062 999       20   0  225204  80852  71960 R  54.5   0.7   0:00.29 postgres
+  26093 999       20   0  225204  83900  75008 R  54.5   0.7   0:00.37 postgres
+  22090 999       20   0  220208  91308  87576 S  45.5   0.7   0:48.21 postgres
+== 02:29:14
+top - 02:29:14 up  1:10,  1 user,  load average: 31.61, 20.63, 13.93
+Tasks: 134 total,  34 running, 100 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 88.1 us, 10.4 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   2288.3 free,   7915.1 used,   2407.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4047.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 197960  49340 R  90.0   1.6   6:01.85 next-se+
+  22088 999       20   0  226204  96992  87612 R  90.0   0.8   0:46.01 postgres
+  22097 999       20   0  226176  96988  87604 R  90.0   0.8   0:48.74 postgres
+    810 root      20   0   10.7g 101356  48456 R  60.0   0.8   3:29.65 node
+  22085 999       20   0  226240  97032  87612 R  60.0   0.8   0:46.86 postgres
+  22534 andres    20   0 7029596   4.7g 191492 R  60.0  40.2   1:48.72 ipython
+  26126 999       20   0  225204  84304  75412 R  50.0   0.7   0:00.51 postgres
+  26129 999       20   0  225204  87000  78108 R  50.0   0.7   0:00.37 postgres
+== 02:29:16
+top - 02:29:16 up  1:11,  1 user,  load average: 31.61, 20.63, 13.93
+Tasks: 133 total,  32 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 91.1 us,  8.1 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   1540.5 free,   8662.9 used,   2407.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3299.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22101 999       20   0  226176  96996  87612 R  90.9   0.8   0:49.52 postgres
+  26230 999       20   0  225204  78160  69268 R  81.8   0.6   0:00.34 postgres
+    799 root      20   0   10.8g 198340  49340 R  72.7   1.6   6:03.58 next-se+
+  22090 999       20   0  226208  97000  87616 R  63.6   0.8   0:49.62 postgres
+  22088 999       20   0  226240  96992  87612 R  45.5   0.8   0:46.94 postgres
+  26227 999       20   0  225204  77268  68376 R  45.5   0.6   0:00.45 postgres
+    810 root      20   0   10.7g 101076  48456 R  36.4   0.8   3:30.63 node
+  22081 999       20   0  226176  97040  87628 R  36.4   0.8   0:47.13 postgres
+== 02:29:18
+top - 02:29:19 up  1:11,  1 user,  load average: 31.61, 20.63, 13.93
+Tasks: 131 total,  31 running, 100 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.8 us,  6.5 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   1113.4 free,   9090.0 used,   2407.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2872.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  26283 999       20   0  225204  79420  70528 R  90.9   0.6   0:00.32 postgres
+    799 root      20   0   10.8g 200336  49340 R  81.8   1.6   6:05.39 next-se+
+  22092 999       20   0  226208  97004  87612 R  81.8   0.8   0:51.89 postgres
+  22534 andres    20   0 7616696   5.9g 191492 R  81.8  50.3   1:52.76 ipython
+  22084 999       20   0  226140  96992  87612 R  72.7   0.8   0:48.73 postgres
+  26282 999       20   0  225204  72964  64072 R  72.7   0.6   0:00.21 postgres
+  22101 999       20   0  226240  96996  87612 R  63.6   0.8   0:50.72 postgres
+  22086 999       20   0  226236  96992  87616 R  54.5   0.8   0:47.78 postgres
+== 02:29:21
+top - 02:29:21 up  1:11,  1 user,  load average: 31.96, 20.89, 14.05
+Tasks: 133 total,  33 running, 100 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 93.8 us,  4.6 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1129.3 free,   9074.1 used,   2407.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2888.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  26365 999       20   0  225204  85072  76180 R 100.0   0.7   0:00.32 postgres
+  22096 999       20   0  226144  96968  87584 R 100.0   0.8   0:49.85 postgres
+    799 root      20   0   10.8g 200388  49340 R  80.0   1.6   6:07.19 next-se+
+  22100 999       20   0  226176  96996  87612 R  80.0   0.8   0:50.94 postgres
+  22534 andres    20   0 7521668   5.8g 191492 R  80.0  50.0   1:54.89 ipython
+  22091 999       20   0  226208  96996  87612 R  70.0   0.8   0:53.00 postgres
+    810 root      20   0   10.7g 101572  48456 R  50.0   0.8   3:32.62 node
+  22090 999       20   0  226208  97000  87616 R  50.0   0.8   0:51.18 postgres
+== 02:29:23
+top - 02:29:23 up  1:11,  1 user,  load average: 31.96, 20.89, 14.05
+Tasks: 132 total,  32 running, 100 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 90.7 us,  9.3 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1386.8 free,   8816.6 used,   2408.1 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3146.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22090 999       20   0  226208  97000  87616 R 100.0   0.8   0:51.91 postgres
+    799 root      20   0   10.8g 200636  49340 R  90.0   1.6   6:09.17 next-se+
+  22086 999       20   0  226236  96992  87616 R  90.0   0.8   0:49.70 postgres
+  22534 andres    20   0 8696812   5.6g 191492 R  90.0  48.3   1:57.00 ipython
+  26393 999       20   0  225204  80336  71444 R  80.0   0.7   0:00.45 postgres
+  22091 999       20   0  226176  96996  87612 R  70.0   0.8   0:53.98 postgres
+    810 root      20   0   10.7g 101500  48456 R  60.0   0.8   3:33.82 node
+  26394 999       20   0  225204  69336  60444 R  60.0   0.6   0:00.30 postgres
+== 02:29:25
+top - 02:29:25 up  1:11,  1 user,  load average: 31.88, 21.06, 14.14
+Tasks: 134 total,  36 running,  98 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 83.1 us, 16.2 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,    753.8 free,   9449.6 used,   2407.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2513.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 199044  49340 R  90.9   1.6   6:11.12 next-se+
+  22095 999       20   0  226176  96996  87612 R  81.8   0.8   0:51.35 postgres
+  26477 root      20   0   13564   8712   5604 R  81.8   0.1   0:00.09 psql
+  22534 andres    20   0 8106976   6.2g 191492 R  72.7  53.3   1:59.07 ipython
+  22092 999       20   0  226208  97000  87612 R  54.5   0.8   0:54.60 postgres
+    810 root      20   0   10.7g 101584  48456 R  45.5   0.8   3:34.84 node
+  22098 999       20   0  226208  96940  87556 R  45.5   0.8   0:53.73 postgres
+  22101 999       20   0  226240  96996  87612 R  45.5   0.8   0:52.59 postgres
+== 02:29:27
+top - 02:29:28 up  1:11,  1 user,  load average: 31.88, 21.06, 14.14
+Tasks: 132 total,  32 running, 100 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 86.5 us, 12.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,    804.8 free,   9398.6 used,   2407.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2564.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7911664   6.2g 191492 R  81.8  53.1   2:01.23 ipython
+    799 root      20   0   10.8g 199120  49340 R  72.7   1.6   6:13.04 next-se+
+  22081 999       20   0  226176  97040  87628 R  72.7   0.8   0:50.59 postgres
+  22087 999       20   0  226144  97032  87612 R  72.7   0.8   0:52.33 postgres
+  22085 999       20   0  222140  93212  87572 S  54.5   0.8   0:51.17 postgres
+  22086 999       20   0  226236  96996  87616 R  54.5   0.8   0:51.31 postgres
+  22099 999       20   0  226240  96972  87588 R  54.5   0.8   0:53.43 postgres
+  26544 andres    20   0 1962160  32488  22276 S  54.5   0.3   0:00.07 docker
+== 02:29:30
+top - 02:29:30 up  1:11,  1 user,  load average: 32.21, 21.30, 14.26
+Tasks: 134 total,  33 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 84.8 us, 14.4 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1105.7 free,   9097.7 used,   2408.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2865.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 199928  49340 R  90.0   1.6   6:14.95 next-se+
+  22096 999       20   0  226208  96968  87584 R  90.0   0.8   0:52.71 postgres
+  26595 999       20   0  225204  43860  34968 R  60.0   0.4   0:00.09 postgres
+    810 root      20   0   10.7g 101328  48456 S  50.0   0.8   3:37.14 node
+  22083 999       20   0  226108  97008  87612 R  50.0   0.8   0:52.60 postgres
+  22086 999       20   0  226204  96992  87616 R  50.0   0.8   0:52.15 postgres
+  22090 999       20   0  226208  97000  87616 R  50.0   0.8   0:53.97 postgres
+  22091 999       20   0  226208  97004  87612 R  50.0   0.8   0:56.06 postgres
+== 02:29:32
+top - 02:29:32 up  1:11,  1 user,  load average: 32.21, 21.30, 14.26
+Tasks: 131 total,  30 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 96.1 us,  3.1 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2043.9 free,   8159.5 used,   2407.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3803.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 6350288   4.7g 191492 R 100.0  40.4   2:05.37 ipython
+    799 root      20   0   10.8g 202400  49340 R  81.8   1.7   6:16.86 next-se+
+  22092 999       20   0  226176  96996  87612 R  81.8   0.8   0:57.08 postgres
+  22093 999       20   0  226240  96992  87612 R  72.7   0.8   0:51.69 postgres
+  26667 999       20   0  225204  88276  79384 R  72.7   0.7   0:00.49 postgres
+  22098 999       20   0  226176  96940  87556 R  63.6   0.8   0:56.38 postgres
+  22089 999       20   0  226208  96992  87612 R  54.5   0.8   0:51.46 postgres
+    810 root      20   0   10.7g 101620  48456 S  45.5   0.8   3:38.29 node
+== 02:29:34
+top - 02:29:34 up  1:11,  1 user,  load average: 32.04, 21.45, 14.35
+Tasks: 134 total,  36 running,  98 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 95.0 us,  4.3 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2043.5 free,   8159.9 used,   2407.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3802.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 6350288   4.7g 191492 R 118.2  40.4   2:07.31 ipython
+    799 root      20   0   10.8g 202572  49340 R  90.9   1.7   6:18.80 next-se+
+  22096 999       20   0  226144  96968  87584 R  81.8   0.8   0:54.19 postgres
+  26739 999       20   0  225204  76656  67764 R  81.8   0.6   0:00.24 postgres
+  22089 999       20   0  226208  96992  87612 R  72.7   0.8   0:52.46 postgres
+  22101 999       20   0  226240  97000  87612 R  63.6   0.8   0:55.88 postgres
+    810 root      20   0   10.7g 101064  48456 R  45.5   0.8   3:39.51 node
+  26741 999       20   0  225204  53268  44376 R  45.5   0.4   0:00.16 postgres
+== 02:29:36
+top - 02:29:37 up  1:11,  1 user,  load average: 32.04, 21.45, 14.35
+Tasks: 133 total,  28 running, 105 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 97.0 us,  3.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2055.0 free,   8148.4 used,   2407.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3814.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 6350288   4.7g 191492 R 100.0  40.4   2:09.47 ipython
+    799 root      20   0   10.8g 202036  49340 R  90.9   1.6   6:20.73 next-se+
+  26790 999       20   0  225204  68436  59544 R  81.8   0.6   0:00.24 postgres
+  22085 999       20   0  226144  97032  87612 R  72.7   0.8   0:54.40 postgres
+  22084 999       20   0  226236  96992  87612 R  54.5   0.8   0:54.74 postgres
+  22096 999       20   0  226208  96976  87584 R  54.5   0.8   0:55.09 postgres
+  22086 999       20   0  226236  96992  87616 R  45.5   0.8   0:54.11 postgres
+  22100 999       20   0  226176  96996  87612 R  45.5   0.8   0:55.81 postgres
+== 02:29:39
+top - 02:29:39 up  1:11,  1 user,  load average: 32.11, 21.64, 14.45
+Tasks: 133 total,  28 running, 104 sleeping,   0 stopped,   1 zombie
+%Cpu(s): 90.8 us,  8.5 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1546.0 free,   8657.4 used,   2407.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3305.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 203312  49340 R 100.0   1.7   6:22.66 next-se+
+  22088 999       20   0  226204  96992  87612 R 100.0   0.8   0:54.29 postgres
+  22534 andres    20   0 7398868   5.5g 191492 R 100.0  46.9   2:11.62 ipython
+  22083 999       20   0  226140  97008  87612 S  81.8   0.8   0:55.63 postgres
+  22101 999       20   0  226240  96996  87612 R  72.7   0.8   0:57.29 postgres
+    810 root      20   0   10.7g 101912  48456 R  54.5   0.8   3:41.83 node
+  22089 999       20   0  226024  96956  87572 S  54.5   0.8   0:54.03 postgres
+  22094 999       20   0  226240  96920  87536 R  54.5   0.8   0:52.53 postgres
+== 02:29:41
+top - 02:29:41 up  1:11,  1 user,  load average: 32.11, 21.64, 14.45
+Tasks: 132 total,  33 running,  99 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 86.3 us, 12.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,    981.2 free,   9222.2 used,   2407.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2740.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 8447448   6.1g 191492 R 100.0  52.2   2:13.76 ipython
+  22085 999       20   0  226240  97032  87612 R  81.8   0.8   0:56.47 postgres
+    799 root      20   0   10.8g 203644  49340 R  72.7   1.7   6:24.58 next-se+
+  22081 999       20   0  226176  97040  87628 R  54.5   0.8   0:55.68 postgres
+  22086 999       20   0  226236  96996  87616 R  54.5   0.8   0:55.87 postgres
+  26902 999       20   0  225204  76052  67160 R  54.5   0.6   0:00.33 postgres
+  22088 999       20   0  226240  96992  87612 R  45.5   0.8   0:55.44 postgres
+  26904 999       20   0  225204  52308  43416 R  45.5   0.4   0:00.17 postgres
+== 02:29:43
+top - 02:29:43 up  1:11,  1 user,  load average: 32.11, 21.64, 14.45
+Tasks: 134 total,  42 running,  92 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.1 us,  7.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,    283.9 free,   9919.4 used,   2407.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2043.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 200352  49340 R 100.0   1.6   6:26.58 next-se+
+  22534 andres    20   0 8447448   6.5g 191492 R 100.0  55.4   2:15.64 ipython
+    810 root      20   0   10.7g 100932  48456 R  81.8   0.8   3:44.01 node
+  22092 999       20   0  226208  97004  87612 R  81.8   0.8   1:00.20 postgres
+  22095 999       20   0  226176  96996  87612 R  81.8   0.8   0:57.27 postgres
+  22090 999       20   0  226208  97000  87616 R  63.6   0.8   0:57.83 postgres
+  22096 999       20   0  226208  96968  87584 R  45.5   0.8   0:57.28 postgres
+  22097 999       20   0  226240  96988  87604 R  45.5   0.8   0:58.82 postgres
+== 02:29:45
+top - 02:29:46 up  1:11,  1 user,  load average: 32.18, 21.83, 14.55
+Tasks: 132 total,  31 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.4 us,  6.1 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   1191.3 free,   9012.1 used,   2407.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2950.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 200204  49340 R  90.9   1.6   6:28.58 next-se+
+  22090 999       20   0  226208  97000  87616 R  90.9   0.8   0:58.87 postgres
+  22534 andres    20   0 7398868   5.7g 191492 R  90.9  48.9   2:17.75 ipython
+  22086 999       20   0  226236  96996  87616 R  81.8   0.8   0:57.42 postgres
+  22088 999       20   0  226204  96992  87612 R  63.6   0.8   0:56.96 postgres
+  22096 999       20   0  226144  96968  87584 R  63.6   0.8   0:57.96 postgres
+    810 root      20   0   10.7g 101200  48456 R  54.5   0.8   3:45.35 node
+  22092 999       20   0  226208  97004  87612 R  54.5   0.8   1:01.35 postgres
+== 02:29:48
+top - 02:29:48 up  1:11,  1 user,  load average: 32.18, 21.83, 14.55
+Tasks: 136 total,  35 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 93.9 us,  6.1 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1147.1 free,   9056.3 used,   2407.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2906.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22100 999       20   0  226208  96996  87612 R  90.9   0.8   0:59.74 postgres
+    799 root      20   0   10.8g 200520  49340 R  81.8   1.6   6:30.42 next-se+
+  22534 andres    20   0 7398868   5.7g 191492 R  72.7  48.9   2:19.83 ipython
+  22088 999       20   0  226240  96992  87612 R  63.6   0.8   0:58.43 postgres
+  22098 999       20   0  226176  96940  87556 R  63.6   0.8   1:02.04 postgres
+  27079 999       20   0  225204  91216  82324 R  63.6   0.7   0:00.57 postgres
+    810 root      20   0   10.7g 100972  48456 S  54.5   0.8   3:46.43 node
+  22087 999       20   0  226144  97032  87612 R  54.5   0.8   0:59.54 postgres
+== 02:29:50
+top - 02:29:50 up  1:11,  1 user,  load average: 32.01, 21.97, 14.63
+Tasks: 130 total,  38 running,  92 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 91.9 us,  7.4 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1155.3 free,   9048.1 used,   2408.2 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2914.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7398868   5.7g 191492 R 109.1  48.9   2:21.98 ipython
+    799 root      20   0   10.8g 199916  49340 R 100.0   1.6   6:32.38 next-se+
+  22086 999       20   0  226204  96992  87616 R  81.8   0.8   0:59.20 postgres
+  22100 999       20   0  226208  96996  87612 R  81.8   0.8   1:00.89 postgres
+    810 root      20   0   10.7g 101300  48456 R  63.6   0.8   3:47.50 node
+  27165 999       20   0  225204  66068  57176 R  63.6   0.5   0:00.18 postgres
+  22085 999       20   0  226144  97032  87612 R  54.5   0.8   0:59.88 postgres
+  27168 999       20   0  225204  49040  40148 R  54.5   0.4   0:00.14 postgres
+== 02:29:52
+top - 02:29:52 up  1:11,  1 user,  load average: 32.01, 21.97, 14.63
+Tasks: 133 total,  32 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 88.1 us,  6.0 sy,  0.0 ni,  5.2 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   1178.1 free,   9025.3 used,   2407.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2937.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 200020  49340 R  81.8   1.6   6:34.17 next-se+
+  27217 999       20   0  225204  65016  56124 R  81.8   0.5   0:00.18 postgres
+  27218 999       20   0  225204  66260  57368 R  81.8   0.5   0:00.20 postgres
+  22091 999       20   0  226208  97004  87612 R  72.7   0.8   1:03.62 postgres
+  22534 andres    20   0 7398868   5.7g 191492 R  72.7  48.9   2:24.13 ipython
+    221 root      20   0 2492684  69888  36892 S  54.5   0.6   0:45.20 contain+
+  22100 999       20   0  226176  96996  87612 R  54.5   0.8   1:01.91 postgres
+    810 root      20   0   10.7g 101148  48456 R  45.5   0.8   3:48.62 node
+== 02:29:54
+top - 02:29:55 up  1:11,  1 user,  load average: 31.77, 22.08, 14.71
+Tasks: 132 total,  30 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 91.0 us,  6.7 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  2.2 si,  0.0 st 
+MiB Mem :  11962.8 total,   1200.9 free,   9002.4 used,   2408.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2960.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  27280 999       20   0  225204  88148  79256 R 100.0   0.7   0:00.44 postgres
+  22534 andres    20   0 7398868   5.7g 191492 R  90.9  48.9   2:26.27 ipython
+    799 root      20   0   10.8g 200236  49340 R  81.8   1.6   6:36.14 next-se+
+  22089 999       20   0  226208  96992  87612 R  54.5   0.8   0:58.39 postgres
+  27293 999       20   0  225204  58896  50004 R  54.5   0.5   0:00.19 postgres
+    810 root      20   0   10.7g 101436  48456 R  45.5   0.8   3:49.75 node
+  22094 999       20   0  226176  96920  87536 R  45.5   0.8   0:57.87 postgres
+  22081 999       20   0  226176  97040  87628 R  36.4   0.8   0:59.90 postgres
+== 02:29:57
+top - 02:29:57 up  1:11,  1 user,  load average: 31.77, 22.08, 14.71
+Tasks: 133 total,  31 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 94.6 us,  4.7 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1241.4 free,   8961.9 used,   2407.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3000.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22095 999       20   0  226176  96996  87612 R  90.9   0.8   1:02.44 postgres
+  27346 999       20   0  225204  55888  46996 R  81.8   0.5   0:00.19 postgres
+    799 root      20   0   10.8g 196060  49340 R  72.7   1.6   6:38.06 next-se+
+  22534 andres    20   0 7398868   5.7g 191492 R  72.7  48.9   2:28.43 ipython
+  22089 999       20   0  226208  96992  87612 R  63.6   0.8   0:59.00 postgres
+  22098 999       20   0  226208  96940  87556 R  54.5   0.8   1:05.43 postgres
+  22101 999       20   0  222108  93144  87572 S  54.5   0.8   1:03.30 postgres
+    810 root      20   0   10.7g 101368  48456 R  36.4   0.8   3:50.89 node
+== 02:29:59
+top - 02:29:59 up  1:11,  1 user,  load average: 32.51, 22.40, 14.85
+Tasks: 132 total,  30 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 91.2 us,  7.4 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   1340.0 free,   8863.4 used,   2408.2 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3099.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22097 999       20   0  226176  96988  87604 R  90.9   0.8   1:03.74 postgres
+    799 root      20   0   10.8g 196152  49340 R  81.8   1.6   6:39.89 next-se+
+  22081 999       20   0  225992  97000  87588 S  72.7   0.8   1:01.29 postgres
+  22534 andres    20   0 7398868   4.8g 191492 R  72.7  41.4   2:30.45 ipython
+  27427 999       20   0  225204  55000  46108 R  63.6   0.4   0:00.15 postgres
+  22086 999       20   0  226204  96992  87616 R  54.5   0.8   1:02.65 postgres
+  22087 999       20   0  226144  97032  87612 R  45.5   0.8   1:04.50 postgres
+  22099 999       20   0  226176  96972  87588 R  45.5   0.8   1:03.68 postgres
+== 02:30:01
+top - 02:30:01 up  1:11,  1 user,  load average: 32.51, 22.40, 14.85
+Tasks: 136 total,  35 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.9 us,  5.7 sy,  0.0 ni,  0.5 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2259.3 free,   7944.0 used,   2407.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4018.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 196536  49340 R  64.7   1.6   6:41.93 next-se+
+    810 root      20   0   10.7g 101312  48456 R  47.1   0.8   3:53.01 node
+      1 root      20   0   24412  15748  11692 R  41.2   0.1   0:01.86 systemd
+  22081 999       20   0  226176  97040  87628 R  41.2   0.8   1:02.18 postgres
+  22089 999       20   0  226208  96992  87612 R  35.3   0.8   1:00.73 postgres
+  22534 andres    20   0 6415828   4.8g 191492 R  35.3  40.8   2:32.54 ipython
+  22093 999       20   0  225992  96956  87572 S  29.4   0.8   1:00.84 postgres
+  22096 999       20   0  226144  96968  87584 R  29.4   0.8   1:02.81 postgres
+== 02:30:03
+top - 02:30:04 up  1:11,  1 user,  load average: 32.51, 22.40, 14.85
+Tasks: 132 total,  34 running,  98 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 87.4 us, 10.4 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   2369.0 free,   7834.4 used,   2335.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4128.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22094 999       20   0  226176  96920  87536 R 100.0   0.8   1:00.90 postgres
+  22096 999       20   0  226144  96968  87584 R  90.9   0.8   1:04.22 postgres
+  22534 andres    20   0 6272432   4.3g 118244 R  90.9  36.9   2:34.51 ipython
+    799 root      20   0   10.8g 196632  49340 R  72.7   1.6   6:43.75 next-se+
+    810 root      20   0   10.7g 101208  48456 R  45.5   0.8   3:54.18 node
+  22097 999       20   0  226240  96992  87604 R  45.5   0.8   1:05.34 postgres
+  22937 andres    20   0 2638724   1.4g  21512 R  45.5  11.8   0:02.43 pt_data+
+  27535 999       20   0  225204  82324  73432 R  45.5   0.7   0:00.43 postgres
+== 02:30:06
+top - 02:30:06 up  1:11,  1 user,  load average: 32.71, 22.61, 14.96
+Tasks: 134 total,  39 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 88.8 us,  9.0 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   3143.3 free,   7060.1 used,   2336.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4902.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 196904  49340 R 100.0   1.6   6:45.69 next-se+
+  22083 999       20   0  226140  97008  87612 R  90.9   0.8   1:03.50 postgres
+    810 root      20   0   10.7g 102116  48456 R  81.8   0.8   3:55.40 node
+  27626 999       20   0  225204  89296  80404 R  72.7   0.7   0:00.54 postgres
+  22099 999       20   0  226240  96972  87588 R  63.6   0.8   1:06.43 postgres
+  22087 999       20   0  226144  97032  87612 R  54.5   0.8   1:06.53 postgres
+  22097 999       20   0  226240  96992  87604 R  54.5   0.8   1:06.10 postgres
+  22534 andres    20   0 5548940   3.8g 182812 R  54.5  32.9   2:35.97 ipython
+== 02:30:08
+top - 02:30:08 up  1:11,  1 user,  load average: 32.71, 22.61, 14.96
+Tasks: 132 total,  30 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 84.4 us, 13.9 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2877.6 free,   7325.8 used,   2407.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4637.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 5939568   4.2g 191488 R 118.2  36.1   2:37.74 ipython
+  22101 999       20   0  226240  96996  87612 R  90.9   0.8   1:08.03 postgres
+  22083 999       20   0  222108  93160  87572 S  81.8   0.8   1:04.62 postgres
+  22098 999       20   0  226208  96940  87556 R  81.8   0.8   1:08.95 postgres
+    799 root      20   0   10.8g 194648  49340 R  72.7   1.6   6:47.72 next-se+
+    810 root      20   0   10.7g 100996  48456 R  45.5   0.8   3:56.72 node
+  22081 999       20   0  226176  97040  87628 R  45.5   0.8   1:04.18 postgres
+  22084 999       20   0  226236  96992  87612 R  36.4   0.8   1:05.17 postgres
+== 02:30:10
+top - 02:30:10 up  1:11,  1 user,  load average: 32.49, 22.73, 15.04
+Tasks: 136 total,  35 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 85.1 us, 14.2 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2534.0 free,   7669.4 used,   2407.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4293.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 194756  49340 R  90.9   1.6   6:49.73 next-se+
+  22534 andres    20   0 6134884   4.5g 191488 R  81.8  38.3   2:39.69 ipython
+  22083 999       20   0  226108  97008  87612 R  72.7   0.8   1:05.50 postgres
+  22101 999       20   0  226176  96996  87612 R  72.7   0.8   1:09.06 postgres
+  27724 999       20   0  225204  82256  73364 R  63.6   0.7   0:00.44 postgres
+    810 root      20   0   10.7g 101200  48456 S  54.5   0.8   3:58.09 node
+  22088 999       20   0  221616  92472  87612 R  54.5   0.8   1:05.24 postgres
+  22089 999       20   0  226208  96992  87612 R  54.5   0.8   1:03.36 postgres
+== 02:30:12
+top - 02:30:13 up  1:11,  1 user,  load average: 32.49, 22.73, 15.04
+Tasks: 132 total,  41 running,  91 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.4 us,  6.1 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2554.3 free,   7649.0 used,   2407.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4313.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 6037544   4.5g 191488 R  90.9  38.3   2:41.83 ipython
+  22089 999       20   0  226208  96992  87612 R  81.8   0.8   1:04.73 postgres
+    799 root      20   0   10.8g 193736  49340 R  72.7   1.6   6:51.68 next-se+
+  22081 999       20   0  226176  97040  87628 R  72.7   0.8   1:05.89 postgres
+  22100 999       20   0  226208  96996  87612 R  54.5   0.8   1:07.51 postgres
+  27793 999       20   0  225204  56336  47444 R  54.5   0.5   0:00.13 postgres
+  22087 999       20   0  226144  97032  87612 R  45.5   0.8   1:09.69 postgres
+    810 root      20   0   10.7g 101276  48456 R  36.4   0.8   3:59.09 node
+== 02:30:15
+top - 02:30:15 up  1:11,  1 user,  load average: 32.45, 22.88, 15.13
+Tasks: 132 total,  32 running, 100 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 84.4 us, 14.3 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  1.4 si,  0.0 st 
+MiB Mem :  11962.8 total,   2452.0 free,   7751.3 used,   2407.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4211.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 6956348   4.6g 191492 R  76.9  39.5   2:43.50 ipython
+  22089 999       20   0  226208  96992  87612 R  69.2   0.8   1:05.60 postgres
+    799 root      20   0   10.8g 193880  49340 R  61.5   1.6   6:53.50 next-se+
+  22100 999       20   0  226208  96996  87612 R  61.5   0.8   1:08.70 postgres
+  27846 999       20   0  225204  61524  52632 R  61.5   0.5   0:00.20 postgres
+  22091 999       20   0  226208  96996  87612 R  46.2   0.8   1:10.44 postgres
+  22087 999       20   0  226144  97032  87612 R  38.5   0.8   1:10.58 postgres
+    810 root      20   0   10.7g 104624  48456 S  30.8   0.9   4:00.22 node
+== 02:30:17
+top - 02:30:17 up  1:12,  1 user,  load average: 32.45, 22.88, 15.13
+Tasks: 132 total,  31 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 96.1 us,  3.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1485.0 free,   8718.3 used,   2407.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3244.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22096 999       20   0  226208  96968  87584 R 100.0   0.8   1:08.48 postgres
+  22088 999       20   0  226204  96992  87612 R  90.9   0.8   1:07.35 postgres
+  22534 andres    20   0 7841448   5.5g 191492 R  90.9  47.1   2:45.76 ipython
+  22101 999       20   0  226176  96996  87612 R  81.8   0.8   1:11.16 postgres
+    799 root      20   0   10.8g 194020  49340 R  72.7   1.6   6:55.28 next-se+
+  22100 999       20   0  226208  97000  87612 R  54.5   0.8   1:09.54 postgres
+  22097 999       20   0  226240  96988  87604 R  45.5   0.8   1:10.55 postgres
+  22099 999       20   0  226176  96972  87588 R  45.5   0.8   1:10.17 postgres
+== 02:30:19
+top - 02:30:19 up  1:12,  1 user,  load average: 32.74, 23.10, 15.24
+Tasks: 133 total,  37 running,  96 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 91.9 us,  7.4 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1153.2 free,   9050.1 used,   2407.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2912.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22089 999       20   0  226208  96992  87612 R  90.9   0.8   1:07.13 postgres
+  22534 andres    20   0 7542296   5.8g 191492 R  90.9  49.8   2:47.69 ipython
+    799 root      20   0   10.8g 196248  49340 R  81.8   1.6   6:57.14 next-se+
+    810 root      20   0   10.7g 106732  48456 R  63.6   0.9   4:02.38 node
+  22091 999       20   0  226208  96996  87612 R  63.6   0.8   1:12.03 postgres
+  22098 999       20   0  226208  96940  87556 R  63.6   0.8   1:13.37 postgres
+  22097 999       20   0  226176  96988  87604 R  54.5   0.8   1:11.36 postgres
+  22100 999       20   0  226176  96996  87612 R  54.5   0.8   1:10.78 postgres
+== 02:30:21
+top - 02:30:22 up  1:12,  1 user,  load average: 32.74, 23.10, 15.24
+Tasks: 132 total,  36 running,  96 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 94.5 us,  4.7 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1133.0 free,   9070.3 used,   2408.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2892.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  28040 999       20   0  225204  80336  71444 R 100.0   0.7   0:00.30 postgres
+  22534 andres    20   0 7447268   5.8g 191492 R  90.9  49.9   2:49.87 ipython
+    799 root      20   0   10.8g 196200  49340 R  81.8   1.6   6:58.95 next-se+
+  28032 999       20   0  225204  85012  76120 R  72.7   0.7   0:00.52 postgres
+  22081 999       20   0  226176  97040  87628 R  63.6   0.8   1:08.21 postgres
+  22090 999       20   0  226208  97000  87616 R  54.5   0.8   1:10.48 postgres
+    810 root      20   0   10.7g 101416  48456 R  45.5   0.8   4:03.51 node
+  22086 999       20   0  226204  96992  87616 R  36.4   0.8   1:09.80 postgres
+== 02:30:24
+top - 02:30:24 up  1:12,  1 user,  load average: 32.44, 23.20, 15.32
+Tasks: 132 total,  31 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 89.0 us,  9.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   1240.3 free,   8963.0 used,   2407.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2999.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 8622412   5.8g 191492 R 120.0  49.6   2:51.73 ipython
+    799 root      20   0   10.8g 196388  49340 R 110.0   1.6   7:00.76 next-se+
+  22087 999       20   0  226144  97032  87612 R 100.0   0.8   1:13.29 postgres
+  28118 999       20   0  225204  83408  74516 R  80.0   0.7   0:00.41 postgres
+    810 root      20   0   10.7g 101272  48456 S  70.0   0.8   4:04.57 node
+  28122 999       20   0  225204  77140  68248 R  60.0   0.6   0:00.26 postgres
+  22085 999       20   0  226240  97032  87612 R  40.0   0.8   1:11.52 postgres
+  22086 999       20   0  226236  96992  87616 R  40.0   0.8   1:10.84 postgres
+== 02:30:26
+top - 02:30:26 up  1:12,  1 user,  load average: 32.44, 23.20, 15.32
+Tasks: 130 total,  28 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 90.4 us,  8.1 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,    749.4 free,   9453.9 used,   2408.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2508.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22083 999       20   0  226140  97008  87612 R  83.3   0.8   1:10.48 postgres
+  22534 andres    20   0 8032576   6.3g 191492 R  83.3  53.7   2:53.99 ipython
+    799 root      20   0   10.8g 199052  49340 R  75.0   1.6   7:02.70 next-se+
+    810 root      20   0   10.7g 101196  48456 S  58.3   0.8   4:05.58 node
+  22091 999       20   0  226176  96996  87612 R  58.3   0.8   1:14.44 postgres
+  22090 999       20   0  226208  97000  87616 R  50.0   0.8   1:12.34 postgres
+  28155 999       20   0  225204  69652  60760 R  50.0   0.6   0:00.31 postgres
+  22087 999       20   0  226144  97032  87612 R  41.7   0.8   1:14.19 postgres
+== 02:30:28
+top - 02:30:28 up  1:12,  1 user,  load average: 32.44, 23.20, 15.32
+Tasks: 132 total,  32 running, 100 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 78.0 us, 19.7 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st 
+MiB Mem :  11962.8 total,   1007.1 free,   9196.2 used,   2407.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2766.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 199196  49340 R 118.2   1.6   7:04.61 next-se+
+  22534 andres    20   0 7837264   6.0g 191492 R 100.0  51.5   2:55.90 ipython
+  28235 999       20   0  225204  45876  36984 R  90.9   0.4   0:00.16 postgres
+  22081 999       20   0  226176  97040  87628 R  72.7   0.8   1:11.27 postgres
+  22086 999       20   0  226236  96992  87616 R  54.5   0.8   1:12.51 postgres
+  22090 999       20   0  226208  97000  87616 R  54.5   0.8   1:13.21 postgres
+  22083 999       20   0  226108  97008  87612 R  45.5   0.8   1:11.73 postgres
+    810 root      20   0   10.7g 101756  48456 S  36.4   0.8   4:06.77 node
+== 02:30:30
+top - 02:30:31 up  1:12,  1 user,  load average: 32.08, 23.28, 15.39
+Tasks: 129 total,  27 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.3 us,  6.9 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1249.5 free,   8953.8 used,   2407.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3009.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22097 999       20   0  226176  96988  87604 R  90.9   0.8   1:15.55 postgres
+  22534 andres    20   0 7446920   5.8g 191492 S  90.9  49.8   2:58.10 ipython
+    799 root      20   0   10.8g 199268  49340 R  81.8   1.6   7:06.42 next-se+
+  22093 999       20   0  226240  96992  87612 R  63.6   0.8   1:10.56 postgres
+    810 root      20   0   10.7g 101544  48456 R  54.5   0.8   4:07.83 node
+  22088 999       20   0  226240  96996  87612 R  54.5   0.8   1:11.95 postgres
+  22096 999       20   0  226208  96968  87584 R  45.5   0.8   1:12.17 postgres
+  28263 999       20   0  225204  80916  72024 R  45.5   0.7   0:00.33 postgres
+== 02:30:33
+top - 02:30:33 up  1:12,  1 user,  load average: 32.08, 23.28, 15.39
+Tasks: 133 total,  39 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 94.2 us,  3.6 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  1.4 si,  0.0 st 
+MiB Mem :  11962.8 total,   2100.2 free,   8103.1 used,   2408.2 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3859.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 201432  49340 R  91.7   1.6   7:08.30 next-se+
+  22534 andres    20   0 6275888   4.7g 191492 R  91.7  40.4   3:00.00 ipython
+    810 root      20   0   10.7g 104968  48456 R  75.0   0.9   4:08.93 node
+  22094 999       20   0  226240  96924  87536 R  50.0   0.8   1:10.00 postgres
+  28357 999       20   0  225204  57872  48980 R  50.0   0.5   0:00.25 postgres
+  28353 999       20   0  225204  66064  57172 R  41.7   0.5   0:00.31 postgres
+  22081 999       20   0  226176  97040  87628 R  33.3   0.8   1:12.98 postgres
+  22086 999       20   0  226236  96992  87616 R  33.3   0.8   1:14.01 postgres
+== 02:30:35
+top - 02:30:35 up  1:12,  1 user,  load average: 31.83, 23.38, 15.46
+Tasks: 132 total,  30 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 93.1 us,  6.1 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2116.1 free,   8087.2 used,   2407.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3875.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22088 999       20   0  226204  96992  87612 R 100.0   0.8   1:13.80 postgres
+  22534 andres    20   0 6275888   4.7g 191492 S 100.0  40.4   3:02.21 ipython
+    799 root      20   0   10.8g 201200  49340 R  63.6   1.6   7:10.19 next-se+
+  22096 999       20   0  226208  96972  87584 R  54.5   0.8   1:13.40 postgres
+  22101 999       20   0  226176  96996  87612 R  54.5   0.8   1:17.06 postgres
+  28417 999       20   0  225204  77840  68948 R  54.5   0.6   0:00.33 postgres
+  22085 999       20   0  226208  97032  87612 R  45.5   0.8   1:14.88 postgres
+  28421 999       20   0  225204  71892  63000 R  45.5   0.6   0:00.26 postgres
+== 02:30:37
+top - 02:30:37 up  1:12,  1 user,  load average: 31.83, 23.38, 15.46
+Tasks: 132 total,  31 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 87.0 us, 13.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1445.1 free,   8758.2 used,   2407.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3204.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22090 999       20   0  226208  97000  87616 R  83.3   0.8   1:16.62 postgres
+  22093 999       20   0  226176  96992  87612 R  83.3   0.8   1:13.05 postgres
+  22534 andres    20   0 7324468   5.6g 191492 R  83.3  47.7   3:04.11 ipython
+    799 root      20   0   10.8g 201356  49340 R  75.0   1.6   7:12.02 next-se+
+  22087 999       20   0  226144  97032  87612 R  75.0   0.8   1:17.65 postgres
+  28472 999       20   0  225204  62552  53660 R  58.3   0.5   0:00.20 postgres
+  22083 999       20   0  226108  97008  87612 R  41.7   0.8   1:14.67 postgres
+  22092 999       20   0  226176  96996  87612 R  41.7   0.8   1:19.28 postgres
+== 02:30:39
+top - 02:30:40 up  1:12,  1 user,  load average: 32.33, 23.62, 15.58
+Tasks: 134 total,  31 running, 103 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 86.0 us, 12.5 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,    755.6 free,   9447.6 used,   2407.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2515.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 8373048   6.3g 191492 R 109.1  54.1   3:06.33 ipython
+    799 root      20   0   10.8g 201688  49340 R  72.7   1.6   7:14.00 next-se+
+    810 root      20   0   10.7g 107196  48456 R  72.7   0.9   4:12.40 node
+  22083 999       20   0  226140  97008  87612 R  72.7   0.8   1:15.42 postgres
+  22084 999       20   0  226236  96992  87612 R  72.7   0.8   1:15.77 postgres
+  22098 999       20   0  226176  96940  87556 R  72.7   0.8   1:19.86 postgres
+  22090 999       20   0  226208  97000  87616 R  63.6   0.8   1:17.78 postgres
+  22099 999       20   0  226240  96972  87588 R  63.6   0.8   1:17.28 postgres
+== 02:30:42
+top - 02:30:42 up  1:12,  1 user,  load average: 32.33, 23.62, 15.58
+Tasks: 132 total,  32 running, 100 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 96.9 us,  1.6 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1198.7 free,   9004.6 used,   2408.2 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2958.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7324468   5.7g 191492 R  90.9  48.9   3:08.34 ipython
+  22086 999       20   0  226204  96992  87616 R  72.7   0.8   1:17.05 postgres
+    799 root      20   0   10.8g 201880  49340 R  63.6   1.6   7:15.83 next-se+
+  22095 999       20   0  226240  96996  87612 R  63.6   0.8   1:18.07 postgres
+  22098 999       20   0  226208  96940  87556 R  63.6   0.8   1:20.62 postgres
+  28597 999       20   0  225204  77396  68504 R  63.6   0.6   0:00.32 postgres
+  28612 999       20   0  225204  73620  64728 R  54.5   0.6   0:00.29 postgres
+  22083 999       20   0  226204  97008  87612 R  45.5   0.8   1:16.38 postgres
+== 02:30:44
+top - 02:30:44 up  1:12,  1 user,  load average: 31.98, 23.69, 15.65
+Tasks: 132 total,  31 running, 101 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.9 us,  5.5 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2126.7 free,   8076.5 used,   2408.1 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3886.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 6275888   4.7g 191492 R 100.0  40.4   3:10.53 ipython
+  28633 999       20   0  225204  84432  75540 R  90.9   0.7   0:00.41 postgres
+    799 root      20   0   10.8g 201876  49340 R  81.8   1.6   7:17.75 next-se+
+  22092 999       20   0  226208  96996  87612 R  72.7   0.8   1:21.70 postgres
+  22094 999       20   0  226240  96928  87536 R  63.6   0.8   1:13.32 postgres
+  22088 999       20   0  226204  96992  87612 R  54.5   0.8   1:16.63 postgres
+  28630 999       20   0  225204  76816  67924 R  45.5   0.6   0:00.27 postgres
+    810 root      20   0   10.7g 101744  48456 S  36.4   0.8   4:14.71 node
+== 02:30:46
+top - 02:30:46 up  1:12,  1 user,  load average: 31.98, 23.69, 15.65
+Tasks: 132 total,  30 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.6 us,  5.9 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   2129.3 free,   8074.0 used,   2408.1 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3888.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22083 999       20   0  226140  97008  87612 R 100.0   0.8   1:17.97 postgres
+  22090 999       20   0  226208  97000  87616 R  90.9   0.8   1:20.52 postgres
+    799 root      20   0   10.8g 196788  49340 R  81.8   1.6   7:19.74 next-se+
+  22534 andres    20   0 6275888   4.7g 191492 S  81.8  40.4   3:12.51 ipython
+  22086 999       20   0  226204  96992  87616 R  63.6   0.8   1:18.55 postgres
+  22096 999       20   0  226208  96968  87584 R  54.5   0.8   1:16.85 postgres
+  28709 999       20   0  225204  82516  73624 R  54.5   0.7   0:00.38 postgres
+    810 root      20   0   10.7g 102000  48456 R  45.5   0.8   4:15.90 node
+== 02:30:48
+top - 02:30:49 up  1:12,  1 user,  load average: 31.98, 23.69, 15.65
+Tasks: 132 total,  33 running,  99 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 85.5 us, 13.0 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   3035.5 free,   7167.8 used,   2336.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4794.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 196888  49340 R 100.0   1.6   7:21.67 next-se+
+  22087 999       20   0  226144  97032  87612 R  81.8   0.8   1:21.77 postgres
+    810 root      20   0   10.7g 101904  48456 R  72.7   0.8   4:17.05 node
+  22092 999       20   0  220208  91304  87572 S  72.7   0.7   1:23.57 postgres
+  22534 andres    20   0 5552396   3.9g 191488 R  63.6  33.5   3:14.19 ipython
+  28777 999       20   0  225204  65940  57048 R  54.5   0.5   0:00.20 postgres
+  22081 999       20   0  226176  97040  87628 R  45.5   0.8   1:17.81 postgres
+  22101 999       20   0  226176  96996  87612 R  45.5   0.8   1:21.82 postgres
+== 02:30:51
+top - 02:30:51 up  1:12,  1 user,  load average: 32.22, 23.88, 15.75
+Tasks: 137 total,  40 running,  97 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 91.8 us,  7.5 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   2414.5 free,   7788.9 used,   2335.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4173.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 5943024   4.0g 191488 R  90.9  34.5   3:15.84 ipython
+    799 root      20   0   10.8g 196820  49340 R  72.7   1.6   7:23.58 next-se+
+  22087 999       20   0  226144  97032  87612 R  72.7   0.8   1:22.60 postgres
+  22094 999       20   0  226176  96920  87536 R  63.6   0.8   1:15.16 postgres
+  28827 999       20   0  225204  82324  73432 R  63.6   0.7   0:00.36 postgres
+  22089 999       20   0  226208  96992  87612 R  54.5   0.8   1:17.85 postgres
+  22096 999       20   0  226208  96968  87584 R  45.5   0.8   1:18.76 postgres
+  22100 999       20   0  226208  96996  87612 R  45.5   0.8   1:20.93 postgres
+== 02:30:53
+top - 02:30:53 up  1:12,  1 user,  load average: 32.22, 23.88, 15.75
+Tasks: 132 total,  38 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 87.1 us,  8.6 sy,  0.0 ni,  2.2 id,  0.0 wa,  0.0 hi,  2.2 si,  0.0 st 
+MiB Mem :  11962.8 total,   2608.4 free,   7594.9 used,   2407.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4367.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 197512  49340 R 107.1   1.6   7:25.52 next-se+
+  22534 andres    20   0 5943028   4.4g 191488 R  78.6  37.6   3:17.87 ipython
+    810 root      20   0   10.7g 102044  48456 R  71.4   0.8   4:19.33 node
+  28907 999       20   0  225204  72020  63128 R  57.1   0.6   0:00.36 postgres
+  22098 999       20   0  226176  96940  87556 R  50.0   0.8   1:24.97 postgres
+  28912 999       20   0  225204  61376  52484 R  42.9   0.5   0:00.27 postgres
+  22083 999       20   0  226108  97008  87612 R  35.7   0.8   1:20.28 postgres
+  22093 999       20   0  226176  96992  87612 R  35.7   0.8   1:18.34 postgres
+== 02:30:55
+top - 02:30:55 up  1:12,  1 user,  load average: 32.69, 24.11, 15.87
+Tasks: 132 total,  35 running,  97 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 89.6 us,  9.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2510.3 free,   7692.9 used,   2407.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4269.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 5943656   4.3g 191488 R 136.4  37.0   3:19.91 ipython
+    799 root      20   0   10.8g 197460  49340 R  90.9   1.6   7:27.43 next-se+
+  28959 999       20   0  225204  82256  73364 R  81.8   0.7   0:00.44 postgres
+  28961 999       20   0  225204  69200  60308 R  72.7   0.6   0:00.39 postgres
+  22088 999       20   0  226204  96992  87612 R  63.6   0.8   1:21.54 postgres
+    810 root      20   0   10.7g 101888  48456 R  54.5   0.8   4:20.41 node
+  28955 999       20   0  225204  85716  76824 R  45.5   0.7   0:00.59 postgres
+  22081 999       20   0  226176  97040  87628 R  36.4   0.8   1:20.38 postgres
+== 02:30:58
+top - 02:30:58 up  1:12,  1 user,  load average: 32.69, 24.11, 15.87
+Tasks: 130 total,  28 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 83.7 us, 14.1 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  2.2 si,  0.0 st 
+MiB Mem :  11962.8 total,   1808.6 free,   8394.6 used,   2408.1 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3568.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 6959804   5.2g 191492 R  90.9  44.8   3:22.06 ipython
+  22094 999       20   0  226240  96928  87536 R  81.8   0.8   1:17.75 postgres
+  29026 999       20   0  225204  55636  46744 R  81.8   0.5   0:00.16 postgres
+    799 root      20   0   10.8g 196376  49340 R  63.6   1.6   7:29.35 next-se+
+  22095 999       20   0  226240  96996  87612 R  63.6   0.8   1:23.73 postgres
+    810 root      20   0   10.7g 104824  48456 R  54.5   0.9   4:21.47 node
+  22083 999       20   0  226204  97008  87612 R  45.5   0.8   1:22.08 postgres
+  22089 999       20   0  226208  96992  87612 R  45.5   0.8   1:20.90 postgres
+== 02:31:00
+top - 02:31:00 up  1:12,  1 user,  load average: 32.95, 24.31, 15.98
+Tasks: 132 total,  30 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 87.9 us,  9.5 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  2.6 si,  0.0 st 
+MiB Mem :  11962.8 total,   1439.1 free,   8764.1 used,   2407.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3198.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7844904   5.6g 191492 R 775.0  47.8   3:24.91 ipython
+    799 root      20   0   10.8g 196388  49340 R  75.0   1.6   7:31.21 next-se+
+  22097 999       20   0  226240  96988  87604 R  75.0   0.8   1:24.62 postgres
+  22083 999       20   0  226108  97008  87612 R  66.7   0.8   1:23.12 postgres
+  22099 999       20   0  226240  96972  87588 R  66.7   0.8   1:24.36 postgres
+  29072 999       20   0  225204  80916  72024 R  66.7   0.7   0:00.38 postgres
+  22085 999       20   0  222172  93244  87572 S  58.3   0.8   1:23.18 postgres
+  29076 999       20   0  225204  58452  49560 R  50.0   0.5   0:00.19 postgres
+== 02:31:02
+top - 02:31:02 up  1:12,  1 user,  load average: 32.95, 24.31, 15.98
+Tasks: 133 total,  34 running,  98 sleeping,   0 stopped,   1 zombie
+%Cpu(s): 84.8 us, 13.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   1346.9 free,   8856.3 used,   2408.1 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3106.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 196400  49340 R 100.0   1.6   7:32.95 next-se+
+  22088 999       20   0  226204  96992  87612 R  90.9   0.8   1:23.33 postgres
+  22534 andres    20   0 7350436   5.6g 191492 R  90.9  48.2   3:26.19 ipython
+  22099 999       20   0  226176  96972  87588 R  81.8   0.8   1:25.82 postgres
+  22094 999       20   0  226240  96920  87536 R  63.6   0.8   1:19.59 postgres
+    810 root      20   0   10.7g 102116  48456 R  45.5   0.8   4:23.60 node
+  22092 999       20   0  226208  96996  87612 R  45.5   0.8   1:28.42 postgres
+  22085 999       20   0  226208  97032  87612 R  36.4   0.8   1:23.98 postgres
+== 02:31:04
+top - 02:31:05 up  1:12,  1 user,  load average: 32.96, 24.46, 16.07
+Tasks: 132 total,  30 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 84.4 us, 11.7 sy,  0.0 ni,  3.1 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1197.7 free,   9005.5 used,   2408.1 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2957.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 196224  49340 R  81.8   1.6   7:34.79 next-se+
+  29243 999       20   0  225204  40532  31640 R  72.7   0.3   0:00.09 postgres
+  22084 999       20   0  222076  93112  87572 S  63.6   0.8   1:24.59 postgres
+  22086 999       20   0  226204  96992  87616 R  63.6   0.8   1:24.04 postgres
+  22098 999       20   0  226208  96948  87556 R  63.6   0.8   1:28.84 postgres
+  22096 999       20   0  226144  96968  87584 R  54.5   0.8   1:23.80 postgres
+  22534 andres    20   0 7448408   5.8g 191492 R  54.5  49.9   3:28.02 ipython
+    810 root      20   0   10.7g 101624  48456 R  45.5   0.8   4:24.57 node
+== 02:31:07
+top - 02:31:07 up  1:12,  1 user,  load average: 32.96, 24.46, 16.07
+Tasks: 130 total,  28 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.3 us,  6.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1408.1 free,   8795.1 used,   2408.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3167.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 8623552   5.5g 191492 R  90.9  47.5   3:30.27 ipython
+    799 root      20   0   10.8g 197612  49340 R  81.8   1.6   7:36.65 next-se+
+  22081 999       20   0  226176  97040  87628 R  72.7   0.8   1:23.31 postgres
+  22088 999       20   0  226020  96956  87572 S  72.7   0.8   1:25.39 postgres
+  29282 999       20   0  225204  72080  63188 R  72.7   0.6   0:00.28 postgres
+    810 root      20   0   10.7g 101716  48456 R  54.5   0.8   4:25.76 node
+  22087 999       20   0  226144  97032  87612 R  54.5   0.8   1:28.73 postgres
+  29279 999       20   0  225204  70056  61164 R  54.5   0.6   0:00.25 postgres
+== 02:31:09
+top - 02:31:09 up  1:12,  1 user,  load average: 33.12, 24.63, 16.17
+Tasks: 131 total,  33 running,  98 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 86.3 us,  9.4 sy,  0.0 ni,  3.6 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,    895.9 free,   9307.2 used,   2407.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2655.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 8033716   6.1g 191492 R  90.9  52.1   3:32.09 ipython
+  29363 999       20   0  225204  72848  63956 R  90.9   0.6   0:00.33 postgres
+    799 root      20   0   10.8g 197708  49340 R  81.8   1.6   7:38.58 next-se+
+  22083 999       20   0  226108  97008  87612 R  72.7   0.8   1:25.61 postgres
+  29364 999       20   0  225204  51152  42260 R  72.7   0.4   0:00.15 postgres
+  22100 999       20   0  226176  96996  87612 R  54.5   0.8   1:26.25 postgres
+  22093 999       20   0  226240  96992  87612 R  45.5   0.8   1:22.28 postgres
+  29368 999       20   0  224272  24096  16228 R  45.5   0.2   0:00.05 postgres
+== 02:31:11
+top - 02:31:11 up  1:12,  1 user,  load average: 33.12, 24.63, 16.17
+Tasks: 132 total,  36 running,  96 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 91.6 us,  7.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1247.2 free,   8955.9 used,   2408.1 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3006.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 198644  49340 R 110.0   1.6   7:40.62 next-se+
+  22534 andres    20   0 7447776   5.7g 191492 R 110.0  48.9   3:34.33 ipython
+  29373 999       20   0  225204  83344  74452 R 100.0   0.7   0:00.47 postgres
+    810 root      20   0   10.7g 101452  48456 R  90.0   0.8   4:28.14 node
+  22081 999       20   0  226176  97040  87628 R  90.0   0.8   1:25.23 postgres
+  22094 999       20   0  226176  96920  87536 R  70.0   0.8   1:22.92 postgres
+  22090 999       20   0  226208  97000  87616 R  50.0   0.8   1:29.86 postgres
+  22093 999       20   0  226176  96992  87612 R  50.0   0.8   1:23.08 postgres
+== 02:31:13
+top - 02:31:14 up  1:12,  1 user,  load average: 33.12, 24.63, 16.17
+Tasks: 134 total,  30 running, 104 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 85.2 us, 12.5 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  2.3 si,  0.0 st 
+MiB Mem :  11962.8 total,    850.2 free,   9352.9 used,   2408.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2609.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7838404   6.2g 191492 S  91.7  52.8   3:36.26 ipython
+  22100 999       20   0  226176  96996  87612 R  83.3   0.8   1:28.30 postgres
+  29468 999       20   0  225204  54992  46100 R  75.0   0.4   0:00.26 postgres
+  29457 999       20   0  225204  66520  57628 R  66.7   0.5   0:00.31 postgres
+    799 root      20   0   10.8g 198720  49340 R  58.3   1.6   7:42.52 next-se+
+  22101 999       20   0  226176  96996  87612 R  58.3   0.8   1:31.11 postgres
+  22086 999       20   0  226204  96992  87616 R  50.0   0.8   1:27.81 postgres
+  22096 999       20   0  226208  96968  87584 R  50.0   0.8   1:26.43 postgres
+== 02:31:16
+top - 02:31:16 up  1:13,  1 user,  load average: 33.67, 24.89, 16.30
+Tasks: 132 total,  30 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 88.0 us, 11.3 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1316.6 free,   8886.5 used,   2408.1 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3076.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7448072   5.7g 191492 R 100.0  49.0   3:38.50 ipython
+    799 root      20   0   10.8g 198808  49340 R  90.9   1.6   7:44.45 next-se+
+  29518 999       20   0  225204  81596  72704 R  72.7   0.7   0:00.37 postgres
+  22084 999       20   0  226236  96992  87612 R  63.6   0.8   1:28.09 postgres
+  22093 999       20   0  226176  96992  87612 R  63.6   0.8   1:24.67 postgres
+  22088 999       20   0  226056  96956  87572 S  54.5   0.8   1:28.07 postgres
+  22092 999       20   0  226208  96996  87612 R  54.5   0.8   1:32.86 postgres
+    810 root      20   0   10.7g 101992  48456 S  45.5   0.8   4:30.41 node
+== 02:31:18
+top - 02:31:18 up  1:13,  1 user,  load average: 33.67, 24.89, 16.30
+Tasks: 133 total,  30 running, 103 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 87.3 us, 11.9 sy,  0.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2175.0 free,   8028.1 used,   2408.2 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3934.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 202248  49340 R  83.3   1.7   7:46.48 next-se+
+  22085 999       20   0  226240  97032  87612 R  75.0   0.8   1:28.83 postgres
+  22093 999       20   0  226176  96992  87612 R  75.0   0.8   1:25.40 postgres
+  22534 andres    20   0 6276188   4.7g 191492 R  75.0  40.4   3:40.47 ipython
+  29585 root      20   0 1566440  11356   7756 R  58.3   0.1   0:00.07 runc:[2+
+    810 root      20   0   10.7g 101652  48456 R  50.0   0.8   4:31.61 node
+  22084 999       20   0  226108  96992  87612 R  50.0   0.8   1:29.07 postgres
+  22088 999       20   0  226240  96996  87612 R  50.0   0.8   1:28.98 postgres
+== 02:31:20
+top - 02:31:20 up  1:13,  1 user,  load average: 33.94, 25.09, 16.41
+Tasks: 132 total,  38 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 95.6 us,  3.7 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   2153.3 free,   8049.9 used,   2407.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3912.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 6277040   4.7g 191492 R 118.2  40.4   3:42.74 ipython
+  29650 999       20   0  225204  77204  68312 R  90.9   0.6   0:00.29 postgres
+  22092 999       20   0  226208  96996  87612 R  81.8   0.8   1:34.38 postgres
+  22088 999       20   0  226240  96996  87612 R  72.7   0.8   1:30.06 postgres
+    799 root      20   0   10.8g 202408  49340 R  63.6   1.7   7:48.26 next-se+
+  22091 999       20   0  226176  96996  87612 R  63.6   0.8   1:31.19 postgres
+  22089 999       20   0  226208  96992  87612 R  45.5   0.8   1:27.43 postgres
+    810 root      20   0   10.7g 101892  48456 R  36.4   0.8   4:32.75 node
+== 02:31:22
+top - 02:31:23 up  1:13,  1 user,  load average: 33.94, 25.09, 16.41
+Tasks: 130 total,  28 running, 102 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 92.0 us,  7.2 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   2185.2 free,   8018.0 used,   2408.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3944.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22089 999       20   0  226208  96992  87612 R  91.7   0.8   1:28.21 postgres
+  22081 999       20   0  226176  97040  87628 R  83.3   0.8   1:29.36 postgres
+  22084 999       20   0  226236  96992  87612 R  83.3   0.8   1:31.06 postgres
+  22534 andres    20   0 6277040   4.7g 191492 R  83.3  40.4   3:44.58 ipython
+    799 root      20   0   10.8g 202420  49340 R  75.0   1.7   7:50.13 next-se+
+    221 root      20   0 2492940  70852  36892 S  50.0   0.6   0:49.28 contain+
+  22085 999       20   0  226208  97032  87612 R  50.0   0.8   1:31.23 postgres
+  29697 999       20   0  223632  88312  80980 R  41.7   0.7   0:00.52 postgres
+== 02:31:25
+top - 02:31:25 up  1:13,  1 user,  load average: 34.34, 25.32, 16.53
+Tasks: 131 total,  33 running,  98 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 87.6 us, 12.4 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1727.9 free,   8475.2 used,   2408.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3487.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7325620   5.3g 191492 R 118.2  45.4   3:46.87 ipython
+  22087 999       20   0  226144  97032  87612 R  81.8   0.8   1:35.25 postgres
+  22086 999       20   0  226236  96996  87616 R  72.7   0.8   1:31.73 postgres
+    799 root      20   0   10.8g 203808  49340 R  63.6   1.7   7:52.02 next-se+
+  22084 999       20   0  226108  96992  87612 R  63.6   0.8   1:32.19 postgres
+  22090 999       20   0  226208  97000  87616 R  63.6   0.8   1:34.64 postgres
+  22096 999       20   0  226144  96968  87584 R  63.6   0.8   1:29.47 postgres
+  29754 999       20   0  225204  84820  75928 R  63.6   0.7   0:00.34 postgres
+== 02:31:27
+top - 02:31:27 up  1:13,  1 user,  load average: 34.34, 25.32, 16.53
+Tasks: 132 total,  29 running, 103 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 89.1 us, 10.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1009.3 free,   9193.8 used,   2407.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2768.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 8374200   6.0g 191492 R 100.0  51.5   3:48.61 ipython
+  22085 999       20   0  226208  97032  87612 R  90.0   0.8   1:32.78 postgres
+    799 root      20   0   10.8g 203752  49340 R  80.0   1.7   7:53.87 next-se+
+  22086 999       20   0  226236  96996  87616 R  80.0   0.8   1:33.16 postgres
+  29856 999       20   0  225204  55056  46164 R  80.0   0.4   0:00.17 postgres
+  22091 999       20   0  226176  96996  87612 R  70.0   0.8   1:33.50 postgres
+  22093 999       20   0  226176  96992  87612 R  60.0   0.8   1:28.06 postgres
+  22098 999       20   0  226208  96940  87556 R  60.0   0.8   1:35.99 postgres
+== 02:31:29
+top - 02:31:29 up  1:13,  1 user,  load average: 34.56, 25.51, 16.64
+Tasks: 132 total,  29 running, 103 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 87.8 us,  9.5 sy,  0.0 ni,  2.0 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   1139.5 free,   9063.7 used,   2408.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2899.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7325620   5.7g 191492 R 100.0  48.9   3:50.89 ipython
+    799 root      20   0   10.8g 203904  49340 R  66.7   1.7   7:55.72 next-se+
+  22081 999       20   0  226176  97040  87628 R  66.7   0.8   1:31.31 postgres
+  22096 999       20   0  226144  96968  87584 R  66.7   0.8   1:31.34 postgres
+  22087 999       20   0  226144  97032  87612 R  58.3   0.8   1:36.66 postgres
+  22095 999       20   0  226176  96996  87612 R  41.7   0.8   1:34.00 postgres
+  22097 999       20   0  226240  96988  87604 R  41.7   0.8   1:33.51 postgres
+  22098 999       20   0  226176  96940  87556 R  41.7   0.8   1:36.74 postgres
+== 02:31:31
+top - 02:31:32 up  1:13,  1 user,  load average: 34.56, 25.51, 16.64
+Tasks: 132 total,  38 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 96.1 us,  3.1 sy,  0.0 ni,  0.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1016.7 free,   9186.4 used,   2408.2 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2776.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7325620   5.7g 191492 R  83.3  48.9   3:52.86 ipython
+  22095 999       20   0  226240  96996  87612 R  75.0   0.8   1:34.85 postgres
+  22098 999       20   0  226208  96940  87556 R  75.0   0.8   1:37.98 postgres
+    799 root      20   0   10.8g 199936  49340 R  66.7   1.6   7:57.64 next-se+
+  29965 999       20   0  225204  83604  74712 R  66.7   0.7   0:00.39 postgres
+  22089 999       20   0  226208  96992  87612 R  58.3   0.8   1:32.43 postgres
+  29953 999       20   0  225204  73040  64148 R  50.0   0.6   0:00.25 postgres
+    810 root      20   0   10.7g 102004  48456 R  41.7   0.8   4:37.94 node
+== 02:31:34
+top - 02:31:34 up  1:13,  1 user,  load average: 31.79, 25.09, 16.55
+Tasks: 106 total,   3 running, 103 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.2 us,  0.7 sy,  0.0 ni, 91.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1097.5 free,   9105.6 used,   2400.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2857.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7325620   5.7g 191492 R  90.9  48.9   3:55.17 ipython
+    317 root      20   0 3656864 122376  72460 S   9.1   1.0   0:55.00 dockerd
+    777 root      20   0 1334424  14656   7960 S   9.1   0.1   0:05.07 contain+
+  21874 andres    20   0    5720   3284   3048 S   9.1   0.0   0:00.04 vmstat
+  30048 root      20   0 1647692  11312   8944 R   9.1   0.1   0:00.01 runc
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.89 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+== 02:31:36
+top - 02:31:36 up  1:13,  1 user,  load average: 31.79, 25.09, 16.55
+Tasks: 105 total,   1 running, 104 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.5 us,  0.8 sy,  0.0 ni, 90.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1147.9 free,   9055.1 used,   2400.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2907.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0 7325620   5.7g 191492 S 100.0  48.9   3:57.09 ipython
+   1622 5050      20   0  220704 186560  20356 S  10.0   1.5   0:06.10 python3+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.89 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.14 systemd+
+== 02:31:38
+top - 02:31:38 up  1:13,  1 user,  load average: 31.79, 25.09, 16.55
+Tasks: 105 total,   1 running, 101 sleeping,   0 stopped,   3 zombie
+%Cpu(s):  0.0 us, 25.4 sy,  0.0 ni, 73.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   3330.4 free,   6872.7 used,   2400.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   5090.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  22534 andres    20   0       0      0      0 Z 110.0   0.0   3:59.30 ipython
+  22935 andres    20   0       0      0      0 Z 100.0   0.0   0:04.60 pt_data+
+  22937 andres    20   0       0      0      0 Z  70.0   0.0   0:03.54 pt_data+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.89 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+== 02:31:40
+top - 02:31:40 up  1:13,  1 user,  load average: 29.40, 24.71, 16.48
+Tasks:  96 total,   1 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.8 sy,  0.0 ni, 98.5 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   8546.6 free,   1656.7 used,   2042.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10306.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  30172 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.89 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.14 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.59 systemd+
+== 02:31:43
+top - 02:31:43 up  1:13,  1 user,  load average: 29.40, 24.71, 16.48
+Tasks:  86 total,   1 running,  84 sleeping,   0 stopped,   1 zombie
+%Cpu(s):  3.1 us,  3.8 sy,  0.0 ni, 93.1 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8595.0 free,   1608.3 used,   2042.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10354.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    221 root      20   0 2492940  68136  36892 S   9.1   0.6   0:50.13 contain+
+    317 root      20   0 3656864 122380  72460 S   9.1   1.0   0:55.52 dockerd
+    647 root      20   0 1268304  12148   7768 S   9.1   0.1   0:02.23 contain+
+    697 root      20   0 1268816  12692   7768 S   9.1   0.1   0:04.95 contain+
+    752 root      20   0 1268304  12260   7768 S   9.1   0.1   0:02.29 contain+
+    777 root      20   0 1334424  14144   7960 S   9.1   0.1   0:05.12 contain+
+    799 root      20   0   10.8g 203752  49340 S   9.1   1.7   7:58.81 next-se+
+  30179 andres    20   0       0      0      0 Z   9.1   0.0   0:00.08 docker
+== 02:31:45
+top - 02:31:45 up  1:13,  1 user,  load average: 27.05, 24.30, 16.39
+Tasks:  86 total,   1 running,  85 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.1 us,  7.8 sy,  0.0 ni, 86.7 id,  0.0 wa,  0.0 hi,  2.3 si,  0.0 st 
+MiB Mem :  11962.8 total,   8613.4 free,   1589.9 used,   2042.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10372.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    221 root      20   0 2492940  68924  36892 S  20.0   0.6   0:50.27 contain+
+  30287 andres    20   0 1962444  33856  23764 S  20.0   0.3   0:00.07 docker
+    317 root      20   0 3656864 122380  72460 S  10.0   1.0   0:55.65 dockerd
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.89 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+== 02:31:47
+top - 02:31:47 up  1:13,  1 user,  load average: 27.05, 24.30, 16.39
+Tasks:  84 total,   1 running,  83 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.4 us, 10.1 sy,  0.0 ni, 82.2 id,  0.0 wa,  0.0 hi,  2.3 si,  0.0 st 
+MiB Mem :  11962.8 total,   8633.7 free,   1569.7 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10393.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    317 root      20   0 3656864 122664  72460 S   9.1   1.0   0:55.86 dockerd
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.89 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.14 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.59 systemd+
+== 02:31:49
+top - 02:31:49 up  1:13,  1 user,  load average: 24.88, 23.89, 16.30
+Tasks:  84 total,   1 running,  83 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8659.0 free,   1544.3 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10418.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.89 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.14 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.59 systemd+
+    146 root      20   0    2888   2080   1948 S   0.0   0.0   0:00.07 chronyd+
+== 02:31:51
+top - 02:31:52 up  1:13,  1 user,  load average: 24.88, 23.89, 16.30
+Tasks:  84 total,   1 running,  83 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.8 us,  3.8 sy,  0.0 ni, 88.5 id,  0.0 wa,  0.0 hi,  3.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   8689.8 free,   1513.6 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10449.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S  10.0   0.1   0:01.90 systemd
+    317 root      20   0 3656864 122720  72460 S  10.0   1.0   0:56.11 dockerd
+    697 root      20   0 1268816  12988   7768 S  10.0   0.1   0:04.98 contain+
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.14 systemd+
+== 02:31:54
+top - 02:31:54 up  1:13,  1 user,  load average: 22.89, 23.49, 16.21
+Tasks:  84 total,   1 running,  83 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8709.5 free,   1493.9 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10468.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.90 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.14 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.59 systemd+
+    146 root      20   0    2888   2080   1948 S   0.0   0.0   0:00.07 chronyd+
+== 02:31:56
+top - 02:31:56 up  1:13,  1 user,  load average: 22.89, 23.49, 16.21
+Tasks:  82 total,   1 running,  81 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8763.0 free,   1440.4 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10522.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.90 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.14 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.59 systemd+
+    146 root      20   0    2888   2080   1948 S   0.0   0.0   0:00.07 chronyd+
+== 02:31:58
+top - 02:31:58 up  1:13,  1 user,  load average: 22.89, 23.49, 16.21
+Tasks:  82 total,   1 running,  81 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  1.5 sy,  0.0 ni, 96.9 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   8769.5 free,   1433.9 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10528.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  30603 andres    20   0    8740   6060   3992 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.90 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.14 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.59 systemd+
+== 02:32:00
+top - 02:32:01 up  1:13,  1 user,  load average: 21.06, 23.10, 16.12
+Tasks:  82 total,   1 running,  81 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.8 sy,  0.0 ni, 98.4 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   8772.4 free,   1430.9 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10531.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.90 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.14 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.59 systemd+
+    146 root      20   0    2888   2080   1948 S   0.0   0.0   0:00.07 chronyd+
+== 02:32:03
+top - 02:32:03 up  1:13,  1 user,  load average: 21.06, 23.10, 16.12
+Tasks:  84 total,   2 running,  82 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  0.0 sy,  0.0 ni, 99.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8792.9 free,   1410.5 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10552.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    221 root      20   0 2492940  68552  36892 S  10.0   0.6   0:50.87 contain+
+    317 root      20   0 3656864 122720  72460 S  10.0   1.0   0:56.31 dockerd
+  30671 root      20   0 1860948  11876   8868 S  10.0   0.1   0:00.01 runc
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.90 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+== 02:32:05
+top - 02:32:05 up  1:13,  1 user,  load average: 19.37, 22.72, 16.04
+Tasks:  82 total,   1 running,  81 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8782.4 free,   1421.0 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10541.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    799 root      20   0   10.8g 168260  49340 S   9.1   1.4   7:58.95 next-se+
+  21878 andres    20   0    4948   2596   2284 S   9.1   0.0   0:00.27 bash
+  30735 andres    20   0    8740   6092   4020 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.90 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+== 02:32:07
+top - 02:32:07 up  1:13,  1 user,  load average: 19.37, 22.72, 16.04
+Tasks:  83 total,   1 running,  82 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.1 us,  3.1 sy,  0.0 ni, 90.8 id,  0.0 wa,  0.0 hi,  3.1 si,  0.0 st 
+MiB Mem :  11962.8 total,   8771.1 free,   1432.3 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10530.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    317 root      20   0 3656864 122720  72460 S  10.0   1.0   0:56.36 dockerd
+  30763 andres    20   0    8740   6056   3988 R  10.0   0.0   0:00.01 top
+  30767 andres    20   0 2036176  33312  23140 S  10.0   0.3   0:00.04 docker
+  30778 root      20   0 1860692  11944   9072 S  10.0   0.1   0:00.01 runc
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.90 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:32:09
+top - 02:32:09 up  1:13,  1 user,  load average: 17.82, 22.34, 15.95
+Tasks:  83 total,   2 running,  81 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.2 us,  2.4 sy,  0.0 ni, 93.7 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   8776.7 free,   1426.6 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10536.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  30818 andres    20   0   35976  26332  12512 R 100.0   0.2   0:00.12 python3
+    777 root      20   0 1334424  14580   7960 S  10.0   0.1   0:05.22 contain+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.90 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.14 systemd+
+== 02:32:11
+top - 02:32:12 up  1:13,  1 user,  load average: 17.82, 22.34, 15.95
+Tasks:  82 total,   1 running,  81 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  0.8 sy,  0.0 ni, 98.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8854.9 free,   1348.5 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10614.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.90 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.14 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.59 systemd+
+    146 root      20   0    2888   2080   1948 S   0.0   0.0   0:00.07 chronyd+
+== 02:32:14
+top - 02:32:14 up  1:13,  1 user,  load average: 16.39, 21.97, 15.86
+Tasks:  80 total,   1 running,  79 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  0.8 sy,  0.0 ni, 98.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8862.3 free,   1341.0 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10621.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.90 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.14 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.59 systemd+
+    146 root      20   0    2888   2080   1948 S   0.0   0.0   0:00.07 chronyd+
+== 02:32:16
+top - 02:32:16 up  1:14,  1 user,  load average: 16.39, 21.97, 15.86
+Tasks:  80 total,   1 running,  79 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.6 us,  2.3 sy,  0.0 ni, 88.5 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   8855.0 free,   1348.4 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10614.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    777 root      20   0 1334424  14020   7960 S   9.1   0.1   0:05.24 contain+
+   1168 andres    20   0  225896  99176  22828 S   9.1   0.8   0:03.48 jupyter+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.90 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.14 systemd+
+== 02:32:18
+top - 02:32:18 up  1:14,  1 user,  load average: 16.39, 21.97, 15.86
+Tasks:  80 total,   1 running,  79 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.8 sy,  0.0 ni, 99.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8887.6 free,   1315.8 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10647.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  30963 andres    20   0    8740   6108   4036 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.90 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.14 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.59 systemd+
+== 02:32:20
+top - 02:32:21 up  1:14,  1 user,  load average: 15.08, 21.61, 15.78
+Tasks:  80 total,   1 running,  79 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  0.0 sy,  0.0 ni, 98.4 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   8868.3 free,   1335.1 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10627.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  31006 andres    20   0    8740   6060   3988 R  10.0   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.90 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.14 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.59 systemd+
+== 02:32:23
+top - 02:32:23 up  1:14,  1 user,  load average: 15.08, 21.61, 15.78
+Tasks:  80 total,   1 running,  79 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.2 us,  2.4 sy,  0.0 ni, 94.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8872.4 free,   1330.9 used,   2042.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10631.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.90 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17360  16036 S   0.0   0.1   0:00.57 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.14 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.59 systemd+
+    146 root      20   0    2888   2080   1948 S   0.0   0.0   0:00.07 chronyd+
