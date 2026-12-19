@@ -1,0 +1,95 @@
+# Entorno Docker - Universidad del Valle, sede Tuluá
+# Persona 1: nginx + postgres + red + volumen
+# Personas 2 y 3: agreguen sus servicios en el bloque indicado, usando la red "red_entorno".
+
+services:
+  nginx:
+    image: nginx:alpine
+    container_name: nginx
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/html:/usr/share/nginx/html:ro
+      - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - red_entorno
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16
+    container_name: postgres
+    env_file: .env
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - red_entorno
+    restart: unless-stopped
+
+  api:
+    build: ./api
+    container_name: api
+    env_file: .env
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - red_entorno
+    restart: unless-stopped
+
+  pgadmin:
+    image: dpage/pgadmin4
+    container_name: pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD}
+    ports:
+      - "5050:80"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - red_entorno
+    restart: unless-stopped
+
+  jupyter:
+    build: ./jupyter
+    container_name: jupyter
+    env_file: .env
+    environment:
+      JUPYTER_TOKEN: ${JUPYTER_TOKEN}
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./jupyter/notebooks:/home/jovyan/work
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - red_entorno
+    restart: unless-stopped
+
+  monitor:
+    build: ./monitor
+    container_name: monitor
+    pid: "host"
+    networks:
+      - red_entorno
+    restart: unless-stopped
+
+networks:
+  red_entorno:
+    driver: bridge
+
+volumes:
+  pgdata:
+  pgadmin_data:

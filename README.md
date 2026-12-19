@@ -293,3 +293,105 @@ docker compose up -d --build
 - **`No module named 'psycopg'` en Jupyter:** SQLAlchemy buscaba otro driver. Se arregló escribiendo `postgresql+psycopg2://` en la URL de conexión.
 
 La explicación completa de cada servicio está en `docs/GUIA.md`, secciones 6.3, 6.4 y 6.5.
+
+## Parte 4: App Next.js de estrés, dashboard y despliegue (Persona B)
+
+Mi parte fue convertir el motor de estrés de `stress-engine/` en una aplicación web **Next.js 14 (App Router + TypeScript)**, con un dashboard para controlar los cuatro mecanismos y ver métricas en vivo, y desplegarla como un servicio nuevo en el `docker-compose.yml` sin tocar los demás.
+
+### 1. Qué es la app
+
+Es el generador de carga del mini-proyecto. Desde el navegador se pueden iniciar y detener de forma individual el **HTTP Flood**, el **Query Flood**, el **Insert Flood** y el **Lock Contention**, configurando conexiones, duración y tamaño de lote. La descripción detallada de cada mecanismo está en la sección de mecanismos (Persona A).
+
+```
+Navegador ──► stress-app (Next.js :3000) ──┬─► postgres:5432   (motor de estrés, pg_stat_activity, pg_locks)
+                                           ├─► monitor:8000    (/stats: CPU% y RAM% del sistema)
+                                           └─► api:3000        (objetivo por defecto del HTTP Flood)
+```
+
+El navegador solo habla con Next.js. El servidor de Next.js consulta el monitor Flask por la red interna `red_entorno` (el monitor no publica puertos), así que no hay problemas de CORS.
+
+**Dashboard (`http://localhost:3000`):**
+
+| Elemento | Qué muestra o hace |
+|---|---|
+| Conexiones activas | `state = 'active'` en `pg_stat_activity`, junto con conexiones totales y `max_connections` |
+| CPU % y RAM % | Los lee del `/stats` del monitor Flask; incluyen mini gráfica de los últimos 90 s y la carga promedio frente al número de núcleos |
+| Sesiones bloqueadas y locks no concedidos | `wait_event_type = 'Lock'` y `pg_locks.granted = false` |
+| Tarjeta por mecanismo | Formulario (conexiones, duración, lote, y URL o retención de lock según el caso), botones **Iniciar** y **Detener**, y métricas propias: operaciones, ops/s, latencia media, p95 y máxima, errores |
+| Iniciar los 4 / Detener todo | Lanza o detiene los cuatro mecanismos a la vez (escenario de carga simultánea) |
+| Descargar CSV | Exporta una muestra por segundo (CPU, RAM, conexiones, locks, ops/s y latencias por mecanismo) para las tablas del informe |
+| Reiniciar datos | Detiene todo, vacía `stress_inserts` y reinicia los contadores de `stress_locks` |
+
+### 2. Estructura
+
+```
+stress-engine/
+├── Dockerfile                  (build multi-etapa, salida "standalone")
+├── next.config.mjs
+├── instrumentation.ts          (crea las tablas de prueba al arrancar la app)
+├── app/
+│   ├── page.tsx                (dashboard)
+│   └── api/
+│       ├── stress/estado       GET     estado de los mecanismos + foto de PostgreSQL
+│       ├── stress/config       GET     valores por defecto y límites de los parámetros
+│       ├── stress/[mecanismo]  POST    iniciar   |  DELETE  detener
+│       ├── stress/todos        POST    iniciar los 4  |  DELETE  detener todo
+│       ├── stress/reset        POST    reiniciar datos
+│       ├── sistema             GET     CPU% y RAM% (proxy al /stats del monitor)
+│       └── ping                GET     objetivo opcional del HTTP Flood sobre Next.js
+├── lib/stress/                 (motor de estrés, Persona A)
+└── scripts/run-stress.ts       (el mismo motor desde la terminal)
+```
+
+### 3. Instalación y ejecución
+
+Requisitos: Docker y Docker Compose, y el archivo `.env` creado a partir de `.env.example` (`cp .env.example .env`).
+
+```bash
+git clone https://github.com/andresdperea16-source/Sistemas-Operativos-Docker.git
+cd Sistemas-Operativos-Docker
+cp .env.example .env
+docker compose up -d --build
+```
+
+Para reconstruir solo la app después de un cambio:
+
+```bash
+docker compose up -d --build stress-app
+docker logs -f stress-app
+```
+
+En el primer arranque la app crea las tablas de prueba (100 mil clientes, 1 millón de pedidos) y tarda unos segundos. En el log aparece `[stress] tablas listas: clientes=100000 pedidos=1000000 locks=10`. Cuando salga ese mensaje se puede abrir el dashboard en **http://localhost:3000**.
+
+Variables opcionales en `.env`:
+
+| Variable | Para qué | Por defecto |
+|---|---|---|
+| `STRESS_APP_PORT` | Puerto del dashboard en el anfitrión (usar 3001 si el 3000 está ocupado) | `3000` |
+| `STRESS_MAX_CONEXIONES` | Tope de conexiones por mecanismo | `80` |
+| `STRESS_ROWS_CLIENTES` / `STRESS_ROWS_PEDIDOS` | Tamaño de las tablas grandes | `100000` / `1000000` |
+
+Verificación rápida:
+
+```bash
+docker ps --format 'table {{.Names}}\t{{.Status}}\t{{.Ports}}'
+curl http://localhost:3000/api/sistema        # CPU y RAM desde el monitor
+curl http://localhost:3000/api/stress/estado  # conexiones activas y estado de los mecanismos
+```
+
+**Sin Docker (desarrollo):** `cd stress-engine && npm install && DB_HOST=localhost npm run dev`. El monitor no publica puertos, así que en ese modo CPU% y RAM% aparecen como "monitor no disponible" salvo que se defina `MONITOR_URL`.
+
+### 4. Cambios en el compose
+
+Antes de editarlo hice una copia: `docker-compose.yml.bak`. Solo se agregó el bloque `stress-app` (red `red_entorno`, `env_file: .env`, dependencia de `postgres` con healthcheck); los demás servicios quedaron igual. Para ver la diferencia:
+
+```bash
+diff docker-compose.yml.bak docker-compose.yml
+```
+
+### 5. Problemas que pueden aparecer
+
+- **El dashboard dice "PostgreSQL no respondió":** durante un flood fuerte se pueden agotar las 100 conexiones de PostgreSQL. Es parte del experimento; se recupera al detener la carga.
+- **CPU% y RAM% en "–":** el monitor no está arriba. Revisar con `docker logs monitor`.
+- **`port is already allocated` en el 3000:** definir `STRESS_APP_PORT=3001` en `.env` y repetir `docker compose up -d`.
+- **El HTTP Flood no genera carga visible:** probar con el objetivo `http://127.0.0.1:3000/api/ping`, que consume CPU en el propio Next.js, o aumentar las peticiones paralelas por conexión.
