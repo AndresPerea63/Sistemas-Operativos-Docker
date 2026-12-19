@@ -86,6 +86,28 @@ services:
       - red_entorno
     restart: unless-stopped
 
+  # Persona B: app Next.js 14 con el dashboard y el motor de estrés.
+  # Dashboard: http://localhost:3000  (cambiar con STRESS_APP_PORT en .env)
+  stress-app:
+    build: ./stress-engine
+    container_name: stress-app
+    env_file: .env
+    environment:
+      DB_HOST: postgres
+      DB_PORT: "5432"
+      MONITOR_URL: http://monitor:8000/stats
+      STRESS_HTTP_TARGET: http://api:3000/integrantes
+    ports:
+      - "${STRESS_APP_PORT:-3000}:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      monitor:
+        condition: service_started
+    networks:
+      - red_entorno
+    restart: unless-stopped
+
 networks:
   red_entorno:
     driver: bridge
