@@ -1,0 +1,2 @@
+[02:12:34] Inicio 'notebook' (300s)
+[02:18:09] Fin 'notebook'. Archivos en evidencias/notebook

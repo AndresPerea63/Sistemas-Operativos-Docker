@@ -1,0 +1,2 @@
+[02:26:48] Inicio 'simultaneo_opt' (300s)
+[02:32:25] Fin 'simultaneo_opt'. Archivos en evidencias/simultaneo_opt

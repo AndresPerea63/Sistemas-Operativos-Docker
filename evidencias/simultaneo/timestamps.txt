@@ -1,0 +1,2 @@
+[02:19:39] Inicio 'simultaneo' (300s)
+[02:25:17] Fin 'simultaneo'. Archivos en evidencias/simultaneo

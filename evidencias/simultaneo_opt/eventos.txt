@@ -1,0 +1,6 @@
+jupyter
+NanoCpus=1000000000 Memory=0
+02:26:53 INICIO http-flood {"conexiones":50,"duracion":280}
+02:26:53 INICIO query-flood {"conexiones":20,"duracion":280}
+02:27:03 INICIO notebook
+02:32:25 FIN simultaneo_opt

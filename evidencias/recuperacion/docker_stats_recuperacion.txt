@@ -1,0 +1,540 @@
+== 02:33:56
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.95%     34.87MiB / 11.68GiB   0.29%     287MB / 153MB     23MB / 0B
+postgres     0.01%     192.1MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.59MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      27.69%    358.4MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.4MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:33:58
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.73%     35.5MiB / 11.68GiB    0.30%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192MiB / 11.68GiB     1.60%     52MB / 203MB      144MB / 578kB
+monitor      0.04%     42.59MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.2MiB / 11.68GiB   2.99%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.05%     284.4MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:00
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.74%     35.04MiB / 11.68GiB   0.29%     287MB / 153MB     23MB / 0B
+postgres     8.26%     192.4MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.4MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.6MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:02
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.83%     34.61MiB / 11.68GiB   0.29%     287MB / 153MB     23MB / 0B
+postgres     0.01%     192.2MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      24.86%    358.8MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.48%     285.1MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:04
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   1.07%     35.33MiB / 11.68GiB   0.30%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.6MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.05%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     358.5MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.6MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:06
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.73%     35.18MiB / 11.68GiB   0.29%     287MB / 153MB     23MB / 0B
+postgres     0.01%     192.4MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.06%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      15.14%    358.6MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.6MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:08
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.80%     34.79MiB / 11.68GiB   0.29%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.4MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.5MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.04%     284.6MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:10
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   1.16%     35.62MiB / 11.68GiB   0.30%     287MB / 153MB     23MB / 0B
+postgres     7.84%     192.8MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.6MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.4MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:12
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.48%     36.47MiB / 11.68GiB   0.30%     287MB / 153MB     23MB / 0B
+postgres     0.01%     192.6MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      25.42%    358.7MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.4MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:14
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.73%     35.65MiB / 11.68GiB   0.30%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.8MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.4MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.06%     284.4MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:16
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.93%     35.01MiB / 11.68GiB   0.29%     287MB / 153MB     23MB / 0B
+postgres     0.01%     193MiB / 11.68GiB     1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.04%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.4MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:18
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.89%     35.16MiB / 11.68GiB   0.29%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.9MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.04%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      22.91%    377MiB / 11.68GiB     3.15%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:20
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.58%     36.09MiB / 11.68GiB   0.30%     287MB / 153MB     23MB / 0B
+postgres     7.63%     193MiB / 11.68GiB     1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.02%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     358.4MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:22
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   1.05%     35.87MiB / 11.68GiB   0.30%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.9MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.02%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      22.60%    359.1MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.04%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:24
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.76%     36.78MiB / 11.68GiB   0.31%     287MB / 153MB     23MB / 0B
+postgres     0.00%     193.1MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.8MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:27
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.83%     36.34MiB / 11.68GiB   0.30%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.4MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     359.1MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:29
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.68%     35.48MiB / 11.68GiB   0.30%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.3MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      23.47%    359.1MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.15%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:31
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.52%     36.02MiB / 11.68GiB   0.30%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.3MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.9MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:33
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   6.58%     36.13MiB / 11.68GiB   0.30%     287MB / 153MB     23MB / 0B
+postgres     6.10%     195.3MiB / 11.68GiB   1.63%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     358.2MiB / 11.68GiB   2.99%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.05%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:35
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.96%     35.72MiB / 11.68GiB   0.30%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.4MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.04%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      18.48%    384.2MiB / 11.68GiB   3.21%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.05%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:37
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.83%     36.38MiB / 11.68GiB   0.30%     287MB / 153MB     23MB / 0B
+postgres     7.75%     192.4MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.05%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.4MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.07%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:39
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.54%     37.55MiB / 11.68GiB   0.31%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.1MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.04%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      27.61%    358.5MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.04%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:41
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.72%     36.82MiB / 11.68GiB   0.31%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192MiB / 11.68GiB     1.60%     52MB / 203MB      144MB / 578kB
+monitor      0.04%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.5MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.01%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:43
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.83%     36.19MiB / 11.68GiB   0.30%     287MB / 153MB     23MB / 0B
+postgres     8.01%     192.9MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.3MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.6MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:45
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.79%     36.05MiB / 11.68GiB   0.30%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.6MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      24.86%    358.7MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.4MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:47
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.74%     35.79MiB / 11.68GiB   0.30%     287MB / 153MB     23MB / 0B
+postgres     7.83%     192.6MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.06%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     358.4MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.4MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:49
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.86%     36.52MiB / 11.68GiB   0.31%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.5MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.8MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.04%     284.4MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:51
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.67%     36.97MiB / 11.68GiB   0.31%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.2MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.02%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      11.77%    370.9MiB / 11.68GiB   3.10%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.4MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:53
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.75%     36.8MiB / 11.68GiB    0.31%     287MB / 153MB     23MB / 0B
+postgres     9.79%     192.9MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.06%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     358.7MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.05%     284.4MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:55
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.92%     36.33MiB / 11.68GiB   0.30%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.6MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      25.22%    358.9MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:57
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.59%     37.52MiB / 11.68GiB   0.31%     287MB / 153MB     23MB / 0B
+postgres     8.42%     193MiB / 11.68GiB     1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.7MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:34:59
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.76%     37.28MiB / 11.68GiB   0.31%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.5MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.04%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.9MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.19%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:01
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.76%     36.96MiB / 11.68GiB   0.31%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.5MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      24.23%    358.6MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:03
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   6.53%     37.78MiB / 11.68GiB   0.32%     287MB / 153MB     23MB / 0B
+postgres     7.78%     192.5MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.1MiB / 11.68GiB   2.99%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.05%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:05
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.51%     38.4MiB / 11.68GiB    0.32%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.4MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.05%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      1.56%     358.8MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.4MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:07
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.89%     37.67MiB / 11.68GiB   0.31%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.4MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      3.34%     362.7MiB / 11.68GiB   3.03%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.4MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:09
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.70%     37.41MiB / 11.68GiB   0.31%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.5MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     358.7MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.04%     284.4MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:11
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.99%     37.2MiB / 11.68GiB    0.31%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.5MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.02%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      24.12%    359.3MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.06%     284.4MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.01%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:13
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.73%     36.97MiB / 11.68GiB   0.31%     287MB / 153MB     23MB / 0B
+postgres     15.72%    193.1MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     359MiB / 11.68GiB     3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.4MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:15
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.50%     37.97MiB / 11.68GiB   0.32%     287MB / 153MB     23MB / 0B
+postgres     0.00%     193.1MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     359.2MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.04%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:17
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.92%     38.1MiB / 11.68GiB    0.32%     287MB / 153MB     23MB / 0B
+postgres     0.01%     193.1MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      24.10%    359.5MiB / 11.68GiB   3.01%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:19
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.77%     38.38MiB / 11.68GiB   0.32%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.4MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.04%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     359.1MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.04%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:22
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.69%     37.69MiB / 11.68GiB   0.32%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.4MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      14.06%    358.7MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.04%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:24
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.63%     38.48MiB / 11.68GiB   0.32%     287MB / 153MB     23MB / 0B
+postgres     16.10%    192.9MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.04%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.6MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.06%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:26
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.81%     38.51MiB / 11.68GiB   0.32%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.9MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.04%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.00%     358.7MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.06%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:28
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.78%     38.41MiB / 11.68GiB   0.32%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.9MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      24.69%    359.5MiB / 11.68GiB   3.01%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.04%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:30
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.90%     38.16MiB / 11.68GiB   0.32%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.8MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.04%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     359MiB / 11.68GiB     3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.04%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:32
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.68%     38.89MiB / 11.68GiB   0.33%     287MB / 153MB     23MB / 0B
+postgres     0.01%     192.6MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.05%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     359.1MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.04%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:34
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.66%     39MiB / 11.68GiB      0.33%     287MB / 153MB     23MB / 0B
+postgres     15.41%    192.5MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      24.87%    359.6MiB / 11.68GiB   3.01%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:36
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.81%     38.66MiB / 11.68GiB   0.32%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.5MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.04%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     359.3MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.04%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:38
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.83%     38.41MiB / 11.68GiB   0.32%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.5MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.04%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      20.84%    359.1MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.04%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:40
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.78%     38.23MiB / 11.68GiB   0.32%     287MB / 153MB     23MB / 0B
+postgres     3.44%     193MiB / 11.68GiB     1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.04%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     358.8MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.05%     284.2MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:42
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.48%     38.91MiB / 11.68GiB   0.33%     287MB / 153MB     23MB / 0B
+postgres     0.55%     192.7MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.02%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     358.9MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.09%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:44
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   1.20%     38.84MiB / 11.68GiB   0.32%     287MB / 153MB     23MB / 0B
+postgres     11.10%    193MiB / 11.68GiB     1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.05%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      24.78%    358.9MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.04%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:46
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   1.52%     40.09MiB / 11.68GiB   0.34%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.8MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     358.5MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.06%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:48
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   6.15%     38.61MiB / 11.68GiB   0.32%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.6MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.05%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     359.3MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.05%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:50
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.65%     39.04MiB / 11.68GiB   0.33%     287MB / 153MB     23MB / 0B
+postgres     7.73%     192.8MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      21.04%    386.6MiB / 11.68GiB   3.23%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:52
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.73%     39.25MiB / 11.68GiB   0.33%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.8MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.04%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     359.1MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:54
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   1.12%     39.18MiB / 11.68GiB   0.33%     287MB / 153MB     23MB / 0B
+postgres     9.38%     193.1MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.03%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      25.20%    358.6MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.03%     284.7MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB
+== 02:35:56
+NAME         CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O
+stress-app   0.01%     39.18MiB / 11.68GiB   0.33%     287MB / 153MB     23MB / 0B
+postgres     0.00%     192.8MiB / 11.68GiB   1.61%     52MB / 203MB      144MB / 578kB
+monitor      0.05%     42.58MiB / 11.68GiB   0.36%     4.45kB / 4.02kB   30.6MB / 0B
+jupyter      0.01%     358.5MiB / 11.68GiB   3.00%     39.7kB / 22.5kB   541MB / 213kB
+pgadmin      0.04%     284.4MiB / 11.68GiB   2.38%     2.52kB / 126B     147MB / 8.19kB
+api          0.00%     20.16MiB / 11.68GiB   0.17%     349MB / 331MB     81.6MB / 0B
+nginx        0.00%     11.75MiB / 11.68GiB   0.10%     7.59kB / 5.76kB   10MB / 4.1kB

@@ -1,0 +1,2400 @@
+== 02:12:34
+top - 02:12:34 up 54 min,  1 user,  load average: 1.40, 3.71, 7.63
+Tasks:  94 total,   2 running,  92 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.9 us, 14.7 sy,  0.0 ni, 69.9 id,  2.1 wa,  0.0 hi,  1.4 si,  0.0 st 
+MiB Mem :  11962.8 total,   9042.3 free,   1231.8 used,   1905.2 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10731.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3425 andres    20   0 2036172  31124  21268 S  33.3   0.3   0:00.14 docker
+   3426 andres    20   0 2101524  31484  21528 S  33.3   0.3   0:00.14 docker
+   3448 root      20   0 1860948  12040   9008 S  25.0   0.1   0:00.03 runc
+    221 root      20   0 2492684  57732  36316 S   8.3   0.5   0:03.54 contain+
+    799 root      20   0   10.7g  71880  48572 S   8.3   0.6   0:01.67 next-se+
+   3460 root      20   0 1640684  11084   7404 R   8.3   0.1   0:00.01 runc:[2+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.38 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+== 02:12:36
+top - 02:12:36 up 54 min,  1 user,  load average: 1.40, 3.71, 7.63
+Tasks:  92 total,   1 running,  91 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   9047.4 free,   1225.1 used,   1907.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10737.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.38 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.38 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+    146 root      20   0    2888   2080   1948 S   0.0   0.0   0:00.07 chronyd+
+== 02:12:38
+top - 02:12:39 up 54 min,  1 user,  load average: 1.29, 3.64, 7.59
+Tasks:  89 total,   1 running,  88 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.6 us,  4.7 sy,  0.0 ni, 93.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   9038.4 free,   1234.1 used,   1907.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10728.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3538 andres    20   0 1888452  31864  21940 S  27.3   0.3   0:00.03 docker
+      1 root      20   0   24376  15744  11692 S   9.1   0.1   0:01.39 systemd
+   3535 andres    20   0    8740   6096   4028 R   9.1   0.0   0:00.01 top
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.38 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:12:41
+top - 02:12:41 up 54 min,  1 user,  load average: 1.29, 3.64, 7.59
+Tasks:  89 total,   1 running,  88 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.0 us,  8.2 sy,  0.0 ni, 80.6 id,  0.0 wa,  0.0 hi,  2.2 si,  0.0 st 
+MiB Mem :  11962.8 total,   9022.5 free,   1250.0 used,   1907.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10712.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    221 root      20   0 2492684  65448  36380 S  18.2   0.5   0:04.12 contain+
+    317 root      20   0 3435156 114932  71372 S  18.2   0.9   0:04.61 dockerd
+      1 root      20   0   24376  15744  11692 S   9.1   0.1   0:01.40 systemd
+   3604 andres    20   0 2109900  34104  23520 S   9.1   0.3   0:00.04 docker
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.38 systemd+
+== 02:12:43
+top - 02:12:43 up 54 min,  1 user,  load average: 1.18, 3.58, 7.55
+Tasks:  89 total,   1 running,  88 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   9036.6 free,   1236.0 used,   1907.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10726.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3637 andres    20   0    8740   6068   4000 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.39 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:12:45
+top - 02:12:45 up 54 min,  1 user,  load average: 1.18, 3.58, 7.55
+Tasks:  93 total,   2 running,  91 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.8 us,  1.6 sy,  0.0 ni, 90.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8947.1 free,   1325.4 used,   1907.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10637.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3692 andres    20   0   88308  69200  21040 R  90.9   0.6   0:01.18 jupyter+
+   3763 andres    20   0    8740   6060   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.39 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:12:47
+top - 02:12:47 up 54 min,  1 user,  load average: 1.18, 3.58, 7.55
+Tasks:  94 total,   2 running,  92 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.9 us,  3.0 sy,  0.0 ni, 90.4 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   8935.2 free,   1337.4 used,   1907.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10625.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0   47696  36396  13144 R  72.7   0.3   0:00.17 ipython
+   3804 andres    20   0    8740   6100   4032 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.39 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:12:49
+top - 02:12:50 up 54 min,  1 user,  load average: 1.33, 3.57, 7.52
+Tasks:  94 total,   2 running,  92 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.7 us,  3.9 sy,  0.0 ni, 91.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8855.7 free,   1416.8 used,   1907.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10546.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0  638488 146476  61760 R 110.0   1.2   0:00.98 ipython
+    317 root      20   0 3435156 116088  71500 S  20.0   0.9   0:05.17 dockerd
+    221 root      20   0 2492684  66560  36380 S  10.0   0.5   0:04.59 contain+
+    616 root      20   0 1268560  12072   7624 S  10.0   0.1   0:00.18 contain+
+    618 root      20   0 1268048  12016   7688 S  10.0   0.1   0:00.16 contain+
+    777 root      20   0 1333912  12984   7832 S  10.0   0.1   0:00.74 contain+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+== 02:12:52
+top - 02:12:52 up 54 min,  1 user,  load average: 1.33, 3.57, 7.52
+Tasks:  94 total,   2 running,  92 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.2 us,  3.1 sy,  0.0 ni, 90.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8772.2 free,   1500.3 used,   1907.1 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10462.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 1249940 266244  86336 R  90.9   2.2   0:02.81 ipython
+   3944 andres    20   0    8740   6088   4020 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.39 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:12:54
+top - 02:12:54 up 54 min,  1 user,  load average: 1.38, 3.55, 7.49
+Tasks:  96 total,   3 running,  93 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.1 us,  4.7 sy,  0.0 ni, 90.6 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st 
+MiB Mem :  11962.8 total,   8076.2 free,   2196.3 used,   1907.1 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   9766.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 2339260   1.0g  94588 R 100.0   8.5   0:05.02 ipython
+   3963 andres    20   0 2036952  34468  23828 S  20.0   0.3   0:00.06 docker
+    221 root      20   0 2492684  64952  36444 S  10.0   0.5   0:04.80 contain+
+   3977 root      20   0 1860948  11836   8944 S  10.0   0.1   0:00.01 runc
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:12:56
+top - 02:12:56 up 54 min,  1 user,  load average: 1.38, 3.55, 7.49
+Tasks:  94 total,   2 running,  92 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.4 us,  3.1 sy,  0.0 ni, 89.9 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st 
+MiB Mem :  11962.8 total,   7624.8 free,   2647.6 used,   1907.2 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   9315.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 2474620   1.4g  96800 R 100.0  12.1   0:06.93 ipython
+    799 root      20   0   10.7g  72820  48572 S  10.0   0.6   0:01.81 next-se+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.39 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:12:58
+top - 02:12:59 up 54 min,  1 user,  load average: 1.43, 3.52, 7.46
+Tasks:  97 total,   5 running,  92 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.0 us,  3.1 sy,  0.0 ni, 89.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   7316.4 free,   2955.9 used,   2050.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   9006.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 3382172   1.5g 142204 R  90.9  13.2   0:07.33 ipython
+   4077 andres    20   0 2639768   1.4g  21288 R  27.3  11.8   0:00.84 pt_data+
+   4079 andres    20   0 2639780   1.4g  21224 R  27.3  11.9   0:00.84 pt_data+
+   4106 andres    20   0   44648  32092  14068 R  18.2   0.3   0:00.21 python3
+   4118 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+== 02:13:01
+top - 02:13:01 up 54 min,  1 user,  load average: 1.43, 3.52, 7.46
+Tasks:  96 total,   4 running,  92 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.1 us,  5.5 sy,  0.0 ni, 91.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   6712.9 free,   3559.4 used,   2050.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   8403.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 3773056   2.1g 180320 R  70.0  17.6   0:08.83 ipython
+   4077 andres    20   0 2639768   1.5g  21288 R  10.0  12.5   0:01.15 pt_data+
+   4079 andres    20   0 2639780   1.5g  21224 R  10.0  12.6   0:01.13 pt_data+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.39 systemd+
+== 02:13:03
+top - 02:13:03 up 54 min,  1 user,  load average: 1.40, 3.48, 7.43
+Tasks:  99 total,   5 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.7 us,  3.1 sy,  0.0 ni, 87.4 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   6280.5 free,   3991.6 used,   2194.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   7971.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 3969140   2.4g 180320 R  70.0  20.1   0:10.32 ipython
+   4217 andres    20   0 2036172  31536  21496 S  40.0   0.3   0:00.04 docker
+   4240 root      20   0    1648    956    892 S  30.0   0.0   0:00.03 sh
+    614 root      20   0 1268304  12644   7640 S  10.0   0.1   0:00.34 contain+
+   4077 andres    20   0 2639768   1.4g  21288 R  10.0  11.7   0:01.47 pt_data+
+   4204 andres    20   0   21940  14928   7112 R  10.0   0.1   0:00.11 python3
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+== 02:13:05
+top - 02:13:05 up 54 min,  1 user,  load average: 1.40, 3.48, 7.43
+Tasks:  96 total,   3 running,  93 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.4 us,  9.8 sy,  0.0 ni, 77.2 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st 
+MiB Mem :  11962.8 total,   6300.8 free,   3971.2 used,   2194.2 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   7991.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 3872824   2.3g 180320 R  63.6  19.5   0:12.07 ipython
+    232 _chrony   20   0   20424   6412   5636 S  18.2   0.1   0:00.08 chronyd
+   4077 andres    20   0 2639768   1.5g  21288 R  18.2  12.6   0:01.87 pt_data+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.39 systemd+
+== 02:13:07
+top - 02:13:08 up 54 min,  1 user,  load average: 1.40, 3.48, 7.43
+Tasks:  98 total,   3 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.4 us,  3.8 sy,  0.0 ni, 89.2 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   6387.9 free,   3884.1 used,   2265.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   8078.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 3743304   2.2g 187176 R  45.5  19.1   0:13.79 ipython
+   4356 andres    20   0   23452  16076   8196 R  36.4   0.1   0:00.04 jupyter
+   4354 andres    20   0    8740   6072   4000 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.39 systemd+
+== 02:13:10
+top - 02:13:10 up 54 min,  1 user,  load average: 1.37, 3.44, 7.39
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.0 us,  0.8 sy,  0.0 ni, 92.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   5143.0 free,   5128.9 used,   2265.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   6833.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 5678776   3.4g 189608 R  90.9  29.2   0:15.95 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.39 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:13:12
+top - 02:13:12 up 54 min,  1 user,  load average: 1.37, 3.44, 7.39
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.6 us,  6.2 sy,  0.0 ni, 88.5 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   4877.7 free,   5394.2 used,   2265.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   6568.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 5379880   3.8g 189812 R  90.9  32.1   0:17.98 ipython
+   4391 andres    20   0   35048  22864  10556 R  18.2   0.2   0:00.19 python3
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.39 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:13:14
+top - 02:13:14 up 54 min,  1 user,  load average: 1.26, 3.38, 7.35
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  3.1 sy,  0.0 ni, 88.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   5232.6 free,   5039.4 used,   2265.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   6923.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 5088128   3.4g 190004 R  90.9  29.5   0:20.20 ipython
+    317 root      20   0 3435156 117280  71500 S  18.2   1.0   0:06.54 dockerd
+    697 root      20   0 1268816  12496   7704 S   9.1   0.1   0:00.53 contain+
+    752 root      20   0 1268304  12140   7704 S   9.1   0.1   0:00.21 contain+
+    777 root      20   0 1333912  12964   7832 S   9.1   0.1   0:00.84 contain+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+== 02:13:16
+top - 02:13:16 up 55 min,  1 user,  load average: 1.26, 3.38, 7.35
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.6 us,  6.3 sy,  0.0 ni, 79.5 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st 
+MiB Mem :  11962.8 total,   5039.4 free,   5232.5 used,   2265.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   6730.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 5481056   3.6g 190196 R  72.7  31.1   0:22.20 ipython
+   4510 andres    20   0   40448  27640  12920 R  18.2   0.2   0:00.19 python3
+   4527 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.39 systemd+
+== 02:13:18
+top - 02:13:19 up 55 min,  1 user,  load average: 1.16, 3.33, 7.31
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.1 us,  3.5 sy,  0.0 ni, 88.7 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   4392.5 free,   5879.5 used,   2265.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   6083.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 5871684   4.2g 190196 R 100.0  36.3   0:24.28 ipython
+    799 root      20   0   10.7g  72672  48572 S  18.2   0.6   0:01.93 next-se+
+   3412 andres    20   0    4948   2572   2260 S   9.1   0.0   0:00.04 bash
+   4592 andres    20   0    8740   6060   3988 R   9.1   0.0   0:00.02 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.40 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:13:21
+top - 02:13:21 up 55 min,  1 user,  load average: 1.16, 3.33, 7.31
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.9 us,  2.1 sy,  0.0 ni, 90.3 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   4552.0 free,   5719.9 used,   2265.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   6242.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 5678440   4.1g 190196 R  83.3  34.9   0:26.39 ipython
+   4624 andres    20   0   20556  13600   7160 R  16.7   0.1   0:00.13 python3
+      1 root      20   0   24376  15744  11692 S   8.3   0.1   0:01.41 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.39 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:13:23
+top - 02:13:23 up 55 min,  1 user,  load average: 1.06, 3.27, 7.27
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.9 us,  0.8 sy,  0.0 ni, 91.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   5327.9 free,   4944.0 used,   2265.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   7018.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 4898204   3.3g 190196 R  90.0  28.5   0:28.51 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.41 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.39 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:13:25
+top - 02:13:25 up 55 min,  1 user,  load average: 1.06, 3.27, 7.27
+Tasks:  97 total,   4 running,  93 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.3 us,  7.0 sy,  0.0 ni, 90.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   4274.4 free,   5997.5 used,   2265.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   5965.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6215764   4.4g 190452 R  72.7  37.3   0:30.66 ipython
+    697 root      20   0 1268816  12632   7704 S   9.1   0.1   0:00.59 contain+
+    752 root      20   0 1268304  12540   7704 S   9.1   0.1   0:00.24 contain+
+    777 root      20   0 1333912  13324   7832 S   9.1   0.1   0:00.89 contain+
+   4741 andres    20   0    8740   6016   3948 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.41 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+== 02:13:27
+top - 02:13:28 up 55 min,  1 user,  load average: 1.06, 3.27, 7.27
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.6 us, 10.8 sy,  0.0 ni, 81.5 id,  0.0 wa,  0.0 hi,  3.1 si,  0.0 st 
+MiB Mem :  11962.8 total,   3821.2 free,   6450.6 used,   2265.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   5512.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7397728   4.9g 192084 R  90.9  41.6   0:32.79 ipython
+    221 root      20   0 2492684  68108  36508 S  36.4   0.6   0:06.67 contain+
+    317 root      20   0 3435156 118316  71564 S  36.4   1.0   0:07.50 dockerd
+   4794 andres    20   0 2035912  33468  23392 S   9.1   0.3   0:00.05 docker
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.41 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:13:30
+top - 02:13:30 up 55 min,  1 user,  load average: 0.98, 3.21, 7.23
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.9 us,  9.4 sy,  0.0 ni, 81.9 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   3057.4 free,   7214.4 used,   2266.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4748.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7397728   5.6g 192084 R  72.7  47.8   0:34.85 ipython
+   4822 andres    20   0   23384  15972   7196 R  18.2   0.1   0:00.12 python3
+   4841 andres    20   0    8740   6040   3972 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.41 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.39 systemd+
+== 02:13:32
+top - 02:13:32 up 55 min,  1 user,  load average: 0.98, 3.21, 7.23
+Tasks:  97 total,   4 running,  93 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.2 us, 10.2 sy,  0.0 ni, 85.4 id,  0.0 wa,  0.0 hi,  2.2 si,  0.0 st 
+MiB Mem :  11962.8 total,   2184.1 free,   8087.8 used,   2266.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3875.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 8446308   6.4g 192084 R  90.9  55.1   0:37.08 ipython
+    317 root      20   0 3435156 118096  71564 S  18.2   1.0   0:07.79 dockerd
+   4864 andres    20   0 2036440  33452  23172 S  18.2   0.3   0:00.05 docker
+    221 root      20   0 2492684  65140  36508 S   9.1   0.5   0:06.91 contain+
+   4861 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.41 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+== 02:13:34
+top - 02:13:34 up 55 min,  1 user,  load average: 0.90, 3.16, 7.19
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.7 us,  3.9 sy,  0.0 ni, 91.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2784.7 free,   7487.1 used,   2266.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4475.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7397728   5.7g 192084 R  81.8  48.9   0:39.13 ipython
+   4931 andres    20   0   22212  15464   7248 R  18.2   0.1   0:00.14 python3
+   4950 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.41 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.39 systemd+
+== 02:13:36
+top - 02:13:37 up 55 min,  1 user,  load average: 0.90, 3.16, 7.19
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.7 us,  3.9 sy,  0.0 ni, 91.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2598.8 free,   7673.0 used,   2266.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4289.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7397728   5.7g 192084 R 100.0  48.9   0:41.25 ipython
+   4989 andres    20   0    8740   6056   3988 R  10.0   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.41 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   42208  17008  15724 S   0.0   0.1   0:00.39 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:13:39
+top - 02:13:39 up 55 min,  1 user,  load average: 1.23, 3.19, 7.18
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.7 us,  6.6 sy,  0.0 ni, 81.0 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   2428.0 free,   7843.8 used,   2266.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4118.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7397728   5.7g 192084 R  90.9  48.9   0:43.38 ipython
+   5050 andres    20   0   24016  17220   7424 R  27.3   0.1   0:00.16 python3
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.41 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17016  15724 S   0.0   0.1   0:00.39 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:13:41
+top - 02:13:41 up 55 min,  1 user,  load average: 1.23, 3.19, 7.18
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.9 us,  1.6 sy,  0.0 ni, 93.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2253.4 free,   8018.4 used,   2266.1 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3944.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7397728   5.7g 192084 R  80.0  48.9   0:45.52 ipython
+    985 root      20   0 1747360   5724   4328 S  10.0   0.0   0:00.01 docker-+
+   1006 root      20   0 1747360   5520   4148 S  10.0   0.0   0:00.01 docker-+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.41 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17016  15724 S   0.0   0.1   0:00.39 systemd+
+== 02:13:43
+top - 02:13:43 up 55 min,  1 user,  load average: 1.21, 3.16, 7.15
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.4 us,  5.4 sy,  0.0 ni, 88.4 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2070.7 free,   8201.1 used,   2266.1 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3761.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7397728   5.7g 192084 R  81.8  48.9   0:47.58 ipython
+   5115 andres    20   0   20556  13680   7184 R   9.1   0.1   0:00.12 python3
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.41 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17016  15724 S   0.0   0.1   0:00.40 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:13:45
+top - 02:13:45 up 55 min,  1 user,  load average: 1.21, 3.16, 7.15
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.2 us,  2.3 sy,  0.0 ni, 90.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1942.8 free,   8328.9 used,   2266.2 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3633.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7397728   5.7g 192084 R  81.8  48.9   0:49.68 ipython
+   5197 andres    20   0    8740   6080   4012 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.41 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17016  15724 S   0.0   0.1   0:00.40 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:13:47
+top - 02:13:48 up 55 min,  1 user,  load average: 1.21, 3.16, 7.15
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.9 us,  3.1 sy,  0.0 ni, 92.2 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2835.6 free,   7436.1 used,   2266.2 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4526.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6480228   4.8g 192084 R  81.8  41.2   0:51.80 ipython
+   5224 andres    20   0   35732  25524  12616 R  18.2   0.2   0:00.16 python3
+   5234 andres    20   0    8740   6080   4012 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.41 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17016  15724 S   0.0   0.1   0:00.40 systemd+
+== 02:13:50
+top - 02:13:50 up 55 min,  1 user,  load average: 1.35, 3.15, 7.13
+Tasks:  96 total,   4 running,  92 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.5 us,  5.2 sy,  0.0 ni, 90.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   3887.0 free,   6384.8 used,   2194.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   5578.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 5552408   3.6g 138320 R  81.8  31.2   0:53.53 ipython
+   4079 andres    20   0 2639780   1.4g  21224 R  27.3  12.0   0:01.60 pt_data+
+   5316 andres    20   0 1664792  20904  15436 R  18.2   0.2   0:00.02 docker
+    221 root      20   0 2492684  70328  36508 S   9.1   0.6   0:07.81 contain+
+    317 root      20   0 3435156 118224  71756 S   9.1   1.0   0:08.77 dockerd
+    614 root      20   0 1268304  12496   7640 S   9.1   0.1   0:00.48 contain+
+    618 root      20   0 1268048  12200   7688 S   9.1   0.1   0:00.31 contain+
+    647 root      20   0 1268304  12200   7704 S   9.1   0.1   0:00.30 contain+
+== 02:13:52
+top - 02:13:52 up 55 min,  1 user,  load average: 1.35, 3.15, 7.13
+Tasks:  99 total,   5 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.7 us, 13.1 sy,  0.0 ni, 76.2 id,  0.8 wa,  0.0 hi,  2.3 si,  0.0 st 
+MiB Mem :  11962.8 total,   3342.1 free,   6920.6 used,   2203.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   5042.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   5362 andres    20   0   47032  35496  16972 R 100.0   0.3   0:00.32 pro
+   3802 andres    20   0 5943036   4.1g 192080 R  72.7  35.4   0:55.27 ipython
+    221 root      20   0 2492684  69572  36508 S  54.5   0.6   0:07.99 contain+
+    317 root      20   0 3435156 118616  71756 S  54.5   1.0   0:08.94 dockerd
+   4079 andres    20   0 2639780   1.5g  21224 R  18.2  12.7   0:01.94 pt_data+
+   5343 andres    20   0   20420  13080   7108 R   9.1   0.1   0:00.10 python3
+   5365 andres    20   0 2036160  34016  23748 S   9.1   0.3   0:00.07 docker
+   5366 andres    20   0    8740   6100   4032 R   9.1   0.0   0:00.01 top
+== 02:13:54
+top - 02:13:54 up 55 min,  1 user,  load average: 1.24, 3.10, 7.09
+Tasks:  96 total,   1 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.5 us,  8.6 sy,  0.0 ni, 85.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2994.9 free,   7211.2 used,   2332.2 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4751.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 5943036   4.4g 192080 S  81.8  37.6   0:57.09 ipython
+   5447 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.42 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:13:56
+top - 02:13:57 up 55 min,  1 user,  load average: 1.24, 3.10, 7.09
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.8 us,  5.4 sy,  0.0 ni, 90.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   3004.2 free,   7201.9 used,   2332.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4760.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 5943040   4.4g 192080 R  72.7  37.7   0:59.20 ipython
+   5488 andres    20   0   21768  14592   7176 R  18.2   0.1   0:00.10 python3
+   5508 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.42 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+== 02:13:59
+top - 02:13:59 up 55 min,  1 user,  load average: 1.14, 3.05, 7.05
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  9.4 sy,  0.0 ni, 90.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2759.2 free,   7446.9 used,   2332.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4515.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6959816   4.7g 192212 R 100.0  39.9   1:01.25 ipython
+      1 root      20   0   24376  15744  11692 S   9.1   0.1   0:01.43 systemd
+   5560 andres    20   0    8740   6060   3988 R   9.1   0.0   0:00.01 top
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:14:01
+top - 02:14:01 up 55 min,  1 user,  load average: 1.14, 3.05, 7.05
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.7 us,  3.9 sy,  0.0 ni, 91.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1858.1 free,   8348.0 used,   2332.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3614.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7844916   5.5g 192212 R 120.0  47.1   1:03.41 ipython
+   5591 andres    20   0   17480  10628   6780 R  20.0   0.1   0:00.09 python3
+   5598 andres    20   0    8740   6068   3996 R  10.0   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+== 02:14:03
+top - 02:14:03 up 55 min,  1 user,  load average: 1.05, 3.00, 7.01
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.7 us,  4.7 sy,  0.0 ni, 89.1 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st 
+MiB Mem :  11962.8 total,   1526.3 free,   8679.7 used,   2332.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3283.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7545764   5.8g 192212 R  90.9  49.9   1:05.56 ipython
+    221 root      20   0 2492684  65808  36508 S   9.1   0.5   0:08.58 contain+
+    317 root      20   0 3435156 118880  71756 S   9.1   1.0   0:09.57 dockerd
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+== 02:14:05
+top - 02:14:06 up 55 min,  1 user,  load average: 1.05, 3.00, 7.01
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.2 us,  3.1 sy,  0.0 ni, 86.3 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   1531.7 free,   8674.4 used,   2332.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3288.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7448420   5.8g 192212 R  90.0  49.9   1:07.66 ipython
+   5698 andres    20   0   17308  10552   6772 R  20.0   0.1   0:00.08 python3
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:14:08
+top - 02:14:08 up 55 min,  1 user,  load average: 1.05, 3.00, 7.01
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.4 us,  2.3 sy,  0.0 ni, 92.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1682.7 free,   8523.4 used,   2332.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3439.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 8623564   5.8g 192212 R 100.0  49.3   1:09.71 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:14:10
+top - 02:14:10 up 55 min,  1 user,  load average: 1.45, 3.05, 7.01
+Tasks:  98 total,   3 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.6 us,  3.8 sy,  0.0 ni, 90.0 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   1131.2 free,   9074.8 used,   2332.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2887.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 8033728   6.3g 192212 R  81.8  53.8   1:11.94 ipython
+   5809 root      20   0 1640428  10896   7500 R   9.1   0.1   0:00.04 runc:[2+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:14:12
+top - 02:14:12 up 55 min,  1 user,  load average: 1.45, 3.05, 7.01
+Tasks:  96 total,   1 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.5 us,  6.1 sy,  0.0 ni, 92.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1243.2 free,   8962.9 used,   2332.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2999.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7838416   6.2g 192212 S  90.9  53.1   1:13.85 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:14:14
+top - 02:14:14 up 55 min,  1 user,  load average: 1.73, 3.08, 6.99
+Tasks:  98 total,   3 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.5 us,  9.7 sy,  0.0 ni, 80.6 id,  0.0 wa,  0.0 hi,  3.2 si,  0.0 st 
+MiB Mem :  11962.8 total,   2100.1 free,   8106.0 used,   2332.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3856.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7057452   5.3g 192212 R  80.0  45.8   1:16.04 ipython
+   5908 andres    20   0 1814120  30344  20744 S  30.0   0.2   0:00.03 docker
+    221 root      20   0 2492684  67572  36572 S  10.0   0.6   0:09.14 contain+
+    697 root      20   0 1268816  12496   7704 S  10.0   0.1   0:00.83 contain+
+   5876 andres    20   0    8740   6056   3984 R  10.0   0.0   0:00.01 top
+   5880 root      20   0 1640428  10924   7504 R  10.0   0.1   0:00.01 runc:[2+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+== 02:14:16
+top - 02:14:17 up 56 min,  1 user,  load average: 1.73, 3.08, 6.99
+Tasks:  96 total,   3 running,  93 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.0 us,  7.8 sy,  0.0 ni, 75.2 id,  0.0 wa,  0.0 hi,  3.1 si,  0.0 st 
+MiB Mem :  11962.8 total,   2564.1 free,   7642.0 used,   2332.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4320.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6277052   4.7g 192212 R  90.9  40.4   1:18.13 ipython
+    221 root      20   0 2492684  67108  36636 S  18.2   0.5   0:09.35 contain+
+    317 root      20   0 3435156 119028  71820 S  18.2   1.0   0:10.38 dockerd
+    864 andres    20   0    2780   1628   1532 R   9.1   0.0   0:00.12 tini
+   5947 andres    20   0 2036168  33768  23396 S   9.1   0.3   0:00.05 docker
+   5957 andres    20   0    8740   6052   3980 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+== 02:14:19
+top - 02:14:19 up 56 min,  1 user,  load average: 2.08, 3.13, 6.99
+Tasks:  98 total,   4 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.2 us,  0.8 sy,  0.0 ni, 88.5 id,  1.5 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2591.8 free,   7614.3 used,   2332.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4348.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6277052   4.7g 192212 R 100.0  40.4   1:20.32 ipython
+   6008 root      20   0 1640940  11084   7356 R  18.2   0.1   0:00.03 runc:[2+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:14:21
+top - 02:14:21 up 56 min,  1 user,  load average: 2.08, 3.13, 6.99
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.7 us,  0.8 sy,  0.0 ni, 91.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2617.4 free,   7588.6 used,   2332.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4374.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6277052   4.7g 192212 R  90.9  40.4   1:22.19 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:14:23
+top - 02:14:23 up 56 min,  1 user,  load average: 2.39, 3.18, 6.98
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.8 us,  0.8 sy,  0.0 ni, 87.7 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2650.1 free,   7555.9 used,   2332.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4406.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6277052   4.7g 192212 R  81.8  40.4   1:24.43 ipython
+   6102 andres    20   0   10352   1744   1440 R  27.3   0.0   0:00.05 python3
+   6098 andres    20   0    8740   6064   3996 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+== 02:14:25
+top - 02:14:26 up 56 min,  1 user,  load average: 2.39, 3.18, 6.98
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.3 us,  0.8 sy,  0.0 ni, 91.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2681.3 free,   7524.8 used,   2332.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4438.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6277052   4.7g 192212 R  90.9  40.4   1:26.48 ipython
+    221 root      20   0 2492684  66004  36636 S   9.1   0.5   0:09.82 contain+
+    317 root      20   0 3435156 119176  71820 S   9.1   1.0   0:10.89 dockerd
+    616 root      20   0 1268560  12344   7624 S   9.1   0.1   0:00.42 contain+
+    647 root      20   0 1268304  12512   7704 S   9.1   0.1   0:00.39 contain+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+== 02:14:28
+top - 02:14:28 up 56 min,  1 user,  load average: 2.39, 3.18, 6.98
+Tasks:  97 total,   2 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.6 us,  2.3 sy,  0.0 ni, 88.5 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   2721.0 free,   7485.0 used,   2332.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4477.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6277052   4.7g 192212 S  54.5  40.4   1:28.56 ipython
+   6209 andres    20   0   21940  14988   7160 R  27.3   0.1   0:00.09 python3
+    799 root      20   0   10.7g  77228  48572 S  18.2   0.6   0:02.30 next-se+
+   1014 root      20   0 1747360   6268   4416 S   9.1   0.1   0:00.16 docker-+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:14:30
+top - 02:14:30 up 56 min,  1 user,  load average: 2.44, 3.17, 6.96
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.5 us,  8.9 sy,  0.0 ni, 88.9 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   2211.3 free,   7994.7 used,   2332.4 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3968.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7325632   5.2g 192212 R 100.0  44.8   1:30.48 ipython
+   6242 andres    20   0 1962448  31568  21568 S  45.5   0.3   0:00.05 docker
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:14:32
+top - 02:14:32 up 56 min,  1 user,  load average: 2.44, 3.17, 6.96
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.4 us,  4.8 sy,  0.0 ni, 92.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1826.8 free,   8379.2 used,   2332.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3583.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7325632   5.6g 192212 R  90.0  48.3   1:32.66 ipython
+   6298 andres    20   0   20260  12936   7128 R  10.0   0.1   0:00.08 python3
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:14:34
+top - 02:14:35 up 56 min,  1 user,  load average: 2.48, 3.17, 6.94
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.3 us,  6.9 sy,  0.0 ni, 90.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1077.4 free,   9128.6 used,   2332.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2834.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 8374212   6.4g 192212 R 110.0  55.0   1:34.72 ipython
+   6346 andres    20   0    8740   6056   3988 R  10.0   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:14:37
+top - 02:14:37 up 56 min,  1 user,  load average: 2.48, 3.17, 6.94
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.5 us,  1.5 sy,  0.0 ni, 88.3 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   1605.9 free,   8600.0 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3362.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7325632   5.7g 192212 R 145.5  48.9   1:36.87 ipython
+   6430 andres    20   0   20420  13596   7184 R  27.3   0.1   0:00.12 python3
+    777 root      20   0 1333912  13444   7832 S   9.1   0.1   0:01.21 contain+
+   6350 andres    20   0 2036184  34488  23840 S   9.1   0.3   0:00.06 docker
+   6437 andres    20   0    8740   6060   3988 R   9.1   0.0   0:00.02 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.43 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+== 02:14:39
+top - 02:14:39 up 56 min,  1 user,  load average: 2.37, 3.13, 6.91
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.9 us,  5.9 sy,  0.0 ni, 80.7 id,  0.0 wa,  0.0 hi,  4.4 si,  0.0 st 
+MiB Mem :  11962.8 total,   1615.1 free,   8590.8 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3371.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7325632   5.7g 192212 R 100.0  48.9   1:38.97 ipython
+    317 root      20   0 3435156 119440  71820 S  20.0   1.0   0:11.61 dockerd
+   6460 andres    20   0 1962444  33224  23380 S  20.0   0.3   0:00.05 docker
+      1 root      20   0   24376  15744  11692 S  10.0   0.1   0:01.44 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+== 02:14:41
+top - 02:14:41 up 56 min,  1 user,  load average: 2.37, 3.13, 6.91
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.1 us,  4.6 sy,  0.0 ni, 80.0 id,  0.0 wa,  0.0 hi,  2.3 si,  0.0 st 
+MiB Mem :  11962.8 total,   1629.5 free,   8576.5 used,   2332.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3386.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7325632   5.7g 192212 R  72.7  48.9   1:41.06 ipython
+   6495 andres    20   0   19076  12012   6912 R  27.3   0.1   0:00.09 python3
+   6537 andres    20   0    8740   6096   4028 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.44 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17316  16020 S   0.0   0.1   0:00.42 systemd+
+== 02:14:43
+top - 02:14:43 up 56 min,  1 user,  load average: 2.74, 3.20, 6.91
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  0.8 sy,  0.0 ni, 90.1 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1631.4 free,   8574.5 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3388.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7325632   5.7g 192212 R  90.9  48.9   1:43.13 ipython
+   6557 andres    20   0    8740   6112   4044 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.44 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.11 systemd+
+== 02:14:45
+top - 02:14:46 up 56 min,  1 user,  load average: 2.74, 3.20, 6.91
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.9 us,  3.1 sy,  0.0 ni, 84.7 id,  0.0 wa,  0.0 hi,  2.3 si,  0.0 st 
+MiB Mem :  11962.8 total,   1659.3 free,   8546.7 used,   2332.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3416.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7325632   5.7g 192212 R  90.9  48.9   1:45.34 ipython
+   6587 andres    20   0   17308  10372   6832 R  18.2   0.1   0:00.09 python3
+   6615 andres    20   0    8740   6088   4020 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.44 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+== 02:14:48
+top - 02:14:48 up 56 min,  1 user,  load average: 2.74, 3.20, 6.91
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  0.8 sy,  0.0 ni, 89.3 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   1687.1 free,   8518.9 used,   2332.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3443.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7325632   5.7g 192212 R 110.0  48.9   1:47.39 ipython
+    317 root      20   0 3435156 119492  71820 S  10.0   1.0   0:12.16 dockerd
+   6667 andres    20   0    8740   6056   3988 R  10.0   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.44 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+== 02:14:50
+top - 02:14:50 up 56 min,  1 user,  load average: 2.52, 3.15, 6.87
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.2 us,  2.3 sy,  0.0 ni, 87.7 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1738.3 free,   8467.7 used,   2332.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3495.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7325632   5.7g 192212 R  72.7  48.9   1:49.48 ipython
+    799 root      20   0   10.7g  77044  48572 S   9.1   0.6   0:02.42 next-se+
+   1014 root      20   0 1747360   6276   4416 S   9.1   0.1   0:00.20 docker-+
+   6717 andres    20   0   18920  12196   6968 R   9.1   0.1   0:00.09 python3
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.44 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:14:52
+top - 02:14:52 up 56 min,  1 user,  load average: 2.52, 3.15, 6.87
+Tasks:  96 total,   1 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.5 us,  0.8 sy,  0.0 ni, 87.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1747.4 free,   8458.6 used,   2332.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3504.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7325632   5.7g 192212 S 100.0  48.9   1:51.63 ipython
+   6780 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.44 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:14:54
+top - 02:14:55 up 56 min,  1 user,  load average: 2.32, 3.09, 6.83
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.5 us,  1.5 sy,  0.0 ni, 90.3 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   2759.7 free,   7446.3 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4516.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6277052   4.7g 192212 R  72.7  40.4   1:53.67 ipython
+   6808 andres    20   0   42012  29236  13612 R   9.1   0.2   0:00.17 python3
+   6818 andres    20   0    8740   6084   4016 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.44 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+== 02:14:57
+top - 02:14:57 up 56 min,  1 user,  load average: 2.32, 3.09, 6.83
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.4 us,  3.1 sy,  0.0 ni, 90.0 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   2726.2 free,   7479.8 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4483.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6408132   4.8g 192212 R  90.9  41.3   1:55.73 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.44 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:14:59
+top - 02:14:59 up 56 min,  1 user,  load average: 2.13, 3.04, 6.80
+Tasks:  98 total,   4 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  7.7 sy,  0.0 ni, 83.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   3868.9 free,   6337.1 used,   2261.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   5625.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 5626808   3.6g 134616 R  75.0  31.1   1:57.61 ipython
+   4077 andres    20   0 2639768   1.4g  21288 R   8.3  11.9   0:02.29 pt_data+
+   6926 andres    20   0   23236  15488   8088 R   8.3   0.1   0:00.04 jupyter
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.44 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+== 02:15:01
+top - 02:15:01 up 56 min,  1 user,  load average: 2.13, 3.04, 6.80
+Tasks:  96 total,   3 running,  93 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.3 us,  6.9 sy,  0.0 ni, 90.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   3447.6 free,   6758.4 used,   2260.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   5204.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6017436   4.1g 192208 R  81.8  35.1   1:59.39 ipython
+   6954 andres    20   0 2035932  31640  21400 S  36.4   0.3   0:00.04 docker
+    777 root      20   0 1333912  13432   7832 S  18.2   0.1   0:01.32 contain+
+    221 root      20   0 2492684  64544  36636 S   9.1   0.5   0:11.71 contain+
+    317 root      20   0 3435156 118776  71820 S   9.1   1.0   0:12.88 dockerd
+   4077 andres    20   0 2639768   1.5g  21288 R   9.1  12.5   0:02.62 pt_data+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.44 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+== 02:15:03
+top - 02:15:04 up 56 min,  1 user,  load average: 1.96, 2.99, 6.76
+Tasks:  97 total,   4 running,  93 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.2 us, 11.9 sy,  0.0 ni, 82.5 id,  0.0 wa,  0.0 hi,  2.4 si,  0.0 st 
+MiB Mem :  11962.8 total,   3218.4 free,   6987.7 used,   2260.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4975.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    221 root      20   0 2492684  66928  36636 S  90.9   0.5   0:11.95 contain+
+    317 root      20   0 3435156 118836  71820 S  90.9   1.0   0:13.14 dockerd
+   3802 andres    20   0 6017436   4.2g 192208 R  54.5  36.1   2:01.08 ipython
+   4077 andres    20   0 2713012   1.5g  21288 R   9.1  13.0   0:02.94 pt_data+
+   7010 andres    20   0   32832  21556   9880 R   9.1   0.2   0:00.17 python3
+   7020 andres    20   0 2249504  34544  23656 S   9.1   0.3   0:00.05 docker
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.44 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+== 02:15:06
+top - 02:15:06 up 56 min,  1 user,  load average: 1.96, 2.99, 6.76
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.7 us,  9.7 sy,  0.0 ni, 79.8 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   3048.8 free,   7157.2 used,   2332.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4805.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6017440   4.3g 192208 R 127.3  37.2   2:03.01 ipython
+    697 root      20   0 1268816  12828   7768 S   9.1   0.1   0:01.06 contain+
+   7072 andres    20   0    8740   6092   4024 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.44 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+== 02:15:08
+top - 02:15:08 up 56 min,  1 user,  load average: 1.80, 2.94, 6.72
+Tasks:  98 total,   3 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.4 us,  0.8 sy,  0.0 ni, 93.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   3114.9 free,   7091.1 used,   2332.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4871.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 5920096   4.3g 192208 R  45.5  36.9   2:05.02 ipython
+   7112 andres    20   0   44988  32336  14024 S  18.2   0.3   0:00.21 python3
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.44 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:15:10
+top - 02:15:10 up 56 min,  1 user,  load average: 1.80, 2.94, 6.72
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.2 us,  2.3 sy,  0.0 ni, 90.7 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1959.2 free,   8246.8 used,   2332.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3715.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7230160   5.5g 192212 R  90.9  47.2   2:07.15 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.44 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:15:12
+top - 02:15:12 up 56 min,  1 user,  load average: 1.80, 2.94, 6.72
+Tasks:  97 total,   2 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.0 us,  7.5 sy,  0.0 ni, 82.7 id,  0.0 wa,  0.0 hi,  3.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1696.3 free,   8509.7 used,   2332.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3453.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7919316   5.7g 192212 S 125.0  49.2   2:09.21 ipython
+   7202 andres    20   0   35600  25132  12484 R  33.3   0.2   0:00.21 python3
+    221 root      20   0 2492684  66928  36636 S  25.0   0.5   0:12.47 contain+
+      1 root      20   0   24376  15744  11692 S   8.3   0.1   0:01.45 systemd
+    317 root      20   0 3435156 118924  71884 S   8.3   1.0   0:13.71 dockerd
+    697 root      20   0 1268816  12656   7768 S   8.3   0.1   0:01.10 contain+
+   3412 andres    20   0    4948   2572   2260 S   8.3   0.0   0:00.16 bash
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+== 02:15:15
+top - 02:15:15 up 56 min,  1 user,  load average: 1.66, 2.89, 6.69
+Tasks:  96 total,   1 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.7 us,  5.6 sy,  0.0 ni, 84.9 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1658.2 free,   8547.7 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3415.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7522820   5.8g 192212 S  81.8  49.9   2:11.39 ipython
+   7273 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.45 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:15:17
+top - 02:15:17 up 57 min,  1 user,  load average: 1.66, 2.89, 6.69
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.4 us,  3.9 sy,  0.0 ni, 90.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2111.6 free,   8094.4 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3868.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7131560   5.3g 192212 R  90.9  45.7   2:13.38 ipython
+   7303 andres    20   0   43340  31036  14028 R  18.2   0.3   0:00.21 python3
+   7333 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.45 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+== 02:15:19
+top - 02:15:19 up 57 min,  1 user,  load average: 1.52, 2.84, 6.65
+Tasks:  96 total,   1 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.3 us,  9.2 sy,  0.0 ni, 88.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1548.9 free,   8657.1 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3305.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7717500   5.9g 192212 S 100.0  50.7   2:15.46 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.45 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:15:21
+top - 02:15:21 up 57 min,  1 user,  load average: 1.52, 2.84, 6.65
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.2 us,  3.2 sy,  0.0 ni, 93.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1195.8 free,   9010.1 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2952.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 8108128   6.3g 192212 R  81.8  53.7   2:17.54 ipython
+   7431 andres    20   0   33076  21748   9868 R  18.2   0.2   0:00.19 python3
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.45 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:15:23
+top - 02:15:24 up 57 min,  1 user,  load average: 1.80, 2.88, 6.64
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.3 us,  1.5 sy,  0.0 ni, 93.1 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1245.2 free,   8960.7 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3002.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7913112   6.2g 192212 R 100.0  53.1   2:19.70 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.45 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:15:26
+top - 02:15:26 up 57 min,  1 user,  load average: 1.80, 2.88, 6.64
+Tasks: 100 total,   4 running,  96 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.3 us,  6.4 sy,  0.0 ni, 87.2 id,  0.0 wa,  0.0 hi,  2.1 si,  0.0 st 
+MiB Mem :  11962.8 total,   2268.5 free,   7937.4 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4025.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7131852   5.1g 192212 R 125.0  43.9   2:21.75 ipython
+   7533 andres    20   0 2036172  31808  21456 S  58.3   0.3   0:00.07 docker
+    317 root      20   0 3435156 119180  71884 S  33.3   1.0   0:14.55 dockerd
+   7554 root      20   0 1640684  10916   7236 R  25.0   0.1   0:00.03 runc:[2+
+      1 root      20   0   24376  15744  11692 S  16.7   0.1   0:01.47 systemd
+    221 root      20   0 2492684  63244  36636 S  16.7   0.5   0:13.24 contain+
+   7531 andres    20   0   17164   9648   6548 R  16.7   0.1   0:00.02 jupyter
+   7539 root      20   0 1860692  11632   8720 S  16.7   0.1   0:00.02 runc
+== 02:15:28
+top - 02:15:28 up 57 min,  1 user,  load average: 1.74, 2.85, 6.61
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.2 us,  6.1 sy,  0.0 ni, 78.6 id,  0.0 wa,  0.0 hi,  3.1 si,  0.0 st 
+MiB Mem :  11962.8 total,   2635.8 free,   7570.1 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4392.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6351452   4.7g 192212 R  90.9  40.4   2:23.86 ipython
+    317 root      20   0 3435156 119200  71884 S  72.7   1.0   0:14.76 dockerd
+    221 root      20   0 2492684  64476  36636 S  63.6   0.5   0:13.44 contain+
+   7584 andres    20   0 1962104  31144  21388 S  18.2   0.3   0:00.04 docker
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:15:30
+top - 02:15:30 up 57 min,  1 user,  load average: 1.74, 2.85, 6.61
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.3 us,  0.8 sy,  0.0 ni, 89.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2637.8 free,   7568.1 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4394.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6351452   4.7g 192212 R  80.0  40.4   2:25.83 ipython
+    777 root      20   0 1333912  13708   7832 S  10.0   0.1   0:01.44 contain+
+   4077 andres    20   0 2493280   1.4g  21288 S  10.0  11.7   0:03.22 pt_data+
+   7653 andres    20   0    8740   6060   3988 R  10.0   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:15:32
+top - 02:15:33 up 57 min,  1 user,  load average: 1.74, 2.85, 6.61
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.6 us,  0.0 sy,  0.0 ni, 91.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2642.6 free,   7563.3 used,   2332.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4399.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6351452   4.7g 192212 R 100.0  40.4   2:28.03 ipython
+   7673 andres    20   0    8740   6060   3988 R  10.0   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:15:35
+top - 02:15:35 up 57 min,  1 user,  load average: 1.60, 2.80, 6.58
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.1 us,  0.8 sy,  0.0 ni, 92.1 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2646.6 free,   7559.3 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4403.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6351452   4.7g 192212 R  90.9  40.4   2:30.09 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:15:37
+top - 02:15:37 up 57 min,  1 user,  load average: 1.60, 2.80, 6.58
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.3 us,  2.3 sy,  0.0 ni, 88.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2667.7 free,   7538.1 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4424.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6351452   4.7g 192212 R 100.0  40.4   2:32.23 ipython
+    647 root      20   0 1268304  12648   7704 S  10.0   0.1   0:00.56 contain+
+    752 root      20   0 1268304  12648   7704 S  10.0   0.1   0:00.55 contain+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+== 02:15:39
+top - 02:15:39 up 57 min,  1 user,  load average: 1.47, 2.75, 6.54
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.5 us,  1.5 sy,  0.0 ni, 89.2 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2706.8 free,   7499.2 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4463.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6351452   4.7g 192212 R 118.2  40.4   2:34.29 ipython
+   7873 andres    20   0    8740   6032   3964 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:15:41
+top - 02:15:41 up 57 min,  1 user,  load average: 1.47, 2.75, 6.54
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.2 us,  0.0 sy,  0.0 ni, 89.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2756.4 free,   7449.5 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4513.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6351452   4.7g 192212 R  90.9  40.4   2:36.56 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17324  16020 S   0.0   0.1   0:00.43 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:15:44
+top - 02:15:44 up 57 min,  1 user,  load average: 1.43, 2.72, 6.51
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.6 us,  0.8 sy,  0.0 ni, 90.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2785.8 free,   7420.1 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4542.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6351452   4.7g 192212 R 100.0  40.4   2:38.53 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:15:46
+top - 02:15:46 up 57 min,  1 user,  load average: 1.43, 2.72, 6.51
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.3 us,  0.8 sy,  0.0 ni, 89.4 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   2814.3 free,   7391.6 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4571.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6351452   4.7g 192212 R 100.0  40.4   2:40.73 ipython
+    317 root      20   0 3435156 119212  71884 S  10.0   1.0   0:15.75 dockerd
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:15:48
+top - 02:15:48 up 57 min,  1 user,  load average: 1.32, 2.68, 6.48
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.5 us,  0.8 sy,  0.0 ni, 88.1 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st 
+MiB Mem :  11962.8 total,   2814.5 free,   7391.4 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4571.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6351452   4.7g 192212 R  60.0  40.4   2:42.67 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:15:50
+top - 02:15:50 up 57 min,  1 user,  load average: 1.32, 2.68, 6.48
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.0 us, 10.5 sy,  0.0 ni, 84.7 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2201.5 free,   8004.4 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3958.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7400032   5.4g 192212 R  81.8  45.9   2:44.87 ipython
+   8116 andres    20   0 1887860  30108  20564 S  36.4   0.2   0:00.04 docker
+   4077 andres    20   0 2493280   1.4g  21288 S   9.1  11.7   0:03.23 pt_data+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+== 02:15:52
+top - 02:15:53 up 57 min,  1 user,  load average: 1.32, 2.68, 6.48
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.8 us, 14.3 sy,  0.0 ni, 75.2 id,  0.0 wa,  0.0 hi,  3.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1422.7 free,   8783.2 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3179.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 8448612   6.1g 192212 R  90.9  52.4   2:46.86 ipython
+    221 root      20   0 2492684  63872  36636 S  18.2   0.5   0:14.81 contain+
+    317 root      20   0 3435156 119244  71884 S  18.2   1.0   0:16.24 dockerd
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+== 02:15:55
+top - 02:15:55 up 57 min,  1 user,  load average: 1.21, 2.63, 6.44
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.0 us,  0.8 sy,  0.0 ni, 87.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1622.1 free,   8583.8 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3379.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7400032   5.7g 192212 R 109.1  49.0   2:49.13 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:15:57
+top - 02:15:57 up 57 min,  1 user,  load average: 1.21, 2.63, 6.44
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.8 us,  0.8 sy,  0.0 ni, 91.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1619.2 free,   8586.7 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3376.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7400032   5.7g 192212 R 127.3  49.0   2:51.19 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:15:59
+top - 02:15:59 up 57 min,  1 user,  load average: 1.11, 2.59, 6.41
+Tasks:  96 total,   3 running,  93 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.0 us,  0.8 sy,  0.0 ni, 92.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1641.0 free,   8564.9 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3397.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7400032   5.7g 192212 R  81.8  49.0   2:53.34 ipython
+    799 root      20   0   10.7g  79200  48572 S  27.3   0.6   0:03.07 next-se+
+   4079 andres    20   0 2493292   1.4g  21224 R   9.1  11.7   0:02.31 pt_data+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+== 02:16:01
+top - 02:16:02 up 57 min,  1 user,  load average: 1.11, 2.59, 6.41
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.9 us,  0.0 sy,  0.0 ni, 92.1 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1628.4 free,   8577.5 used,   2332.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3385.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7400032   5.7g 192212 R 100.0  49.0   2:55.31 ipython
+    317 root      20   0 3435156 119252  71884 S  10.0   1.0   0:16.75 dockerd
+    697 root      20   0 1268816  13016   7768 S  10.0   0.1   0:01.35 contain+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+== 02:16:04
+top - 02:16:04 up 57 min,  1 user,  load average: 1.03, 2.55, 6.37
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.8 us,  0.8 sy,  0.0 ni, 88.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1643.7 free,   8562.2 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3400.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7400032   5.7g 192212 R  90.9  49.0   2:57.62 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:16:06
+top - 02:16:06 up 57 min,  1 user,  load average: 1.03, 2.55, 6.37
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.0 us,  1.6 sy,  0.0 ni, 91.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1673.0 free,   8532.9 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3429.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7400032   5.7g 192212 R 110.0  49.0   2:59.58 ipython
+   1622 5050      20   0  220704 186560  20356 S  10.0   1.5   0:05.78 python3+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:16:08
+top - 02:16:08 up 57 min,  1 user,  load average: 0.94, 2.50, 6.34
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.8 us,  0.0 sy,  0.0 ni, 92.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1707.0 free,   8498.9 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3463.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7400032   5.7g 192212 R  90.9  49.0   3:01.78 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:16:10
+top - 02:16:10 up 57 min,  1 user,  load average: 0.94, 2.50, 6.34
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.0 us,  3.1 sy,  0.0 ni, 83.2 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1714.0 free,   8491.9 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3470.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7400032   5.7g 192212 R  90.9  49.0   3:03.76 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:16:13
+top - 02:16:13 up 57 min,  1 user,  load average: 0.94, 2.50, 6.34
+Tasks:  96 total,   1 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.1 us,  0.8 sy,  0.0 ni, 92.1 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1750.3 free,   8455.5 used,   2332.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3507.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7400032   5.7g 192212 S  90.0  49.0   3:06.01 ipython
+    221 root      20   0 2492684  69532  36636 S  10.0   0.6   0:15.90 contain+
+    317 root      20   0 3435156 119264  71884 S  10.0   1.0   0:17.37 dockerd
+    614 root      20   0 1268304  12104   7640 S  10.0   0.1   0:00.90 contain+
+    777 root      20   0 1333912  13020   7832 S  10.0   0.1   0:01.62 contain+
+   8588 andres    20   0 2037200  34176  23592 S  10.0   0.3   0:00.05 docker
+   8603 andres    20   0    8740   6116   4044 R  10.0   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+== 02:16:15
+top - 02:16:15 up 57 min,  1 user,  load average: 0.95, 2.48, 6.31
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.9 us,  6.0 sy,  0.0 ni, 78.4 id,  0.0 wa,  0.0 hi,  3.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   2781.9 free,   7423.9 used,   2332.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4538.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6351452   4.7g 192212 R  90.9  40.4   3:07.90 ipython
+    317 root      20   0 3435156 119348  71884 S  54.5   1.0   0:17.54 dockerd
+    221 root      20   0 2492684  65604  36636 S  36.4   0.5   0:16.06 contain+
+   8644 andres    20   0 2036168  33552  23320 S  18.2   0.3   0:00.04 docker
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:16:17
+top - 02:16:17 up 58 min,  1 user,  load average: 0.95, 2.48, 6.31
+Tasks:  96 total,   3 running,  93 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.3 us, 10.3 sy,  0.0 ni, 82.5 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2845.0 free,   7360.9 used,   2261.3 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4601.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6273596   4.3g 118964 R  90.9  36.6   3:10.01 ipython
+   4079 andres    20   0 2639780   1.4g  21224 R  72.7  11.8   0:02.39 pt_data+
+    232 _chrony   20   0   20424   6412   5636 S   9.1   0.1   0:00.10 chronyd
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+== 02:16:19
+top - 02:16:19 up 58 min,  1 user,  load average: 1.59, 2.59, 6.32
+Tasks:  96 total,   3 running,  93 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.0 us,  4.8 sy,  0.0 ni, 91.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   3628.4 free,   6577.5 used,   2261.1 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   5385.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 5550104   3.9g 191788 R  80.0  33.3   3:11.70 ipython
+   4079 andres    20   0 2639780   1.5g  21224 R  20.0  12.6   0:02.74 pt_data+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:16:21
+top - 02:16:22 up 58 min,  1 user,  load average: 1.59, 2.59, 6.32
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  4.7 sy,  0.0 ni, 94.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   3362.6 free,   6843.2 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   5119.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 5940732   4.2g 192208 R  90.9  35.8   3:13.50 ipython
+    221 root      20   0 2492684  67508  36636 S   9.1   0.6   0:16.43 contain+
+   8837 andres    20   0    8740   6072   4004 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+== 02:16:24
+top - 02:16:24 up 58 min,  1 user,  load average: 1.87, 2.63, 6.31
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.1 us,  5.5 sy,  0.0 ni, 91.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   3124.3 free,   7081.5 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4881.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 5940736   4.2g 192208 R 110.0  36.4   3:15.48 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:16:26
+top - 02:16:26 up 58 min,  1 user,  load average: 1.87, 2.63, 6.31
+Tasks:  97 total,   2 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.4 us,  3.9 sy,  0.0 ni, 83.5 id,  0.0 wa,  0.0 hi,  3.1 si,  0.0 st 
+MiB Mem :  11962.8 total,   3129.4 free,   7076.4 used,   2332.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4886.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 5843392   4.3g 192208 R  90.9  36.8   3:17.66 ipython
+   8921 root      20   0   18856   6888   5840 S  63.6   0.1   0:00.07 psql
+    317 root      20   0 3435156 119656  71884 S   9.1   1.0   0:18.14 dockerd
+    697 root      20   0 1268816  12792   7768 S   9.1   0.1   0:01.46 contain+
+   8907 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+== 02:16:28
+top - 02:16:28 up 58 min,  1 user,  load average: 1.80, 2.60, 6.29
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.5 us,  6.8 sy,  0.0 ni, 91.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2243.1 free,   7962.8 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4000.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6957512   5.3g 192212 R  90.9  45.4   3:19.36 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.56 systemd+
+== 02:16:30
+top - 02:16:31 up 58 min,  1 user,  load average: 1.80, 2.60, 6.29
+Tasks:  98 total,   2 running,  96 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.7 us,  3.9 sy,  0.0 ni, 91.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1703.6 free,   8502.3 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3460.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7843764   5.7g 192212 S  81.8  49.2   3:21.62 ipython
+    317 root      20   0 3435156 119664  71884 S   9.1   1.0   0:18.38 dockerd
+   9005 andres    20   0    8740   6052   3980 R   9.1   0.0   0:00.01 top
+   9007 root      20   0 1860948  11580   8880 D   9.1   0.1   0:00.01 runc
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:16:33
+top - 02:16:33 up 58 min,  1 user,  load average: 1.80, 2.60, 6.29
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.6 us,  6.3 sy,  0.0 ni, 92.1 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1649.7 free,   8556.2 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3406.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7449580   5.8g 192212 R 100.0  49.9   3:23.63 ipython
+   9081 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:16:35
+top - 02:16:35 up 58 min,  1 user,  load average: 1.97, 2.62, 6.27
+Tasks:  98 total,   3 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.3 us,  5.5 sy,  0.0 ni, 86.6 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st 
+MiB Mem :  11962.8 total,   1917.3 free,   8288.5 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3674.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 8624724   5.5g 192212 R  70.0  47.3   3:25.90 ipython
+   9132 root      20   0 1640428  10848   7408 R  20.0   0.1   0:00.02 runc:[2+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:16:37
+top - 02:16:37 up 58 min,  1 user,  load average: 1.97, 2.62, 6.27
+Tasks:  96 total,   3 running,  93 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  8.5 sy,  0.0 ni, 91.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1442.6 free,   8763.2 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3199.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 8034888   6.0g 192212 R 100.0  51.6   3:27.94 ipython
+   9211 andres    20   0 1665048  24312  17144 R  20.0   0.2   0:00.02 docker
+    317 root      20   0 3435156 119668  71884 S  10.0   1.0   0:18.76 dockerd
+   9208 andres    20   0    8740   6100   4028 R  10.0   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:16:39
+top - 02:16:39 up 58 min,  1 user,  load average: 1.81, 2.58, 6.24
+Tasks:  98 total,   3 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.4 us,  7.7 sy,  0.0 ni, 83.8 id,  0.0 wa,  0.0 hi,  3.1 si,  0.0 st 
+MiB Mem :  11962.8 total,   1565.6 free,   8640.3 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3322.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    317 root      20   0 3435156 119668  71884 S  72.7   1.0   0:18.96 dockerd
+   3802 andres    20   0 7839576   5.9g 192212 R  72.7  50.4   3:30.11 ipython
+    221 root      20   0 2492684  68456  36636 S  63.6   0.6   0:17.41 contain+
+   9239 root      20   0 1640684  11036   7336 R   9.1   0.1   0:00.02 runc:[2+
+   9244 andres    20   0 2110172  34120  23704 S   9.1   0.3   0:00.04 docker
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.47 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+== 02:16:41
+top - 02:16:42 up 58 min,  1 user,  load average: 1.81, 2.58, 6.24
+Tasks:  96 total,   3 running,  93 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.7 us,  8.6 sy,  0.0 ni, 86.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1768.4 free,   8437.5 used,   2332.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3525.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7449232   5.8g 192212 R 130.0  49.3   3:32.23 ipython
+     74 root      20   0   34772  12272   9256 S  20.0   0.1   0:00.58 systemd+
+      1 root      20   0   24376  15744  11692 S  10.0   0.1   0:01.48 systemd
+    317 root      20   0 3435412 119672  71884 S  10.0   1.0   0:19.10 dockerd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17328  16020 S   0.0   0.1   0:00.45 systemd+
+== 02:16:44
+top - 02:16:44 up 58 min,  1 user,  load average: 1.75, 2.55, 6.21
+Tasks:  98 total,   3 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.1 us,  1.6 sy,  0.0 ni, 90.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2661.9 free,   7543.9 used,   2332.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4418.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6278204   4.7g 192212 R  36.4  40.4   3:34.39 ipython
+   9342 root      20   0 1640428  10628   7228 R   9.1   0.1   0:00.02 runc:[2+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.48 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17332  16024 S   0.0   0.1   0:00.46 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:16:46
+top - 02:16:46 up 58 min,  1 user,  load average: 1.75, 2.55, 6.21
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.6 us,  3.1 sy,  0.0 ni, 87.8 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   2665.3 free,   7540.6 used,   2332.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4422.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6278204   4.7g 192212 R  90.9  40.4   3:36.29 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.48 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17332  16024 S   0.0   0.1   0:00.46 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+== 02:16:48
+top - 02:16:48 up 58 min,  1 user,  load average: 1.61, 2.51, 6.18
+Tasks:  98 total,   3 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.2 us,  0.8 sy,  0.0 ni, 89.2 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2671.1 free,   7534.7 used,   2332.8 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4428.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6278204   4.7g 192212 R  70.0  40.4   3:38.44 ipython
+   9456 root      20   0 1566696  10884   7528 R  20.0   0.1   0:00.03 runc:[2+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.48 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17332  16024 S   0.0   0.1   0:00.46 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:16:50
+top - 02:16:51 up 58 min,  1 user,  load average: 1.61, 2.51, 6.18
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.4 us,  1.6 sy,  0.0 ni, 88.3 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2664.9 free,   7540.8 used,   2332.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4421.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6278204   4.7g 192212 R  81.8  40.4   3:40.45 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.48 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17332  16024 S   0.0   0.1   0:00.46 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+== 02:16:53
+top - 02:16:53 up 58 min,  1 user,  load average: 1.61, 2.51, 6.18
+Tasks:  97 total,   3 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.7 us,  1.5 sy,  0.0 ni, 90.0 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   2680.9 free,   7524.9 used,   2332.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4437.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6278204   4.7g 192212 R  80.0  40.4   3:42.58 ipython
+   9563 andres    20   0   17164   9640   6532 R  20.0   0.1   0:00.06 python3
+    777 root      20   0 1333912  13528   7832 S  10.0   0.1   0:01.80 contain+
+   9578 andres    20   0    8740   6092   4024 R  10.0   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:16:55
+top - 02:16:55 up 58 min,  1 user,  load average: 1.48, 2.47, 6.14
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.9 us,  0.0 sy,  0.0 ni, 92.1 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2698.4 free,   7507.4 used,   2332.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4455.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6278204   4.7g 192212 R  90.9  40.4   3:44.53 ipython
+   9599 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.46 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:16:57
+top - 02:16:57 up 58 min,  1 user,  load average: 1.48, 2.47, 6.14
+Tasks:  98 total,   2 running,  95 sleeping,   0 stopped,   1 zombie
+%Cpu(s): 10.0 us,  1.4 sy,  0.0 ni, 87.9 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st 
+MiB Mem :  11962.8 total,   2742.5 free,   7463.2 used,   2333.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   4499.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 6278204   4.7g 192212 S  76.9  40.4   3:46.70 ipython
+   9617 root      20   0       0      0      0 Z  69.2   0.0   0:00.10 runc
+   9629 andres    20   0   17652   6648   5492 R  23.1   0.1   0:00.06 docker_+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.46 systemd+
+== 02:16:59
+top - 02:17:00 up 58 min,  1 user,  load average: 1.36, 2.43, 6.11
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.5 us,  5.3 sy,  0.0 ni, 93.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   2027.1 free,   8178.6 used,   2333.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3784.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7326784   5.5g 192212 R  90.9  47.0   3:48.65 ipython
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.46 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+== 02:17:02
+top - 02:17:02 up 58 min,  1 user,  load average: 1.36, 2.43, 6.11
+Tasks:  98 total,   2 running,  96 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.1 us,  7.9 sy,  0.0 ni, 88.2 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1242.3 free,   8963.4 used,   2333.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   2999.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 8375364   6.3g 192212 R  80.0  53.7   3:50.79 ipython
+   9755 andres    20   0 2101516  32024  21728 S  50.0   0.3   0:00.05 docker
+   9745 root      20   0 1640940  11704   7744 S  20.0   0.1   0:00.05 runc:[2+
+   9752 andres    20   0    8740   6060   3988 R  10.0   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:17:04
+top - 02:17:04 up 58 min,  1 user,  load average: 1.33, 2.40, 6.08
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.1 us,  6.8 sy,  0.0 ni, 78.8 id,  0.0 wa,  0.0 hi,  2.3 si,  0.0 st 
+MiB Mem :  11962.8 total,   1642.1 free,   8563.6 used,   2332.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3399.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7326784   5.7g 192212 R  90.9  49.0   3:52.92 ipython
+    317 root      20   0 3435412 119720  71884 S  63.6   1.0   0:20.38 dockerd
+    221 root      20   0 2492684  64248  36636 S  54.5   0.5   0:18.73 contain+
+   9816 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:17:06
+top - 02:17:06 up 58 min,  1 user,  load average: 1.33, 2.40, 6.08
+Tasks:  98 total,   3 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  1.4 sy,  0.0 ni, 90.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1688.1 free,   8517.7 used,   2333.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3445.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7326784   5.7g 192212 R  75.0  49.0   3:55.06 ipython
+   9866 root      20   0 1640940  11332   7560 R   8.3   0.1   0:00.04 runc:[2+
+   9874 andres    20   0    8740   6104   4036 R   8.3   0.0   0:00.02 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+== 02:17:08
+top - 02:17:08 up 58 min,  1 user,  load average: 1.71, 2.46, 6.08
+Tasks:  96 total,   4 running,  92 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 17.7 us,  5.4 sy,  0.0 ni, 75.4 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   1675.3 free,   8530.5 used,   2333.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3432.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7326784   5.7g 192212 R 100.0  49.0   3:57.15 ipython
+    799 root      20   0   10.7g  78796  48572 R   9.1   0.6   0:03.57 next-se+
+   9924 andres    20   0    8740   6060   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+== 02:17:10
+top - 02:17:11 up 58 min,  1 user,  load average: 1.71, 2.46, 6.08
+Tasks:  98 total,   3 running,  95 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.0 us,  3.1 sy,  0.0 ni, 85.4 id,  0.0 wa,  0.0 hi,  1.5 si,  0.0 st 
+MiB Mem :  11962.8 total,   1700.2 free,   8505.5 used,   2333.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3457.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7326784   5.7g 192212 R  90.0  49.0   3:59.33 ipython
+    752 root      20   0 1268304  11896   7704 S  10.0   0.1   0:00.81 contain+
+   9975 root      20   0 1640684  11192   7500 R  10.0   0.1   0:00.03 runc:[2+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+== 02:17:13
+top - 02:17:13 up 58 min,  1 user,  load average: 1.71, 2.46, 6.08
+Tasks:  96 total,   2 running,  94 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.3 us,  0.8 sy,  0.0 ni, 91.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   1719.6 free,   8486.1 used,   2333.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3476.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7326784   5.7g 192212 R 100.0  49.0   4:01.33 ipython
+    317 root      20   0 3509144 119804  71884 S  10.0   1.0   0:20.99 dockerd
+    647 root      20   0 1268304  11964   7704 S  10.0   0.1   0:00.79 contain+
+    752 root      20   0 1268304  12000   7704 S  10.0   0.1   0:00.82 contain+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+== 02:17:15
+top - 02:17:15 up 59 min,  1 user,  load average: 1.57, 2.42, 6.05
+Tasks:  98 total,   2 running,  96 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.4 us,  3.1 sy,  0.0 ni, 85.9 id,  0.8 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1718.7 free,   8487.0 used,   2333.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3475.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3802 andres    20   0 7326784   5.7g 192212 S  90.0  49.0   4:03.52 ipython
+  10060 root      20   0 1934424  11932   8832 S  10.0   0.1   0:00.02 runc
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:17:17
+top - 02:17:17 up 59 min,  1 user,  load average: 1.57, 2.42, 6.05
+Tasks:  96 total,   1 running,  92 sleeping,   0 stopped,   3 zombie
+%Cpu(s):  0.8 us,  8.5 sy,  0.0 ni, 89.9 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   1722.6 free,   8483.1 used,   2333.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3479.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4077 andres    20   0       0      0      0 Z 100.0   0.0   0:03.36 pt_data+
+   3802 andres    20   0       0      0      0 Z  90.9   0.0   4:05.52 ipython
+   4079 andres    20   0       0      0      0 Z  90.9   0.0   0:03.28 pt_data+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+== 02:17:19
+top - 02:17:20 up 59 min,  1 user,  load average: 1.60, 2.42, 6.03
+Tasks:  88 total,   2 running,  86 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.6 us,  6.1 sy,  0.0 ni, 85.6 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   8914.0 free,   1292.0 used,   1974.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10670.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  10202 andres    20   0   22384  15704   7276 R  90.9   0.1   0:00.14 python3
+    777 root      20   0 1334168  13668   7832 S  18.2   0.1   0:01.94 contain+
+  10187 andres    20   0    8740   6044   3976 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+== 02:17:22
+top - 02:17:22 up 59 min,  1 user,  load average: 1.60, 2.42, 6.03
+Tasks:  87 total,   1 running,  86 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni, 99.2 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   8915.4 free,   1290.6 used,   1974.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10672.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3409 andres    20   0    3240   2396   2244 S  18.2   0.0   0:00.58 iostat
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+== 02:17:24
+top - 02:17:24 up 59 min,  1 user,  load average: 1.56, 2.39, 6.00
+Tasks:  87 total,   1 running,  86 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  0.0 sy,  0.0 ni, 98.4 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   8913.6 free,   1292.4 used,   1974.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10670.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  10267 andres    20   0 1888444  30920  21216 S  60.0   0.3   0:00.06 docker
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+== 02:17:26
+top - 02:17:26 up 59 min,  1 user,  load average: 1.56, 2.39, 6.00
+Tasks:  87 total,   1 running,  86 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.6 us,  5.4 sy,  0.0 ni, 91.5 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st 
+MiB Mem :  11962.8 total,   8942.6 free,   1263.5 used,   1974.7 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10699.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  10317 andres    20   0 2027788  33740  23444 S  18.2   0.3   0:00.05 docker
+    317 root      20   0 3509144 119812  71884 S   9.1   1.0   0:21.80 dockerd
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:17:28
+top - 02:17:29 up 59 min,  1 user,  load average: 1.43, 2.35, 5.97
+Tasks:  87 total,   1 running,  86 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.4 us,  6.4 sy,  0.0 ni, 86.4 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   8942.4 free,   1263.6 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10699.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  10380 andres    20   0    8740   6040   3972 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+== 02:17:31
+top - 02:17:31 up 59 min,  1 user,  load average: 1.43, 2.35, 5.97
+Tasks:  87 total,   1 running,  86 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  0.8 sy,  0.0 ni, 98.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8919.3 free,   1286.8 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10676.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+    146 root      20   0    2888   2080   1948 S   0.0   0.0   0:00.07 chronyd+
+== 02:17:33
+top - 02:17:33 up 59 min,  1 user,  load average: 1.43, 2.35, 5.97
+Tasks:  86 total,   1 running,  85 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  1.6 sy,  0.0 ni, 96.9 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   8926.5 free,   1279.5 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10683.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  10480 root      20   0 1860948  11656   8808 S   9.1   0.1   0:00.01 runc
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+== 02:17:35
+top - 02:17:35 up 59 min,  1 user,  load average: 1.32, 2.31, 5.94
+Tasks:  85 total,   1 running,  84 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.8 sy,  0.0 ni, 99.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8927.6 free,   1278.5 used,   1974.5 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10684.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  10567 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+== 02:17:37
+top - 02:17:38 up 59 min,  1 user,  load average: 1.32, 2.31, 5.94
+Tasks:  85 total,   1 running,  84 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.6 us,  6.9 sy,  0.0 ni, 86.2 id,  0.0 wa,  0.0 hi,  2.3 si,  0.0 st 
+MiB Mem :  11962.8 total,   8918.9 free,   1287.1 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10675.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+    146 root      20   0    2888   2080   1948 S   0.0   0.0   0:00.07 chronyd+
+== 02:17:40
+top - 02:17:40 up 59 min,  1 user,  load average: 1.21, 2.27, 5.90
+Tasks:  84 total,   2 running,  82 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  0.0 sy,  0.0 ni, 99.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8936.7 free,   1269.3 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10693.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  10643 root      20   0 1787216  11276   8752 R  10.0   0.1   0:00.01 runc
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+== 02:17:42
+top - 02:17:42 up 59 min,  1 user,  load average: 1.21, 2.27, 5.90
+Tasks:  81 total,   1 running,  80 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.8 sy,  0.0 ni, 99.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8942.5 free,   1263.6 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10699.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+    146 root      20   0    2888   2080   1948 S   0.0   0.0   0:00.07 chronyd+
+== 02:17:44
+top - 02:17:44 up 59 min,  1 user,  load average: 1.11, 2.24, 5.87
+Tasks:  81 total,   1 running,  80 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.8 sy,  0.0 ni, 99.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8940.4 free,   1265.6 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10697.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  10717 andres    20   0    8740   6056   3988 R  10.0   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+== 02:17:46
+top - 02:17:46 up 59 min,  1 user,  load average: 1.11, 2.24, 5.87
+Tasks:  83 total,   2 running,  80 sleeping,   0 stopped,   1 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8971.9 free,   1234.2 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10728.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  10767 andres    20   0 1640428  11544   7864 R  40.0   0.1   0:00.04 runc:[2+
+  10754 root      20   0       0      0      0 Z  10.0   0.0   0:00.01 runc
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.50 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:17:48
+top - 02:17:49 up 59 min,  1 user,  load average: 1.02, 2.20, 5.84
+Tasks:  81 total,   1 running,  80 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  0.0 sy,  0.0 ni, 99.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8970.0 free,   1236.1 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10726.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S   9.1   0.1   0:01.51 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+    146 root      20   0    2888   2080   1948 S   0.0   0.0   0:00.07 chronyd+
+== 02:17:51
+top - 02:17:51 up 59 min,  1 user,  load average: 1.02, 2.20, 5.84
+Tasks:  79 total,   1 running,  78 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.8 sy,  0.0 ni, 99.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8956.7 free,   1249.4 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10713.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    221 root      20   0 2492684  65648  36700 S   9.1   0.5   0:20.80 contain+
+  10838 andres    20   0    8740   6056   3988 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.51 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:17:53
+top - 02:17:53 up 59 min,  1 user,  load average: 1.10, 2.20, 5.82
+Tasks:  81 total,   2 running,  79 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.8 us,  4.8 sy,  0.0 ni, 88.8 id,  0.0 wa,  0.0 hi,  1.6 si,  0.0 st 
+MiB Mem :  11962.8 total,   8969.9 free,   1236.1 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10726.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  10856 andres    20   0   44988  32228  13920 S 100.0   0.3   0:00.15 python3
+  10862 andres    20   0   17296  10520   6832 R  10.0   0.1   0:00.01 jupyter
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.51 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:17:55
+top - 02:17:55 up 59 min,  1 user,  load average: 1.10, 2.20, 5.82
+Tasks:  79 total,   1 running,  78 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8957.2 free,   1248.8 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10714.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.51 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+    146 root      20   0    2888   2080   1948 S   0.0   0.0   0:00.07 chronyd+
+== 02:17:57
+top - 02:17:58 up 59 min,  1 user,  load average: 1.10, 2.20, 5.82
+Tasks:  81 total,   2 running,  79 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  0.8 sy,  0.0 ni, 98.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8964.2 free,   1241.9 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10720.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  10902 root      20   0    2680   1804   1692 S  36.4   0.0   0:00.04 sh
+    317 root      20   0 3509144 119952  71884 S   9.1   1.0   0:22.80 dockerd
+  10908 root      20   0   14460   2844   2096 R   9.1   0.0   0:00.01 pg_isre+
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.51 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+== 02:18:00
+top - 02:18:00 up 59 min,  1 user,  load average: 1.01, 2.16, 5.79
+Tasks:  79 total,   1 running,  78 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.9 us,  2.4 sy,  0.0 ni, 89.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8954.4 free,   1251.7 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10711.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    221 root      20   0 2492684  65648  36700 S   9.1   0.5   0:20.85 contain+
+    317 root      20   0 3509144 119952  71884 S   9.1   1.0   0:22.82 dockerd
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.51 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+== 02:18:02
+top - 02:18:02 up 59 min,  1 user,  load average: 1.01, 2.16, 5.79
+Tasks:  79 total,   1 running,  78 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.8 sy,  0.0 ni, 99.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8957.5 free,   1248.5 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10714.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S  10.0   0.1   0:01.52 systemd
+  10935 andres    20   0    8740   6056   3988 R  10.0   0.0   0:00.01 top
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+== 02:18:04
+top - 02:18:04 up 59 min,  1 user,  load average: 0.93, 2.12, 5.76
+Tasks:  79 total,   1 running,  78 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.8 sy,  0.0 ni, 97.7 id,  1.6 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  11962.8 total,   8991.3 free,   1214.7 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10748.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.52 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
+    146 root      20   0    2888   2080   1948 S   0.0   0.0   0:00.07 chronyd+
+== 02:18:06
+top - 02:18:06 up 59 min,  1 user,  load average: 0.93, 2.12, 5.76
+Tasks:  79 total,   1 running,  78 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.8 us,  0.8 sy,  0.0 ni, 97.6 id,  0.0 wa,  0.0 hi,  0.8 si,  0.0 st 
+MiB Mem :  11962.8 total,   8958.4 free,   1247.7 used,   1974.6 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.  10715.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  11000 andres    20   0    8740   6088   4016 R   9.1   0.0   0:00.01 top
+      1 root      20   0   24376  15744  11692 S   0.0   0.1   0:01.52 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.02 init-sy+
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    3820   2292   2184 S   0.0   0.0   0:00.00 init
+     51 root      19  -1   50404  17336  16028 S   0.0   0.1   0:00.48 systemd+
+     68 systemd+  20   0   22404  14512  12048 S   0.0   0.1   0:00.12 systemd+
+     74 root      20   0   34772  12272   9256 S   0.0   0.1   0:00.58 systemd+
