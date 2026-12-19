@@ -294,6 +294,60 @@ docker compose up -d --build
 
 La explicación completa de cada servicio está en `docs/GUIA.md`, secciones 6.3, 6.4 y 6.5.
 
+
+---
+
+## Parte 3: Monitor de recursos y pruebas de estrés
+
+### 1. El monitor (`monitor/`)
+
+Es una app Flask + `psutil` que mide el sistema donde corre Docker (en WSL2, la máquina virtual de WSL2, no "todo Windows"). Se sirve con gunicorn (1 worker + 4 hilos, porque `psutil` guarda estado entre llamadas) y nginx la expone en **http://localhost/monitor/**. Con `pid: "host"` en el compose ve los procesos de todo el anfitrión, no solo los suyos; así el *Top procesos* muestra `node`, `postgres` o `python3` aunque vivan en otros contenedores.
+
+| Ruta | Qué devuelve |
+|---|---|
+| `/monitor/` | Página con CPU total y por núcleo, load average, RAM, swap, disco, red y top 5 procesos (se actualiza sola) |
+| `/monitor/stats` | El mismo estado en JSON (el dashboard de la app de estrés lo usa para CPU% y RAM%) |
+| `/monitor/salud` | `{"estado": "ok"}` (también sirve para medir latencia) |
+
+```bash
+curl http://localhost/monitor/stats
+```
+
+### 2. Herramientas de monitoreo del SO (WSL)
+
+```bash
+bash scripts/setup_monitoreo.sh   # instala htop, sysstat (vmstat/iostat) y stress-ng
+```
+
+### 3. Notebook de entrenamiento (Actividad 2)
+
+El contenedor `jupyter` ahora incluye PyTorch (CPU) y psutil. El notebook del profesor está en `jupyter/notebooks/training_ai_model.ipynb` (JupyterLab en http://localhost:8888, carpeta `work`). Se ajustó `IMG_RESIZE = 2500` para un equipo de 16 GB de RAM (guía: 1500 → 8 GB, 2000 → 12 GB, 2500+ → 16 GB), `BATCH_SIZE = 1` y `NUM_WORKERS` como parámetro para la optimización. Tras cambiar el Dockerfile: `docker compose up -d --build jupyter`.
+
+### 4. Captura de evidencias y optimización
+
+| Script | Para qué |
+|---|---|
+| `scripts/capture.sh <escenario> [segundos]` | Guarda en `evidencias/<escenario>/`: `vmstat_*.txt`, `iostat_*.txt`, `docker_stats_*.txt`, `top_*.txt`, `pg_*.txt` (conexiones y locks) y `latencia_*.csv` |
+| `scripts/optimize.sh cpus\|mem\|renice\|reset` | `docker update --cpus/--memory`, `renice` de los `python3` del contenedor, o quitar límites |
+
+El procedimiento completo (las 4 terminales, los escenarios reposo → web → notebook → simultáneo → optimización → recuperación) está en [`docs/PRUEBAS.md`](docs/PRUEBAS.md), y la plantilla de tablas del informe en [`docs/informe_resultados.md`](docs/informe_resultados.md).
+
+> Los scripts `.sh` deben tener finales de línea LF (`sed -i 's/\r$//' scripts/*.sh` si dan `bad interpreter`).
+
+### 5. Resultados
+
+Mediciones completas en [`docs/informe_resultados.md`](docs/informe_resultados.md); datos crudos en `evidencias/<escenario>/`. Resumen (WSL2 con 12 GB y 12 hilos):
+
+| Escenario | CPU total | load avg (pico) | Latencia media de la app |
+|---|---|---|---|
+| Reposo | 4 % | 0,9 | 4 ms |
+| Web (4 mecanismos) | 33 % | 16,3 | 22 ms |
+| Solo notebook | 11 % | 2,7 | 11 ms |
+| Simultáneo | 93 % | 34,0 | 137 ms |
+| Recuperación | 4 % | 3,3 | 7 ms |
+
+Cambios al notebook del profesor: `IMG_RESIZE = 2500`, `NUM_WORKERS` como parámetro, `multiprocessing_context='fork'` (Python 3.14 usa `forkserver` y los workers no pueden importar las clases del notebook) y `AdaptiveAvgPool2d((16, 16))` en lugar de `(32, 32)`: con `(32, 32)` el modelo tiene 1.090 M de parámetros (~17 GB con gradientes y Adam), mientras que el enunciado habla de ~262 M; con `(16, 16)` son 285 M. En el compose, `jupyter` lleva `shm_size: "2gb"`.
+
 ## Parte 4: App Next.js de estrés, dashboard y despliegue (Persona B)
 
 Mi parte fue convertir el motor de estrés de `stress-engine/` en una aplicación web **Next.js 14 (App Router + TypeScript)**, con un dashboard para controlar los cuatro mecanismos y ver métricas en vivo, y desplegarla como un servicio nuevo en el `docker-compose.yml` sin tocar los demás.
