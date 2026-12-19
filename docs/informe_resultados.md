@@ -19,7 +19,7 @@ CPU total = us+sy de `vmstat` (12 hilos lógicos). RAM libre = columna `free` de
 | Solo notebook | 11 % | 0,8 (5) | 2,7 | 1.057 MB | 0 / 0 | 0,0 | 1 | 0 | 11 / 17 / 118 |
 | Simultáneo (HTTP+Query+notebook) | 93 % | 31,0 (50) | 34,0 | 495 MB | 0 / 0 | 0,0 | 29 | 0 | 137 / 240 / 299 |
 | Simultáneo + `--cpus 1.0` a Jupyter | 94 % | 30,2 (47) | 34,6 | 590 MB | 0 / 0 | 0,0 | 29 | 0 | 137 / 247 / 350 |
-| **Simultáneo + `--cpus 4` a postgres** | **48 %** | **5,8 (41)** | **27,9** | 489 MB | 0 / 0 | 0,1 (4) | 30 | 0 | **24 / 60 / 225** |
+| **Simultáneo + `--cpus 4` a postgres (+ jupyter a 1 CPU)** | **48 %** | **5,8 (41)** | **27,9** | 489 MB | 0 / 0 | 0,1 (4) | 30 | 0 | **24 / 60 / 225** |
 | Recuperación (2 min después) | 4 % | 0,5 (2) | 3,3 (decayendo) | 8.834 MB | 0 / 0 | 0,0 | 1 | 0 | 7 / 10 / 12 |
 
 Notas: el load average pico de la recuperación es el residuo de la carga anterior (promedio de 1 min). No hubo swap ni OOM en ningún escenario, pero en el simultáneo la RAM libre bajó a ~0,5 GB. Con `IMG_RESIZE=2500` el proceso de entrenamiento llega a ~8,4 GB (5 GB solo en el primer batch).
@@ -33,7 +33,7 @@ Notas: el load average pico de la recuperación es el residuo de la carga anteri
 | Solo notebook | 3 / 18 | 1 / 20 | <1 | 91 / 171 |
 | Simultáneo | 874 / 1.091 | 79 / 174 | 45 / 115 | 91 / 151 |
 | Simultáneo + `--cpus 1.0` | 871 / 1.062 | 80 / 193 | 46 / 92 | 91 / 153 |
-| Simultáneo + `--cpus 4` a postgres | **369 / 434** | 49 / 205 | 33 / 97 | 91 / 121 |
+| Simultáneo + `--cpus 4` a postgres (+ jupyter a 1 CPU) | **369 / 434** | 49 / 205 | 33 / 97 | 91 / 121 |
 | Recuperación | 3 / 16 | 1 / 7 | <1 | 8 / 28 |
 
 RAM del contenedor `jupyter` (máx.): reposo 109 MiB, solo notebook 8.309 MiB, simultáneo 8.519 MiB.
@@ -53,7 +53,7 @@ RAM del contenedor `jupyter` (máx.): reposo 109 MiB, solo notebook 8.309 MiB, s
 | Solo notebook | 74 | Solo 3 batches en la ventana de 270 s: muestra mínima |
 | Simultáneo | 63,5 | No hubo desaceleración medible del entrenamiento |
 | Simultáneo + `--cpus 1.0` | 60,5 | Igual: el límite no cambió nada |
-| Simultáneo + `--cpus 4` a postgres | 59,5 | Sin cambio: el entrenamiento no era el afectado |
+| Simultáneo + `--cpus 4` a postgres (+ jupyter a 1 CPU) | 59,5 | Sin cambio: el entrenamiento no era el afectado |
 
 **Resultado de las optimizaciones (escenario simultáneo, misma carga: HTTP Flood 50 conexiones + Query Flood 20 + notebook):**
 
@@ -61,12 +61,14 @@ RAM del contenedor `jupyter` (máx.): reposo 109 MiB, solo notebook 8.309 MiB, s
 |---|---|---|---|---|---|
 | Sin optimizar | 137 | 240 | 93 % | 31,0 | 874 % |
 | `docker update --cpus 1.0 jupyter` | 137 | 247 | 94 % | 30,2 | 871 % |
-| `docker update --cpus 4 postgres` | **24** | **60** | **48 %** | **5,8** | **369 %** |
+| `docker update --cpus 4 postgres` (jupyter seguía limitado a 1 CPU) | **24** | **60** | **48 %** | **5,8** | **369 %** |
 
 1. Limitar Jupyter a 1 CPU no cambió nada: ya usaba ~91 % de un hilo, y el consumidor dominante era `postgres` (hasta 1.091 % de CPU por el Query Flood).
 2. Limitar `postgres` a 4 de los 12 hilos redujo la latencia media de 137 a 24 ms (−82 %), el p95 de 240 a 60 ms y la cola de ejecución de 31 a 5,8. Los hilos liberados quedaron para `node` y `python3`.
 3. El entrenamiento no cambió de ritmo en ninguno de los casos (60–74 s/batch), con la salvedad de que cada cifra sale de un solo intervalo.
 4. Costo: con menos CPU, el Query Flood completa menos consultas por segundo (no se midió el caudal). Es la compensación de proteger a la app y al entrenamiento.
+
+Nota de validez: en la medición de `postgres` a 4 CPUs el límite de 1 CPU de Jupyter de la prueba anterior no se había quitado (el comando `docker update --cpus 0` no lo elimina; ya se corrigió en `scripts/optimize.sh`). Como limitar solo Jupyter no cambió la latencia (137 ms en ambos casos), la mejora observada (137 a 24 ms) se atribuye al límite de `postgres`; falta repetir la medición con solo ese límite.
 
 Capturas a incluir (figuras): `reposo_htop`, `web_htop`, `web_pgstat`, `notebook_htop`, `simultaneo_htop`, `simultaneo_vmstat`, `simultaneo_iostat`, `simultaneo_dockerstats`, `recuperacion_htop`.
 
